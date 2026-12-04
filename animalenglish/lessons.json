@@ -800,6 +800,31 @@
     "html": "<article id=\"computer-1\"><img src=\"images/0159_computer.webp\" alt=\"computer の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.159</span><h2 lang=\"en\">computer</h2><p class=\"meaning\">コンピューター</p><p class=\"word-meta\">名詞 ／ [kəmˈpjuːtə(r)]</p><p>A cat fell asleep beside a computer.</p><p>ネコがコンピューターのそばで眠ってしまった。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/computer-1-1.mp3\" data-word=\"computer\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/computer-1-2.mp3\" data-word=\"A cat fell asleep beside a computer.\">🔊 例文</button></div></article>"
   },
   {
+    "id": "concert-1",
+    "number": "160",
+    "html": "<article id=\"concert-1\"><img src=\"images/0160_concert.webp\" alt=\"concert の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.160</span><h2 lang=\"en\">concert</h2><p class=\"meaning\">コンサート、演奏会</p><p class=\"word-meta\">名詞 ／ [ˈkɒnsət]</p><p>A marmot enjoyed an outdoor concert.</p><p>マーモットが野外コンサートを楽しんだ。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/concert-1-1.mp3\" data-word=\"concert\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/concert-1-2.mp3\" data-word=\"A marmot enjoyed an outdoor concert.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "conversation-1",
+    "number": "161",
+    "html": "<article id=\"conversation-1\"><img src=\"images/0161_conversation.webp\" alt=\"conversation の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.161</span><h2 lang=\"en\">conversation</h2><p class=\"meaning\">会話</p><p class=\"word-meta\">名詞 ／ [ˌkɒnvəˈseɪʃn]</p><p>A shoebill and a capybara had a long conversation over tea.</p><p>ハシビロコウとカピバラがお茶を飲みながら長い会話をした。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/conversation-1-1.mp3\" data-word=\"conversation\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/conversation-1-2.mp3\" data-word=\"A shoebill and a capybara had a long conversation over tea.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "cook-1",
+    "number": "162",
+    "html": "<article id=\"cook-1\"><img src=\"images/0162_cook.webp\" alt=\"cook の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.162</span><h2 lang=\"en\">cook</h2><p class=\"meaning\">料理する、料理人</p><p class=\"word-meta\">動詞・名詞 ／ [kʊk]</p><p>A wombat cooked dinner for his family.</p><p>ウォンバットが家族のために夕食を作った。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/cook-1-1.mp3\" data-word=\"cook\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/cook-1-2.mp3\" data-word=\"A wombat cooked dinner for his family.\">🔊 例文</button><section class=\"verb-forms\"><div class=\"verb-heading\"><strong>動詞の活用</strong><span>規則動詞</span></div><dl><div><dt>過去形</dt><dd lang=\"en\">cooked</dd></div><div><dt>過去分詞</dt><dd lang=\"en\">cooked</dd></div><div><dt>ing形</dt><dd lang=\"en\">cooking</dd></div><div><dt>三単現</dt><dd lang=\"en\">cooks</dd></div></dl></section></div></article>"
+  },
+  {
+    "id": "cooking-1",
+    "number": "163",
+    "html": "<article id=\"cooking-1\"><img src=\"images/0163_cooking.webp\" alt=\"cooking の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.163</span><h2 lang=\"en\">cooking</h2><p class=\"meaning\">料理、調理</p><p class=\"word-meta\">名詞 ／ [ˈkʊkɪŋ]</p><p>A young meerkat is interested in cooking.</p><p>若いミーアキャットは料理に興味がある。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/cooking-1-1.mp3\" data-word=\"cooking\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/cooking-1-2.mp3\" data-word=\"A young meerkat is interested in cooking.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "cool-1",
+    "number": "164",
+    "html": "<article id=\"cool-1\"><img src=\"images/0164_cool.webp\" alt=\"cool の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.164</span><h2 lang=\"en\">cool</h2><p class=\"meaning\">涼しい、かっこいい</p><p class=\"word-meta\">形容詞 ／ [kuːl]</p><p>An armadillo rested under a tree to stay cool.</p><p>アルマジロは涼しく過ごすために木の下で休んだ。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/cool-1-1.mp3\" data-word=\"cool\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/cool-1-2.mp3\" data-word=\"An armadillo rested under a tree to stay cool.\">🔊 例文</button></div></article>"
+  },
+  {
     "id": "ear-1",
     "number": "220",
     "html": "<article id=\"ear-1\"><img src=\"images/acef13d2e5384e65ef80d5b179cae289.webp\" alt=\"ear の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.220</span><h2 lang=\"en\">ear</h2><p class=\"meaning\">耳</p><p class=\"word-meta\">名詞 ／ [ɪə(r)]</p><p>The cat moved its ear when it heard a small sound.</p><p>ネコは小さな音を聞いて、耳を動かした。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/ear-1-1.mp3\" data-word=\"ear\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/ear-1-2.mp3\" data-word=\"The cat moved its ear when it heard a small sound.\">🔊 例文</button></div></article>"
