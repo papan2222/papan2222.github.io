@@ -1,5 +1,27 @@
 [
   {
+    "id": "2026-1204-dog-sled",
+    "title": "犬ぞり",
+    "images": [
+      "images/panda-shiba-dog-sled.jpg"
+    ],
+    "text": [
+      "🐼 犬ぞりっていいなぁって..",
+      "🐶 ガルル..",
+      "🐼 言ってみただけだよ",
+      "🐼 Ever thought about pulling a sled...?",
+      "🐶 Grrrr...",
+      "🐼 Just asking!"
+    ],
+    "study": [
+      "Ever thought about ～ing?：～しようと思ったことある？",
+      "pull a sled /pʊl ə sled/：そりを引く。",
+      "Grrrr...：犬のうなり声。",
+      "Just asking!：ちょっと聞いてみただけだよ！"
+    ],
+    "alt": "雪の降る津軽の村で木の橋を渡るパンダと柴犬"
+  },
+  {
     "id": "h-20261128a1b2c3d4_0",
     "title": "春を探しに",
     "images": [
