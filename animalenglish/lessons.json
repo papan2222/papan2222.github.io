@@ -825,6 +825,31 @@
     "html": "<article id=\"cool-1\"><img src=\"images/0164_cool.webp\" alt=\"cool の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.164</span><h2 lang=\"en\">cool</h2><p class=\"meaning\">涼しい、かっこいい</p><p class=\"word-meta\">形容詞 ／ [kuːl]</p><p>An armadillo rested under a tree to stay cool.</p><p>アルマジロは涼しく過ごすために木の下で休んだ。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/cool-1-1.mp3\" data-word=\"cool\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/cool-1-2.mp3\" data-word=\"An armadillo rested under a tree to stay cool.\">🔊 例文</button></div></article>"
   },
   {
+    "id": "correct-1",
+    "number": "165",
+    "html": "<article id=\"correct-1\"><img src=\"images/0165_correct.webp\" alt=\"correct の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.165</span><h2 lang=\"en\">correct</h2><p class=\"meaning\">正しい、訂正する</p><p class=\"word-meta\">形容詞・動詞 ／ [kəˈrekt]</p><p>The orangutan chose the correct answer.</p><p>オランウータンは正しい答えを選んだ。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/correct-1-1.mp3\" data-word=\"correct\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/correct-1-2.mp3\" data-word=\"The orangutan chose the correct answer.\">🔊 例文</button><section class=\"verb-forms\"><div class=\"verb-heading\"><strong>動詞の活用</strong><span>規則動詞</span></div><dl><div><dt>過去形</dt><dd lang=\"en\">corrected</dd></div><div><dt>過去分詞</dt><dd lang=\"en\">corrected</dd></div><div><dt>ing形</dt><dd lang=\"en\">correcting</dd></div><div><dt>三単現</dt><dd lang=\"en\">corrects</dd></div></dl></section></div></article>"
+  },
+  {
+    "id": "cost-1",
+    "number": "166",
+    "html": "<article id=\"cost-1\"><img src=\"images/0166_cost.webp\" alt=\"cost の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.166</span><h2 lang=\"en\">cost</h2><p class=\"meaning\">費用、費用がかかる</p><p class=\"word-meta\">名詞・動詞 ／ [kɒst]</p><p>The sea otter asked how much the fish would cost.</p><p>ラッコは魚がいくらするのか尋ねた。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/cost-1-1.mp3\" data-word=\"cost\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/cost-1-2.mp3\" data-word=\"The sea otter asked how much the fish would cost.\">🔊 例文</button><section class=\"verb-forms\"><div class=\"verb-heading\"><strong>動詞の活用</strong><span>不規則動詞</span></div><dl><div><dt>過去形</dt><dd lang=\"en\">cost</dd></div><div><dt>過去分詞</dt><dd lang=\"en\">cost</dd></div><div><dt>ing形</dt><dd lang=\"en\">costing</dd></div><div><dt>三単現</dt><dd lang=\"en\">costs</dd></div></dl></section></div></article>"
+  },
+  {
+    "id": "could-1",
+    "number": "167",
+    "html": "<article id=\"could-1\"><img src=\"images/0167_could.webp\" alt=\"could の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.167</span><h2 lang=\"en\">could</h2><p class=\"meaning\">～できた、～できるだろう</p><p class=\"word-meta\">助動詞 ／ [kʊd]</p><p>The little goat could finally jump over the fence.</p><p>子ヤギはようやく柵を飛び越えることができた。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/could-1-1.mp3\" data-word=\"could\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/could-1-2.mp3\" data-word=\"The little goat could finally jump over the fence.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "country-1",
+    "number": "168",
+    "html": "<article id=\"country-1\"><img src=\"images/0168_country.webp\" alt=\"country の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.168</span><h2 lang=\"en\">country</h2><p class=\"meaning\">国、田舎</p><p class=\"word-meta\">名詞 ／ [ˈkʌntri]</p><p>The alpaca lives in a small village in the country.</p><p>アルパカは田舎の小さな村に住んでいる。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/country-1-1.mp3\" data-word=\"country\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/country-1-2.mp3\" data-word=\"The alpaca lives in a small village in the country.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "course-1",
+    "number": "169",
+    "html": "<article id=\"course-1\"><img src=\"images/0169_course.webp\" alt=\"course の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.169</span><h2 lang=\"en\">course</h2><p class=\"meaning\">講座、コース</p><p class=\"word-meta\">名詞 ／ [kɔːs]</p><p>The beaver took a course in woodworking.</p><p>ビーバーは木工の講座を受講した。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/course-1-1.mp3\" data-word=\"course\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/course-1-2.mp3\" data-word=\"The beaver took a course in woodworking.\">🔊 例文</button></div></article>"
+  },
+  {
     "id": "ear-1",
     "number": "220",
     "html": "<article id=\"ear-1\"><img src=\"images/acef13d2e5384e65ef80d5b179cae289.webp\" alt=\"ear の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.220</span><h2 lang=\"en\">ear</h2><p class=\"meaning\">耳</p><p class=\"word-meta\">名詞 ／ [ɪə(r)]</p><p>The cat moved its ear when it heard a small sound.</p><p>ネコは小さな音を聞いて、耳を動かした。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/ear-1-1.mp3\" data-word=\"ear\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/ear-1-2.mp3\" data-word=\"The cat moved its ear when it heard a small sound.\">🔊 例文</button></div></article>"
