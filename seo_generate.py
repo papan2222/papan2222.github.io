@@ -1,4 +1,5 @@
 """Generate static work pages and sitemap. Run from repository root."""
+# Run after Animal English card and MP3 generation so newly published cards are indexed.
 import json, html, re
 from pathlib import Path
 from urllib.parse import quote
