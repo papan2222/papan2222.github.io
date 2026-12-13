@@ -878,5 +878,30 @@
     "id": "neighbour-1",
     "number": "491",
     "html": "<article id=\"neighbour-1\"><img src=\"images/513e49e6f82a26c288ae86e61e1e03d1.webp\" alt=\"neighbour の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.491</span><h2 lang=\"en\">neighbour</h2><p class=\"meaning\">近所の人、隣人</p><p class=\"word-meta\">名詞 ／ [ˈneɪbə(r)]</p><p>Dog saw its neighbour through the fence and wagged its tail.</p><p>イヌはフェンス越しにとなりの動物を見て、しっぽをふった。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/neighbour-1-1.mp3\" data-word=\"neighbour\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/neighbour-1-2.mp3\" data-word=\"Dog saw its neighbour through the fence and wagged its tail.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "cousin-1",
+    "number": "170",
+    "html": "<article id=\"cousin-1\"><img src=\"images/0170_cousin.webp\" alt=\"cousin の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.170</span><h2 lang=\"en\">cousin</h2><p class=\"meaning\">いとこ</p><p class=\"word-meta\">名詞 ／ [ˈkʌzn]</p><p>The little red panda went to visit his cousin.</p><p>子レッサーパンダはいとこに会いに行った。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/cousin-1-1.mp3\" data-word=\"cousin\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/cousin-1-2.mp3\" data-word=\"The little red panda went to visit his cousin.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "cow-1",
+    "number": "171",
+    "html": "<article id=\"cow-1\"><img src=\"images/0171_cow.webp\" alt=\"cow の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.171</span><h2 lang=\"en\">cow</h2><p class=\"meaning\">牛、雌牛</p><p class=\"word-meta\">名詞 ／ [kaʊ]</p><p>The cow gently licked the little rabbit.</p><p>牛は小さなウサギを優しくなめた。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/cow-1-1.mp3\" data-word=\"cow\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/cow-1-2.mp3\" data-word=\"The cow gently licked the little rabbit.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "cream-1",
+    "number": "172",
+    "html": "<article id=\"cream-1\"><img src=\"images/0172_cream.webp\" alt=\"cream の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.172</span><h2 lang=\"en\">cream</h2><p class=\"meaning\">クリーム</p><p class=\"word-meta\">名詞 ／ [kriːm]</p><p>The hedgehog put some cream on the strawberries.</p><p>ハリネズミはイチゴにクリームをかけた。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/cream-1-1.mp3\" data-word=\"cream\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/cream-1-2.mp3\" data-word=\"The hedgehog put some cream on the strawberries.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "create-1",
+    "number": "173",
+    "html": "<article id=\"create-1\"><img src=\"images/0173_create.webp\" alt=\"create の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.173</span><h2 lang=\"en\">create</h2><p class=\"meaning\">創造する、作り出す</p><p class=\"word-meta\">動詞 ／ [kriˈeɪt]</p><p>The raccoon used old bottles to create a beautiful lamp.</p><p>アライグマは古い瓶を使って美しいランプを作った。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/create-1-1.mp3\" data-word=\"create\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/create-1-2.mp3\" data-word=\"The raccoon used old bottles to create a beautiful lamp.\">🔊 例文</button><section class=\"verb-forms\"><div class=\"verb-heading\"><strong>動詞の活用</strong><span>規則動詞</span></div><dl><div><dt>過去形</dt><dd lang=\"en\">created</dd></div><div><dt>過去分詞</dt><dd lang=\"en\">created</dd></div><div><dt>ing形</dt><dd lang=\"en\">creating</dd></div><div><dt>三単現</dt><dd lang=\"en\">creates</dd></div></dl></section></div></article>"
+  },
+  {
+    "id": "culture-1",
+    "number": "174",
+    "html": "<article id=\"culture-1\"><img src=\"images/0174_culture.webp\" alt=\"culture の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.174</span><h2 lang=\"en\">culture</h2><p class=\"meaning\">文化</p><p class=\"word-meta\">名詞 ／ [ˈkʌltʃə(r)]</p><p>The wombat wanted to learn more about Japanese culture.</p><p>ウォンバットは日本の文化についてもっと学びたいと思った。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/culture-1-1.mp3\" data-word=\"culture\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/culture-1-2.mp3\" data-word=\"The wombat wanted to learn more about Japanese culture.\">🔊 例文</button></div></article>"
   }
 ]
