@@ -882,7 +882,7 @@
   {
     "id": "cousin-1",
     "number": "170",
-    "html": "<article id=\"cousin-1\"><img src=\"images/0170_cousin.webp\" alt=\"cousin の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.170</span><h2 lang=\"en\">cousin</h2><p class=\"meaning\">いとこ</p><p class=\"word-meta\">名詞 ／ [ˈkʌzn]</p><p>The little red panda went to visit his cousin.</p><p>子レッサーパンダはいとこに会いに行った。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/cousin-1-1.mp3\" data-word=\"cousin\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/cousin-1-2.mp3\" data-word=\"The little red panda went to visit his cousin.\">🔊 例文</button></div></article>"
+    "html": "<article id=\"cousin-1\"><img src=\"images/0170_cousin.webp\" alt=\"cousin の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.170</span><h2 lang=\"en\">cousin</h2><p class=\"meaning\">いとこ</p><p class=\"word-meta\">名詞 ／ [ˈkʌzn]</p><p>The little red pandas went to visit their cousin.</p><p>子レッサーパンダたちはいとこに会いに行った。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/cousin-1-1.mp3\" data-word=\"cousin\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/cousin-1-2.mp3\" data-word=\"The little red pandas went to visit their cousin.\">🔊 例文</button></div></article>"
   },
   {
     "id": "cow-1",
