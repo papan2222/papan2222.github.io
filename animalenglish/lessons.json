@@ -903,5 +903,30 @@
     "id": "culture-1",
     "number": "174",
     "html": "<article id=\"culture-1\"><img src=\"images/0174_culture.webp\" alt=\"culture の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.174</span><h2 lang=\"en\">culture</h2><p class=\"meaning\">文化</p><p class=\"word-meta\">名詞 ／ [ˈkʌltʃə(r)]</p><p>The wombat wanted to learn more about Japanese culture.</p><p>ウォンバットは日本の文化についてもっと学びたいと思った。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/culture-1-1.mp3\" data-word=\"culture\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/culture-1-2.mp3\" data-word=\"The wombat wanted to learn more about Japanese culture.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "cup-1",
+    "number": "175",
+    "html": "<article id=\"cup-1\"><img src=\"images/0175_cup.webp\" alt=\"cup の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.175</span><h2 lang=\"en\">cup</h2><p class=\"meaning\">カップ、茶わん</p><p class=\"word-meta\">名詞 ／ [kʌp]</p><p>The quokka held a cup of hot tea.</p><p>クオッカは温かい紅茶の入ったカップを手に持っていた。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/cup-1-1.mp3\" data-word=\"cup\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/cup-1-2.mp3\" data-word=\"The quokka held a cup of hot tea.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "customer-1",
+    "number": "176",
+    "html": "<article id=\"customer-1\"><img src=\"images/0176_customer.webp\" alt=\"customer の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.176</span><h2 lang=\"en\">customer</h2><p class=\"meaning\">客、顧客</p><p class=\"word-meta\">名詞 ／ [ˈkʌstəmə(r)]</p><p>The capybara was the bakery's first customer of the day.</p><p>カピバラはそのパン屋の今日最初のお客さんだった。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/customer-1-1.mp3\" data-word=\"customer\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/customer-1-2.mp3\" data-word=\"The capybara was the bakery's first customer of the day.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "cut-1",
+    "number": "177",
+    "html": "<article id=\"cut-1\"><img src=\"images/0177_cut.webp\" alt=\"cut の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.177</span><h2 lang=\"en\">cut</h2><p class=\"meaning\">切る、切れ目</p><p class=\"word-meta\">動詞・名詞 ／ [kʌt]</p><p>The squirrel cut an apple in half.</p><p>リスはリンゴを半分に切った。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/cut-1-1.mp3\" data-word=\"cut\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/cut-1-2.mp3\" data-word=\"The squirrel cut an apple in half.\">🔊 例文</button><section class=\"verb-forms\"><div class=\"verb-heading\"><strong>動詞の活用</strong><span>不規則動詞</span></div><dl><div><dt>過去形</dt><dd lang=\"en\">cut</dd></div><div><dt>過去分詞</dt><dd lang=\"en\">cut</dd></div><div><dt>ing形</dt><dd lang=\"en\">cutting</dd></div><div><dt>三単現</dt><dd lang=\"en\">cuts</dd></div></dl></section></div></article>"
+  },
+  {
+    "id": "dad-1",
+    "number": "178",
+    "html": "<article id=\"dad-1\"><img src=\"images/0178_dad.webp\" alt=\"dad の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.178</span><h2 lang=\"en\">dad</h2><p class=\"meaning\">お父さん、パパ</p><p class=\"word-meta\">名詞 ／ [dæd]</p><p>The little penguin fell asleep beside his dad.</p><p>子ペンギンはお父さんのそばで眠ってしまった。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/dad-1-1.mp3\" data-word=\"dad\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/dad-1-2.mp3\" data-word=\"The little penguin fell asleep beside his dad.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "dance-1",
+    "number": "179",
+    "html": "<article id=\"dance-1\"><img src=\"images/0179_dance.webp\" alt=\"dance の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.179</span><h2 lang=\"en\">dance</h2><p class=\"meaning\">踊る、踊り</p><p class=\"word-meta\">動詞・名詞 ／ [dɑːns]</p><p>The two foxes danced under the moonlight.</p><p>2匹のキツネは月明かりの下で踊った。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/dance-1-1.mp3\" data-word=\"dance\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/dance-1-2.mp3\" data-word=\"The two foxes danced under the moonlight.\">🔊 例文</button><section class=\"verb-forms\"><div class=\"verb-heading\"><strong>動詞の活用</strong><span>規則動詞</span></div><dl><div><dt>過去形</dt><dd lang=\"en\">danced</dd></div><div><dt>過去分詞</dt><dd lang=\"en\">danced</dd></div><div><dt>ing形</dt><dd lang=\"en\">dancing</dd></div><div><dt>三単現</dt><dd lang=\"en\">dances</dd></div></dl></section></div></article>"
   }
 ]
