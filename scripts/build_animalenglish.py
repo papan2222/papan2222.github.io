@@ -1,6 +1,19 @@
 import json, re, html
 from pathlib import Path
+from animalenglish_verb_study import enhance_verb_page
 root=Path('animalenglish')
+def write_generated(path, page):
+    # Do not discard existing SEO breadcrumbs, structured data or responsive
+    # image previews when the generated content itself has not changed.
+    if path.exists():
+        existing=path.read_text(encoding='utf-8')
+        normalized=re.sub(r'<!-- seo-(structured|breadcrumb):start -->.*?<!-- seo-\1:end -->','',existing,flags=re.S)
+        normalized=re.sub(r' data-preview-auto="1" srcset="[^"]*" sizes="[^"]*"','',normalized)
+        normalized=normalized.replace(' decoding="async"','').replace('loading="eager"','loading="lazy"')
+        if normalized == page:
+            return
+    path.write_text(page,encoding='utf-8')
+
 def navigation(previous, following):
     def link(item, direction):
         if item is None:
@@ -27,7 +40,7 @@ def individual(lesson, template, previous=None, following=None):
     page='<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+desc+'</title><meta name="description" content="'+desc+'"><link rel="canonical" href="'+url+'"><meta property="og:title" content="'+desc+'"><meta property="og:image" content="https://papan2222.github.io/animalenglish/images/'+img+'"><meta property="og:url" content="'+url+'"><meta name="twitter:card" content="summary_large_image"><style>'+css+'main{max-width:560px}</style></head><body><header><a href="../">英単語一覧へ戻る</a></header><main>'+nav+'<div id="gallery">'+card+'</div>'+nav+'<p><a href="../">英単語一覧へ戻る</a></p></main><script>const g=document.getElementById("gallery");const player=new Audio();'+script+'</script></body></html>'
     dest=root/'word'
     dest.mkdir(exist_ok=True)
-    (dest/(ident+'.html')).write_text(page,encoding='utf-8')
+    write_generated(dest/(ident+'.html'), enhance_verb_page(page))
 
 def linked_card(lesson):
     url='word/'+lesson['id']+'.html'
@@ -60,6 +73,6 @@ def main():
         entries.sort(key=lambda s:int(re.search(r'No\.(\d+)',s).group(1)))
     output=template.replace('<!-- CARDS -->',''.join(linked_card(x) for x in lessons)).replace('<!-- WORDLIST -->',''.join(entries))
     output=re.sub(r'(<[^>]+id="status"[^>]*>)\d+件',lambda m:m[1]+str(len(lessons))+'件',output)
-    (root/'index.html').write_text(output,encoding='utf-8')
+    write_generated(root/'index.html', output)
     print(f'{len(lessons)} lessons; {len(set(x["number"].split("-")[0] for x in lessons))} numbered entries')
 if __name__=='__main__': main()
