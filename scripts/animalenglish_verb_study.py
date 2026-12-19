@@ -201,7 +201,7 @@ def h(s):
 
 def enhance_verb_page(page):
     """Only individual pages with existing, complete four-form tables are enriched."""
-    if 'class="form-note"' in page:
+    if 'class="verb-study-examples"' in page or 'class="form-note"' in page:
         return page
     section = re.search(r'<section class="verb-forms">.*?</section>', page, re.S)
     if not section:
@@ -216,10 +216,8 @@ def enhance_verb_page(page):
     desc = f'{word}（{meaning}）の活用：過去形 {past}、過去分詞 {pp}、ing形 {ing}、三単現 {third}。動物のイラストと例文、日本語訳で学習。'
     updated = section[0].replace('<strong>動詞の活用</strong>', f'<h3>{h(word)} の活用：過去形・過去分詞・ing形・三単現</h3>')
     updated = updated.replace('<dt>三単現</dt>', '<dt>三単現（3人称単数現在）</dt>')
-    note = '現在進行形は be動詞 ＋ ing形、現在完了形は have / has ＋ 過去分詞で作ります。'
-    if word in NOTES:
-        note += ' ' + NOTES[word]
-    extra = f'<p class="form-note">{h(note)}</p>'
+    note = NOTES.get(word, '')
+    extra = f'<p class="form-note">{h(note)}</p>' if note else ''
     if word in EXAMPLES:
         labels = ["過去形", "過去分詞（現在完了形）", "現在進行形（be動詞 ＋ ing形）", "三単現"]
         if word in ("agree", "believe"):
