@@ -5,6 +5,12 @@ import re
 
 # Four examples in the order past, past participle, -ing form, third person singular.
 EXAMPLES = {
+    "date": [
+        ("The swans dated last summer.", "ハクチョウたちは昨年の夏に付き合っていた。"),
+        ("The swans have dated before.", "ハクチョウたちは以前に付き合ったことがある。"),
+        ("The two swans are dating.", "2羽のハクチョウは付き合っている。"),
+        ("The swan dates its longtime friend.", "そのハクチョウは長年の友達と付き合っている。"),
+    ],
     "add": [
         ("The rabbit added some salt.", "ウサギは塩を少し加えた。"),
         ("The rabbit has added some salt.", "ウサギは塩を少し加えたところだ。"),
@@ -182,6 +188,7 @@ EXAMPLES = {
 }
 
 NOTES = {
+    "date": "名詞の date は「日付」「デート」。動詞では「付き合う、デートする」を意味します。ing形では語末の e を取って dating にします。",
     "agree": "賛成している状態を表すときは、通常、現在形を使います。agreeing は分詞などとしても使われます。",
     "be": "現在形は主語により am / are / is。過去形は was / were。being は一時的な振る舞いを表す進行形などで使います。",
     "believe": "信じているという状態を表すときは通常、進行形にしません。believing は動名詞・分詞として使えます。",

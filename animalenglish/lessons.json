@@ -928,5 +928,30 @@
     "id": "dance-1",
     "number": "179",
     "html": "<article id=\"dance-1\"><img src=\"images/0179_dance.webp\" alt=\"dance の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.179</span><h2 lang=\"en\">dance</h2><p class=\"meaning\">踊る、踊り</p><p class=\"word-meta\">動詞・名詞 ／ [dɑːns]</p><p>The two foxes danced under the moonlight.</p><p>2匹のキツネは月明かりの下で踊った。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/dance-1-1.mp3\" data-word=\"dance\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/dance-1-2.mp3\" data-word=\"The two foxes danced under the moonlight.\">🔊 例文</button><section class=\"verb-forms\"><div class=\"verb-heading\"><strong>動詞の活用</strong><span>規則動詞</span></div><dl><div><dt>過去形</dt><dd lang=\"en\">danced</dd></div><div><dt>過去分詞</dt><dd lang=\"en\">danced</dd></div><div><dt>ing形</dt><dd lang=\"en\">dancing</dd></div><div><dt>三単現</dt><dd lang=\"en\">dances</dd></div></dl></section></div></article>"
+  },
+  {
+    "id": "dancer-1",
+    "number": "180",
+    "html": "<article id=\"dancer-1\"><img src=\"images/0180_dancer.webp\" alt=\"dancer の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.180</span><h2 lang=\"en\">dancer</h2><p class=\"meaning\">ダンサー、踊り手</p><p class=\"word-meta\">名詞 ／ [ˈdɑːnsə(r)]</p><p>The flamingo dreamed of becoming a famous dancer.</p><p>フラミンゴは有名なダンサーになることを夢見ていた。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/dancer-1-1.mp3\" data-word=\"dancer\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/dancer-1-2.mp3\" data-word=\"The flamingo dreamed of becoming a famous dancer.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "dancing-1",
+    "number": "181",
+    "html": "<article id=\"dancing-1\"><img src=\"images/0181_dancing.webp\" alt=\"dancing の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.181</span><h2 lang=\"en\">dancing</h2><p class=\"meaning\">ダンス、踊ること</p><p class=\"word-meta\">名詞 ／ [ˈdɑːnsɪŋ]</p><p>The cockatoo enjoyed dancing to the music.</p><p>オウムは音楽に合わせて踊ることを楽しんだ。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/dancing-1-1.mp3\" data-word=\"dancing\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/dancing-1-2.mp3\" data-word=\"The cockatoo enjoyed dancing to the music.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "dangerous-1",
+    "number": "182",
+    "html": "<article id=\"dangerous-1\"><img src=\"images/0182_dangerous.webp\" alt=\"dangerous の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.182</span><h2 lang=\"en\">dangerous</h2><p class=\"meaning\">危険な</p><p class=\"word-meta\">形容詞 ／ [ˈdeɪndʒərəs]</p><p>The marmot knew it was dangerous to cross the busy road.</p><p>マーモットは交通量の多い道路を渡るのは危険だと分かっていた。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/dangerous-1-1.mp3\" data-word=\"dangerous\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/dangerous-1-2.mp3\" data-word=\"The marmot knew it was dangerous to cross the busy road.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "dark-1",
+    "number": "183",
+    "html": "<article id=\"dark-1\"><img src=\"images/0183_dark.webp\" alt=\"dark の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.183</span><h2 lang=\"en\">dark</h2><p class=\"meaning\">暗い、暗闇</p><p class=\"word-meta\">形容詞・名詞 ／ [dɑːk]</p><p>The fennec was afraid of the dark.</p><p>フェネックは暗闇が怖かった。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/dark-1-1.mp3\" data-word=\"dark\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/dark-1-2.mp3\" data-word=\"The fennec was afraid of the dark.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "date-1",
+    "number": "184",
+    "html": "<article id=\"date-1\"><img src=\"images/0184_date.webp\" alt=\"date の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.184</span><h2 lang=\"en\">date</h2><p class=\"meaning\">日付、デート、デートする</p><p class=\"word-meta\">名詞・動詞 ／ [deɪt]</p><p>The two swans went on a date by the lake.</p><p>2羽のハクチョウは湖畔でデートをした。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/date-1-1.mp3\" data-word=\"date\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/date-1-2.mp3\" data-word=\"The two swans went on a date by the lake.\">🔊 例文</button><section class=\"verb-forms\"><div class=\"verb-heading\"><strong>動詞の活用</strong><span>規則動詞</span></div><dl><div><dt>過去形</dt><dd lang=\"en\">dated</dd></div><div><dt>過去分詞</dt><dd lang=\"en\">dated</dd></div><div><dt>ing形</dt><dd lang=\"en\">dating</dd></div><div><dt>三単現</dt><dd lang=\"en\">dates</dd></div></dl></section></div></article>"
   }
 ]
