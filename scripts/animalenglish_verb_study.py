@@ -206,7 +206,7 @@ CSS = '.verb-heading h3{font-size:16px;line-height:1.5;margin:0}.verb-study-exam
 def h(s):
     return html.escape(s, quote=True)
 
-def enhance_verb_page(page):
+def enhance_verb_page(page, examples=None):
     """Only individual pages with existing, complete four-form tables are enriched."""
     if 'class="verb-study-examples"' in page or 'class="form-note"' in page:
         return page
@@ -225,12 +225,14 @@ def enhance_verb_page(page):
     updated = updated.replace('<dt>三単現</dt>', '<dt>三単現（3人称単数現在）</dt>')
     note = NOTES.get(word, '')
     extra = f'<p class="form-note">{h(note)}</p>' if note else ''
-    if word in EXAMPLES:
+    if examples is None:
+        examples = EXAMPLES.get(word)
+    if examples:
         labels = ["過去形", "過去分詞（現在完了形）", "現在進行形（be動詞 ＋ ing形）", "三単現"]
         if word in ("agree", "believe"):
             labels[2] = "ing形（分詞）" if word == "agree" else "ing形（動名詞）"
         items = []
-        for label, (en, ja) in zip(labels, EXAMPLES[word]):
+        for label, (en, ja) in zip(labels, examples):
             items.append(f'<li><span class="form-label">{h(label)}</span><p lang="en">{h(en)}</p><p>{h(ja)}</p></li>')
         extra += '<section class="verb-study-examples"><h4>活用別の例文</h4><ul>' + ''.join(items) + '</ul></section>'
     updated = updated.replace('</section>', extra + '</section>', 1)

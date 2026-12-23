@@ -40,7 +40,7 @@ def individual(lesson, template, previous=None, following=None):
     page='<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+desc+'</title><meta name="description" content="'+desc+'"><link rel="canonical" href="'+url+'"><meta property="og:title" content="'+desc+'"><meta property="og:image" content="https://papan2222.github.io/animalenglish/images/'+img+'"><meta property="og:url" content="'+url+'"><meta name="twitter:card" content="summary_large_image"><style>'+css+'main{max-width:560px}</style></head><body><header><a href="../">英単語一覧へ戻る</a></header><main>'+nav+'<div id="gallery">'+card+'</div>'+nav+'<p><a href="../">英単語一覧へ戻る</a></p></main><script>const g=document.getElementById("gallery");const player=new Audio();'+script+'</script></body></html>'
     dest=root/'word'
     dest.mkdir(exist_ok=True)
-    write_generated(dest/(ident+'.html'), enhance_verb_page(page))
+    write_generated(dest/(ident+'.html'), enhance_verb_page(page, lesson.get('verb_examples')))
 
 def linked_card(lesson):
     url='word/'+lesson['id']+'.html'
