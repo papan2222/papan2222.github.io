@@ -8,7 +8,7 @@ import tempfile
 from html import escape
 from pathlib import Path
 
-from PIL import Image, ImageOps
+from animalenglish_learning import render
 import build_animalenglish as build
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,7 +37,8 @@ def unique_keys(pairs):
 def lesson(row, master, used):
     require(isinstance(row, dict), 'Each lesson must be an object')
     required = {'number', 'word', 'image', 'pos', 'ipa', 'meaning', 'en', 'ja'}
-    require(set(row) - {'verb'} == required, f'Check fields: {(set(row) - {"verb"}) ^ required}')
+    supplied = set(row) - {'verb', 'learning'}
+    require(supplied == required, f'Check fields: {supplied ^ required}')
     n = row['number']
     require(type(n) is int and n in master and n not in used, f'Invalid or used number: {n}')
     used.add(n)
@@ -50,6 +51,9 @@ def lesson(row, master, used):
     pos, ipa, meaning, en, ja = map(escape, fields(
         [row[k] for k in ('pos', 'ipa', 'meaning', 'en', 'ja')], 5))
     result = dict(id=key, number=str(n))
+    if 'learning' in row:
+        render(row['learning'])
+        result['learning'] = row['learning']
     extra = ''
     verb = bool({'動詞', '自動詞', '他動詞'}.intersection(re.split('[・、/／ ]+', pos)))
     require(verb == ('verb' in row), f'{word}: check pos and verb')
@@ -78,6 +82,7 @@ def lesson(row, master, used):
 
 
 def convert(source, webp, jpg):
+    from PIL import Image, ImageOps
     with Image.open(source, formats=['JPEG', 'PNG', 'WEBP']) as im:
         require(not getattr(im, 'is_animated', False), 'Still images only')
         rgba = ImageOps.exif_transpose(im).convert('RGBA')
@@ -114,7 +119,7 @@ def publish(changes):
         raise
 
 
-def register(batch, temp, dry):
+def prepare(batch, temp):
     rows = json.loads(batch.read_text('utf-8-sig'), object_pairs_hook=unique_keys)
     require(isinstance(rows, list) and rows, 'Expected nonempty JSON array')
     def git(*args):
@@ -131,10 +136,7 @@ def register(batch, temp, dry):
         shutil.copy2(SITE/name, base/name)
     db = base/'lessons.json'
     raw = db.read_text('utf8')
-    old = json.loads(raw)
-    used = {int(x['number'].split('-')[0]) for x in old}
-    keys = {x['id'].lower() for x in old}
-    words = {master[n].casefold() for n in used}
+    old = json.loads(raw, object_pairs_hook=unique_keys)
     originals = {p.relative_to(base): p.read_bytes() for p in
                  [db, base/'index.html', *(base/'word').glob('*.html')]}
     build.root = base
@@ -142,6 +144,14 @@ def register(batch, temp, dry):
     require(all(originals.get(p.relative_to(base)) == p.read_bytes()
                 for p in base.rglob('*.html') if p.name != 'template.html'),
             'Existing pages differ from build. Check checkout and generated files.')
+    return rows, tracked, master, base, db, raw, old, originals
+
+
+def register(batch, temp, dry):
+    rows, tracked, master, base, db, raw, old, originals = prepare(batch, temp)
+    used = {int(x['number'].split('-')[0]) for x in old}
+    keys = {x['id'].lower() for x in old}
+    words = {master[n].casefold() for n in used}
     additions, changes = [], []
     for row in rows:
         item, src = lesson(row, master, used)
@@ -175,13 +185,17 @@ def register(batch, temp, dry):
     print('Preview' if dry else 'Registered', *(x['id'] for x in additions))
 
 
-if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=__doc__)
+def cli(action, description):
+    parser = argparse.ArgumentParser(description=description)
     parser.add_argument('batch', type=Path)
     parser.add_argument('--dry-run', action='store_true')
     args = parser.parse_args()
     try:
         with tempfile.TemporaryDirectory(dir=ROOT) as folder:
-            register(args.batch.resolve(), Path(folder), args.dry_run)
+            action(args.batch.resolve(), Path(folder), args.dry_run)
     except (ValueError, KeyError, TypeError, OSError) as error:
         parser.error(str(error))
+
+
+if __name__ == '__main__':
+    cli(register, __doc__)

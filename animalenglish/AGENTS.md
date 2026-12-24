@@ -51,3 +51,35 @@ number と word は master.tsv に合わせる。ipa は角括弧なし。品詞
    python scripts/check_animal_batch.py 185 ../X-185 --live
 
    --live を省くとローカルのみを検査する。連番各1件を前提とし、枝番があれば別途確認する。公開差分はデプロイ状況を先に確認する。検査成功後に出力されたJPEG 5枚とZIPを利用者に渡す。出力物はコミットしない。
+
+## 学習情報（任意・個別ページ専用）
+
+新規登録では batch.json の各作品に次の例の learning を追加できる。既存作品には次の形式の UTF-8 配列を ../batch/learning.json に保存する。番号は枝番込みの完全一致（例 "12-1"）、または lessons.json の id のどちらか一方を使う。例は書式説明用。
+
+```json
+[
+  {
+    "number": 1,
+    "learning": {
+      "tip": "数量の前の about は「およそ」を表します。",
+      "expressions": [["about ten minutes", "約10分"], ["talk about", "～について話す"], ["how about", "～はどうですか"]],
+      "synonyms": "approximately は about よりも改まった表現です。",
+      "related": "about to do（今にも～しようとしている）"
+    }
+  },
+  {"id": "add-1", "learning": {"related": "addition（名詞・加算）\nsubtract（反意語・引く）"}}
+]
+```
+
+tip（使い方・文法）、synonyms（類義語との違い）、related（関連語・派生語・反意語）はプレーンテキスト。expressions は英語と和訳の組を推奨3〜5件（1〜5件対応）。各項目は省略可能。空欄・null・未知のキー・重複は不可。情報がなければ learning 自体を省く。更新は指定項目だけを置換し、表現リストは残す分も含めて全件指定する。
+
+最新の main で animalenglish の変更をコミット済みにしてから、リポジトリ直下で実行する。
+
+```sh
+python -B scripts/update_animal_learning.py ../batch/learning.json --dry-run
+python -B scripts/update_animal_learning.py ../batch/learning.json
+git diff --stat -- animalenglish
+git diff -- animalenglish/lessons.json
+```
+
+事前確認で対象IDと変更項目を確認する。既存ページと生成結果が違う場合は停止し、書き込み失敗時は元に戻す。lessons.json と対象の word/*.html だけが変わることを確認する。再生成は python -B scripts/build_animalenglish.py を使う。学習情報のみの更新には画像変換・投稿用出力は不要。
