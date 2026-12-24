@@ -2,27 +2,162 @@
   {
     "id": "about-1",
     "number": "1",
-    "html": "<article id=\"about-1\"><img src=\"images/103c5ccd6ab3d742762408eb9492aa69.webp\" alt=\"about の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.1</span><h2 lang=\"en\">about</h2><p class=\"meaning\">〜について、約</p><p class=\"word-meta\">前置詞 ／ [əˈbaʊt]</p><p>Owl thought about the stars all night, and it couldn’t sleep.</p><p>フクロウは星のことをずっと考えていて、眠れなかった。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/about-1-1.mp3\" data-word=\"about\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/about-1-2.mp3\" data-word=\"Owl thought about the stars all night, and it couldn’t sleep.\">🔊 例文</button></div></article>"
+    "html": "<article id=\"about-1\"><img src=\"images/103c5ccd6ab3d742762408eb9492aa69.webp\" alt=\"about の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.1</span><h2 lang=\"en\">about</h2><p class=\"meaning\">〜について、約</p><p class=\"word-meta\">前置詞 ／ [əˈbaʊt]</p><p>Owl thought about the stars all night, and it couldn’t sleep.</p><p>フクロウは星のことをずっと考えていて、眠れなかった。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/about-1-1.mp3\" data-word=\"about\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/about-1-2.mp3\" data-word=\"Owl thought about the stars all night, and it couldn’t sleep.\">🔊 例文</button></div></article>",
+    "learning": {
+      "tip": "aboutは話題や関心の対象を表します。「think about A」で「Aについて考える」という意味になります。数字の前では「約、およそ」を表します。",
+      "expressions": [
+        [
+          "think about",
+          "～について考える"
+        ],
+        [
+          "talk about",
+          "～について話す"
+        ],
+        [
+          "worry about",
+          "～を心配する"
+        ],
+        [
+          "about ten minutes",
+          "約10分"
+        ],
+        [
+          "How about ...?",
+          "～はどうですか？"
+        ]
+      ],
+      "synonyms": "aboutは日常的な表現。regardingは「～に関して」という改まった表現です。数量を表すapproximatelyもaboutよりフォーマルです。",
+      "related": "be about to do：今にも～しようとしている\naround：約、およそ"
+    }
   },
   {
     "id": "above-1",
     "number": "2",
-    "html": "<article id=\"above-1\"><img src=\"images/253dfaedbaf075e203b0ad9620ec8bcf.webp\" alt=\"above の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.2</span><h2 lang=\"en\">above</h2><p class=\"meaning\">〜より上に</p><p class=\"word-meta\">前置詞 ／ [əˈbʌv]</p><p>Bird flew above the trees, and it felt very free.</p><p>トリは木の上を飛んで、とても自由な気分だった。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/above-1-1.mp3\" data-word=\"above\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/above-1-2.mp3\" data-word=\"Bird flew above the trees, and it felt very free.\">🔊 例文</button></div></article>"
+    "html": "<article id=\"above-1\"><img src=\"images/253dfaedbaf075e203b0ad9620ec8bcf.webp\" alt=\"above の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.2</span><h2 lang=\"en\">above</h2><p class=\"meaning\">〜より上に</p><p class=\"word-meta\">前置詞 ／ [əˈbʌv]</p><p>Bird flew above the trees, and it felt very free.</p><p>トリは木の上を飛んで、とても自由な気分だった。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/above-1-1.mp3\" data-word=\"above\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/above-1-2.mp3\" data-word=\"Bird flew above the trees, and it felt very free.\">🔊 例文</button></div></article>",
+    "learning": {
+      "tip": "aboveは基準となる位置や数値よりも上であることを表します。真上にある必要はなく、温度や平均値などにも使えます。",
+      "expressions": [
+        [
+          "above the clouds",
+          "雲より上に"
+        ],
+        [
+          "above sea level",
+          "海抜"
+        ],
+        [
+          "above average",
+          "平均以上"
+        ],
+        [
+          "above zero",
+          "0度より上"
+        ],
+        [
+          "above all",
+          "とりわけ、何よりも"
+        ]
+      ],
+      "synonyms": "aboveは基準より高い位置を表します。overには「真上に」「覆って」「越えて」などの意味もあります。",
+      "related": "below：～より下に（反意語）\noverhead：頭上に\nthe above：上記の内容"
+    }
   },
   {
     "id": "across-1",
     "number": "3",
-    "html": "<article id=\"across-1\"><img src=\"images/cd987240d1656eca8a5a10885edf2eb2.webp\" alt=\"across の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.3</span><h2 lang=\"en\">across</h2><p class=\"meaning\">〜を横切って、〜の向こう側に</p><p class=\"word-meta\">前置詞 ／ [əˈkrɒs]</p><p>Frog jumped across the stream, and it landed on a soft leaf.</p><p>カエルは小川をぴょんと飛びこえて、やわらかい葉の上に着地した。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/across-1-1.mp3\" data-word=\"across\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/across-1-2.mp3\" data-word=\"Frog jumped across the stream, and it landed on a soft leaf.\">🔊 例文</button></div></article>"
+    "html": "<article id=\"across-1\"><img src=\"images/cd987240d1656eca8a5a10885edf2eb2.webp\" alt=\"across の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.3</span><h2 lang=\"en\">across</h2><p class=\"meaning\">〜を横切って、〜の向こう側に</p><p class=\"word-meta\">前置詞 ／ [əˈkrɒs]</p><p>Frog jumped across the stream, and it landed on a soft leaf.</p><p>カエルは小川をぴょんと飛びこえて、やわらかい葉の上に着地した。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/across-1-1.mp3\" data-word=\"across\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/across-1-2.mp3\" data-word=\"Frog jumped across the stream, and it landed on a soft leaf.\">🔊 例文</button></div></article>",
+    "learning": {
+      "tip": "acrossは道路や川などを一方の側から反対側へ横切ることを表します。移動だけでなく、向こう側にある位置も表せます。",
+      "expressions": [
+        [
+          "walk across the street",
+          "通りを歩いて渡る"
+        ],
+        [
+          "swim across the river",
+          "川を泳いで渡る"
+        ],
+        [
+          "across the country",
+          "全国にわたって"
+        ],
+        [
+          "across from",
+          "～の向かい側に"
+        ],
+        [
+          "come across",
+          "～に偶然出会う"
+        ]
+      ],
+      "synonyms": "acrossは一方の側から反対側への移動を表し、throughは森やトンネルなどの内部を通り抜けることを表します。",
+      "related": "cross：横切る（動詞）\ncrossing：横断、横断歩道（名詞）\ncrosswalk：横断歩道（名詞・主に米語）"
+    }
   },
   {
     "id": "action-1",
     "number": "4",
-    "html": "<article id=\"action-1\"><img src=\"images/2c9fe57f76cc127cda23215bb9002dff.webp\" alt=\"action の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.4</span><h2 lang=\"en\">action</h2><p class=\"meaning\">行動、動作</p><p class=\"word-meta\">名詞 ／ [ˈækʃn]</p><p>Lion took action when it saw the falling apple—it jumped and caught it.</p><p>ライオンはリンゴが落ちるのを見て、すぐに動き、飛びついてキャッチした。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/action-1-1.mp3\" data-word=\"action\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/action-1-2.mp3\" data-word=\"Lion took action when it saw the falling apple—it jumped and caught it.\">🔊 例文</button></div></article>"
+    "html": "<article id=\"action-1\"><img src=\"images/2c9fe57f76cc127cda23215bb9002dff.webp\" alt=\"action の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.4</span><h2 lang=\"en\">action</h2><p class=\"meaning\">行動、動作</p><p class=\"word-meta\">名詞 ／ [ˈækʃn]</p><p>Lion took action when it saw the falling apple—it jumped and caught it.</p><p>ライオンはリンゴが落ちるのを見て、すぐに動き、飛びついてキャッチした。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/action-1-1.mp3\" data-word=\"action\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/action-1-2.mp3\" data-word=\"Lion took action when it saw the falling apple—it jumped and caught it.\">🔊 例文</button></div></article>",
+    "learning": {
+      "tip": "「take action」で「行動を起こす、対策を講じる」という意味になります。具体的な個々の行為を表す場合には、複数形のactionsも使われます。",
+      "expressions": [
+        [
+          "take action",
+          "行動を起こす"
+        ],
+        [
+          "immediate action",
+          "即座の行動"
+        ],
+        [
+          "legal action",
+          "法的措置"
+        ],
+        [
+          "an action movie",
+          "アクション映画"
+        ],
+        [
+          "put a plan into action",
+          "計画を実行に移す"
+        ]
+      ],
+      "synonyms": "actionは行動や具体的な措置、activityは一定の活動や取り組みを表します。behaviorは人や動物の振る舞いを表します。",
+      "related": "act：行動する（動詞）\nactive：活動的な（形容詞）\nreaction：反応（名詞）\ninaction：何もしないこと（反意語）"
+    }
   },
   {
     "id": "activity-1",
     "number": "5",
-    "html": "<article id=\"activity-1\"><img src=\"images/97e0a81b3014a11cdca98097de2cf272.webp\" alt=\"activity の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.5</span><h2 lang=\"en\">activity</h2><p class=\"meaning\">活動</p><p class=\"word-meta\">名詞 ／ [ækˈtɪvəti]</p><p>Bear joined the morning activity at the camp, and it danced with joy.</p><p>クマはキャンプの朝の活動に参加して、うれしそうに踊った。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/activity-1-1.mp3\" data-word=\"activity\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/activity-1-2.mp3\" data-word=\"Bear joined the morning activity at the camp, and it danced with joy.\">🔊 例文</button></div></article>"
+    "html": "<article id=\"activity-1\"><img src=\"images/97e0a81b3014a11cdca98097de2cf272.webp\" alt=\"activity の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.5</span><h2 lang=\"en\">activity</h2><p class=\"meaning\">活動</p><p class=\"word-meta\">名詞 ／ [ækˈtɪvəti]</p><p>Bear joined the morning activity at the camp, and it danced with joy.</p><p>クマはキャンプの朝の活動に参加して、うれしそうに踊った。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/activity-1-1.mp3\" data-word=\"activity\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/activity-1-2.mp3\" data-word=\"Bear joined the morning activity at the camp, and it danced with joy.\">🔊 例文</button></div></article>",
+    "learning": {
+      "tip": "activityは活動全般を表す場合には不可算名詞、個別の活動や催しを表す場合には可算名詞として使われます。複数形はactivitiesです。",
+      "expressions": [
+        [
+          "outdoor activities",
+          "屋外活動"
+        ],
+        [
+          "daily activities",
+          "日常の活動"
+        ],
+        [
+          "physical activity",
+          "身体活動"
+        ],
+        [
+          "economic activity",
+          "経済活動"
+        ],
+        [
+          "take part in an activity",
+          "活動に参加する"
+        ]
+      ],
+      "synonyms": "activityは活動や取り組み、taskは達成すべき具体的な作業、eventは開催される行事や出来事を表します。",
+      "related": "active：活動的な（形容詞）\nactively：積極的に（副詞）\nactivate：作動させる、活性化する（動詞）\ninactivity：活動していない状態（反意語）"
+    }
   },
   {
     "id": "actor-1",
