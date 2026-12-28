@@ -24,14 +24,27 @@ if (cards.length) {
   const dayMs = 86400000;
   const start = Date.parse('2026-12-28T00:00:00+09:00');
   const slot = document.getElementById('daily-card');
-  let current, timer;
+  const storageKey = 'animalenglish.lastCard';
+  let currentDay, previousId, timer;
+  try {
+    previousId = sessionStorage.getItem(storageKey);
+  } catch {
+    // Storage may be disabled.
+  }
 
   function updateDaily() {
     const elapsed = Date.now() - start;
     const day = Math.floor(elapsed / dayMs);
-    const source = cards[((day % cards.length) + cards.length) % cards.length];
-    if (source !== current) {
-      current = source;
+    if (day !== currentDay) {
+      currentDay = day;
+      const choices = cards.length > 1 ? cards.filter(c => c.id !== previousId) : cards;
+      const source = choices[Math.floor(Math.random() * choices.length)];
+      previousId = source.id;
+      try {
+        sessionStorage.setItem(storageKey, previousId);
+      } catch {
+        // Still avoid repeats while this page stays open.
+      }
       const card = source.cloneNode(true);
       card.removeAttribute('id');
       card.hidden = false;
