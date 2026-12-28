@@ -1088,5 +1088,147 @@
     "id": "date-1",
     "number": "184",
     "html": "<article id=\"date-1\"><img src=\"images/0184_date.webp\" alt=\"date の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.184</span><h2 lang=\"en\">date</h2><p class=\"meaning\">日付、デート、デートする</p><p class=\"word-meta\">名詞・動詞 ／ [deɪt]</p><p>The two swans went on a date by the lake.</p><p>2羽のハクチョウは湖畔でデートをした。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/date-1-1.mp3\" data-word=\"date\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/date-1-2.mp3\" data-word=\"The two swans went on a date by the lake.\">🔊 例文</button><section class=\"verb-forms\"><div class=\"verb-heading\"><strong>動詞の活用</strong><span>規則動詞</span></div><dl><div><dt>過去形</dt><dd lang=\"en\">dated</dd></div><div><dt>過去分詞</dt><dd lang=\"en\">dated</dd></div><div><dt>ing形</dt><dd lang=\"en\">dating</dd></div><div><dt>三単現</dt><dd lang=\"en\">dates</dd></div></dl></section></div></article>"
+  },
+  {
+    "id": "daughter-1",
+    "number": "185",
+    "learning": {
+      "tip": "daughterは親から見た娘を表し、成人した娘にも使えます。",
+      "expressions": [
+        [
+          "my daughter",
+          "私の娘"
+        ],
+        [
+          "only daughter",
+          "一人娘"
+        ],
+        [
+          "eldest daughter",
+          "長女"
+        ]
+      ],
+      "synonyms": "girlは女の子一般、daughterは親子関係を表します。",
+      "related": "son（息子）\ngranddaughter（孫娘）"
+    },
+    "html": "<article id=\"daughter-1\"><img src=\"images/0185_daughter.webp\" alt=\"daughter の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.185</span><h2 lang=\"en\">daughter</h2><p class=\"meaning\">娘</p><p class=\"word-meta\">名詞 ／ [ˈdɔːtə(r)]</p><p>The mother kangaroo hugged her little daughter.</p><p>母カンガルーは幼い娘を抱きしめた。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/daughter-1-1.mp3\" data-word=\"daughter\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/daughter-1-2.mp3\" data-word=\"The mother kangaroo hugged her little daughter.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "day-1",
+    "number": "186",
+    "learning": {
+      "tip": "spend the day doingで「一日を～して過ごす」という意味になります。",
+      "expressions": [
+        [
+          "all day",
+          "一日中"
+        ],
+        [
+          "every day",
+          "毎日"
+        ],
+        [
+          "the other day",
+          "先日"
+        ],
+        [
+          "day off",
+          "休日"
+        ]
+      ],
+      "synonyms": "dayは一日や昼間、dateは暦上の日付を表します。",
+      "related": "daily（毎日の・毎日）\ndaytime（昼間）\nnight（夜）"
+    },
+    "html": "<article id=\"day-1\"><img src=\"images/0186_day.webp\" alt=\"day の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.186</span><h2 lang=\"en\">day</h2><p class=\"meaning\">日、昼間</p><p class=\"word-meta\">名詞 ／ [deɪ]</p><p>The koala spent the whole day sleeping in a tree.</p><p>コアラは一日中、木の上で眠って過ごした。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/day-1-1.mp3\" data-word=\"day\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/day-1-2.mp3\" data-word=\"The koala spent the whole day sleeping in a tree.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "dear-1",
+    "number": "187",
+    "learning": {
+      "tip": "dearは愛情や親しみを表します。手紙の書き出しのDearは一般的な呼びかけにも使われます。",
+      "expressions": [
+        [
+          "a dear friend",
+          "大切な友人"
+        ],
+        [
+          "Dear Mr. Smith",
+          "スミス様"
+        ],
+        [
+          "hold dear",
+          "大切に思う"
+        ]
+      ],
+      "synonyms": "dearは親愛の情を表し、belovedは深い愛情を表すことが多い語です。",
+      "related": "dearly（心から）\ndearest（最愛の）"
+    },
+    "html": "<article id=\"dear-1\"><img src=\"images/0187_dear.webp\" alt=\"dear の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.187</span><h2 lang=\"en\">dear</h2><p class=\"meaning\">親愛なる、大切な</p><p class=\"word-meta\">形容詞 ／ [dɪə(r)]</p><p>The badger wrote a letter to his dear friend.</p><p>アナグマは大切な友達に手紙を書いた。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/dear-1-1.mp3\" data-word=\"dear\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/dear-1-2.mp3\" data-word=\"The badger wrote a letter to his dear friend.\">🔊 例文</button></div></article>"
+  },
+  {
+    "id": "decide-1",
+    "number": "188",
+    "learning": {
+      "tip": "decide to doは「～することに決める」、decide which ... to doは「どれを～するか決める」という意味です。",
+      "expressions": [
+        [
+          "decide to leave",
+          "出発することに決める"
+        ],
+        [
+          "decide on a plan",
+          "計画を決める"
+        ],
+        [
+          "decide whether to go",
+          "行くかどうか決める"
+        ]
+      ],
+      "synonyms": "decideは決断すること、chooseは選択肢から選ぶことに重点があります。",
+      "related": "decision（決定）\ndecisive（決断力のある）\nindecisive（優柔不断な）"
+    },
+    "verb_examples": [
+      [
+        "The seal decided to wear the red hat.",
+        "アザラシは赤い帽子をかぶることに決めた。"
+      ],
+      [
+        "The seal has decided to stay home.",
+        "アザラシは家にいることに決めた。"
+      ],
+      [
+        "The seal is deciding which hat to wear.",
+        "アザラシはどの帽子をかぶるか決めているところだ。"
+      ],
+      [
+        "The seal decides what to wear every morning.",
+        "アザラシは毎朝何を身につけるか決める。"
+      ]
+    ],
+    "html": "<article id=\"decide-1\"><img src=\"images/0188_decide.webp\" alt=\"decide の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.188</span><h2 lang=\"en\">decide</h2><p class=\"meaning\">決める、決心する</p><p class=\"word-meta\">動詞 ／ [dɪˈsaɪd]</p><p>The little seal couldn&#x27;t decide which hat to wear.</p><p>アザラシの子はどの帽子をかぶるか決められなかった。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/decide-1-1.mp3\" data-word=\"decide\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/decide-1-2.mp3\" data-word=\"The little seal couldn&#x27;t decide which hat to wear.\">🔊 例文</button><section class=\"verb-forms\"><div class=\"verb-heading\"><strong>動詞の活用</strong><span>規則動詞</span></div><dl><div><dt>過去形</dt><dd lang=\"en\">decided</dd></div><div><dt>過去分詞</dt><dd lang=\"en\">decided</dd></div><div><dt>ing形</dt><dd lang=\"en\">deciding</dd></div><div><dt>三単現</dt><dd lang=\"en\">decides</dd></div></dl></section></div></article>"
+  },
+  {
+    "id": "definite-1",
+    "number": "189",
+    "learning": {
+      "tip": "definiteは曖昧さがなく、はっきりしていることを表します。",
+      "expressions": [
+        [
+          "a definite answer",
+          "明確な答え"
+        ],
+        [
+          "a definite plan",
+          "確定した計画"
+        ],
+        [
+          "a definite date",
+          "確定した日付"
+        ]
+      ],
+      "synonyms": "definiteは明確さや確定性、certainは確信や確実性、specificは具体性に重点があります。",
+      "related": "definitely（確かに）\nindefinite（不明確な）"
+    },
+    "html": "<article id=\"definite-1\"><img src=\"images/0189_definite.webp\" alt=\"definite の動物イラスト\" loading=\"lazy\"><div class=\"copy\"><span class=\"number\">No.189</span><h2 lang=\"en\">definite</h2><p class=\"meaning\">明確な、確かな</p><p class=\"word-meta\">形容詞 ／ [ˈdefɪnət]</p><p>The Pallas&#x27;s cat wanted a definite answer.</p><p>マヌルネコは明確な答えを求めていた。</p><button type=\"button\" class=\"speak\" data-audio=\"audio/definite-1-1.mp3\" data-word=\"definite\">🔊 単語</button> <button type=\"button\" class=\"speak\" data-audio=\"audio/definite-1-2.mp3\" data-word=\"The Pallas&#x27;s cat wanted a definite answer.\">🔊 例文</button></div></article>"
   }
 ]
