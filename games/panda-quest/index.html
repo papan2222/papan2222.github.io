@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>パンダクエスト ～消えた黄金の笹～｜無料ブラウザRPG</title>
+<meta name="description" content="パンダのパンと冒険へ。村、竹の森、月影の洞窟を探索して黄金の笹を取り戻す、スマホでも遊べる無料のレトロ風オリジナルRPG。">
+<link rel="canonical" href="https://papan2222.github.io/games/panda-quest/">
+<meta name="theme-color" content="#173c32">
+<style>
+:root{color-scheme:light;--paper:#f6edda;--ink:#243d32;--green:#245947;--gold:#eac36b;--muted:#677568;--border:#c4b58e}
+*{box-sizing:border-box}body{margin:0;background:#e9ead9;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans JP","Yu Gothic",sans-serif;line-height:1.6}button,a{touch-action:manipulation}button{font:inherit;cursor:pointer;color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #d18b3c;outline-offset:3px}button:disabled{opacity:.4;cursor:default}a{color:inherit}header{background:#183e34;color:#faf1d8;padding:15px 20px;border-bottom:3px solid #d5a95b}.head{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:12px;align-items:center}.wordmark{font-weight:850;letter-spacing:.07em;font-size:14px}.back{text-decoration:none;font-size:13px;color:#e7e9d0}.back:hover{text-decoration:underline}main{max-width:1120px;margin:auto;padding:22px 22px 42px}.hero{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:16px}.eyebrow{font-size:12px;letter-spacing:.16em;font-weight:800;color:#536d4c;margin:0 0 2px}.hero h1{font-size:clamp(27px,5vw,43px);line-height:1.08;letter-spacing:-.045em;margin:0;font-weight:900}.subtitle{margin:5px 0 0;font-size:16px;color:#567052;font-weight:700}.hero-note{font-size:13px;max-width:240px;text-align:right;color:#546152;margin:0}.game-shell{background:#213f35;border:2px solid #17362e;border-radius:14px;padding:12px;box-shadow:0 12px 28px #19332622;color:#f9f1df;display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:12px}.screen{position:relative;min-width:0;background:#18372f;border-radius:8px;overflow:hidden;isolation:isolate;border:2px solid #101f1d}.screen canvas#world{display:block;width:100%;height:auto;aspect-ratio:5/3;image-rendering:pixelated;image-rendering:crisp-edges;background:#8eb16d}.map-label{position:absolute;left:10px;top:10px;background:#18362bed;color:#f9edcf;border:1px solid #c8bb8a;border-radius:4px;padding:3px 9px;font-weight:700;font-size:12px;pointer-events:none}.hint-tag{position:absolute;bottom:9px;left:9px;max-width:calc(100% - 18px);font-size:12px;line-height:1.45;padding:4px 8px;border:1px solid #d9cfaa;background:#142e27ee;border-radius:5px;pointer-events:none}.hint-tag:empty{display:none}.overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:12px;background:#102e29bd;z-index:3;overflow:auto}.overlay[hidden]{display:none}.modal{width:min(420px,95%);background:#f5ecd7;color:#213c32;border:3px solid #d5a95b;box-shadow:0 6px 0 #102a24,0 12px 24px #1118;border-radius:10px;padding:20px;text-align:center}.modal h2{font-size:clamp(20px,5vw,31px);line-height:1.2;margin:0 0 6px}.modal p{font-size:14px;margin:10px 0 16px}.modal .mini-art{width:96px;height:96px;image-rendering:pixelated;display:block;margin:0 auto 8px}.primary,.secondary{border:0;border-radius:7px;padding:10px 14px;min-height:42px;font-weight:800}.primary{background:#245947;color:#fff9df;border-bottom:3px solid #153d30}.primary:hover{background:#326c54}.secondary{background:#fff9e7;border:1px solid #bcb18e;color:#314b3c}.secondary:hover{background:#e8dfbf}.actions{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.sidebar{display:flex;flex-direction:column;min-width:0;gap:10px}.panel{border:1px solid #73917c;background:#294f40;padding:11px;border-radius:8px}.playerhead{display:flex;align-items:center;gap:9px;margin-bottom:8px}.avatar{width:48px;height:48px;image-rendering:pixelated;background:#40634a;border-radius:5px;border:1px solid #73917c}.pname{font-size:19px;font-weight:900;line-height:1.2}.small{font-size:12px;color:#d6e0c9}.meter-label{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;margin:4px 0 3px}.meter{height:9px;background:#18352e;border-radius:10px;overflow:hidden}.meter>div{height:100%;background:#9bd16e;border-radius:10px;transition:width .2s}.meter.exp>div{background:#efc668}.meter.sp>div{background:#90cdd0}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:5px 10px;font-size:12px;margin-top:8px}.stats b{color:white;font-size:14px}.quest-label{font-size:11px;font-weight:800;letter-spacing:.08em;color:#e4c777}.quest{font-size:14px;font-weight:750;line-height:1.45;margin:4px 0 0}.panelbuttons{display:grid;grid-template-columns:1fr 1fr;gap:6px}.panelbuttons button{font-size:12px;border:1px solid #81a38a;border-radius:6px;background:#1e3e32;color:#f9efd8;min-height:39px;font-weight:bold}.panelbuttons button:hover{background:#365e4b}.playerinfo{display:flex;gap:8px;align-items:center}.control-area{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:12px;margin-top:12px;align-items:start}.dialogue{background:#f7efd8;border:1px solid #c5b58b;border-radius:10px;padding:14px 16px;min-height:115px;box-shadow:0 4px 10px #19332612}.dialogue .speaker{font-weight:900;font-size:13px;letter-spacing:.04em;color:#2b6a53}.dialogue p{margin:4px 0 0;font-size:14px;min-height:44px}.choices{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.choices:empty{display:none}.choices button{font-size:13px;padding:6px 12px;min-height:38px}.controls{display:flex;gap:13px;justify-content:center;align-items:center;padding:8px;background:#f7efd8;border:1px solid #c5b58b;border-radius:10px}.dpad{display:grid;grid-template-columns:repeat(3,39px);grid-template-rows:repeat(3,34px);gap:3px}.dpad button,.action-key{background:#294e40;border:0;color:white;border-bottom:3px solid #173a2c;border-radius:7px;font-size:18px;font-weight:900;touch-action:none;user-select:none;-webkit-user-select:none}.dpad button:active,.action-key:active{transform:translateY(2px);border-bottom-width:1px}.dpad .up{grid-column:2;grid-row:1}.dpad .left{grid-column:1;grid-row:2}.dpad .center{grid-column:2;grid-row:2;background:#d1c19b;border-radius:50%;width:14px;height:14px;align-self:center;justify-self:center}.dpad .right{grid-column:3;grid-row:2}.dpad .down{grid-column:2;grid-row:3}.action-key{width:74px;height:62px;font-size:13px;background:#b57d40;border-bottom-color:#744b2b}.keyhelp{font-size:11px;color:#667260;margin:5px 0 0;text-align:center}.battle{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:10px;background:linear-gradient(#223c32 0%,#547858 50%,#9dba78 50%,#7da465 100%);z-index:2;overflow:auto;color:#faf3dd}.battle[hidden]{display:none}.battle.cave{background:linear-gradient(#202936 0%,#454957 55%,#726b72 55%,#4e4d56 100%)}.battle-top{display:flex;justify-content:space-between;gap:8px;align-items:center}.battle-status{border:1px solid #d9cba0;background:#203b32e8;border-radius:6px;padding:5px 8px;width:47%;font-size:13px;min-width:0}.battle-status b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.battle-status .meter{height:6px;margin-top:4px}.battle-stage{flex:1;min-height:50px;display:flex;align-items:center;justify-content:space-around;position:relative}.battle-stage canvas{width:clamp(60px,19%,128px);height:auto;image-rendering:pixelated;filter:drop-shadow(0 8px 0 #223a3266)}.battle-stage #enemySprite{width:clamp(72px,24%,155px)}.battle-message{margin:0 0 6px;min-height:26px;background:#1b332beb;padding:5px 9px;border-radius:5px;font-size:12px}.battle-actions{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}.battle-actions button{border:1px solid #b6bd91;background:#f7edce;color:#243b30;border-radius:5px;min-height:35px;padding:4px 3px;font-weight:800;font-size:12px;line-height:1.2}.battle-actions button:not(:disabled):hover{background:#f6d98e}.guide{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:23px}.guide article{border-top:2px solid #a8b194;padding:12px 4px}.guide h2{font-size:16px;margin:0 0 4px}.guide p{font-size:13px;margin:0;color:#596758}.bottom{display:flex;justify-content:space-between;gap:10px;margin-top:14px;font-size:13px;color:#596758}.toast{font-size:12px;color:#e7d6a5;min-height:18px;margin:0}.mobile-location{display:none}
+@media(max-width:760px){main{padding:14px 10px 25px}.hero{margin-bottom:12px}.hero-note{display:none}.game-shell{display:flex;flex-direction:column;padding:8px;gap:8px}.sidebar{display:grid;grid-template-columns:1fr 1fr;gap:7px}.panel{padding:8px}.panel.player{grid-row:span 2}.panelbuttons{align-self:start}.playerhead{margin-bottom:3px}.pname{font-size:16px}.avatar{height:36px;width:36px}.small{font-size:10px}.quest{font-size:12px}.quest-label{font-size:10px}.meter{height:6px}.meter-label{font-size:11px;margin:2px 0}.stats{font-size:11px;margin-top:4px}.stats b{font-size:12px}.control-area{grid-template-columns:1fr;margin-top:8px;gap:8px}.controls{order:-1;justify-content:space-between;padding:7px 24px}.controlwrap{order:-1}.dpad{grid-template-columns:repeat(3,44px);grid-template-rows:repeat(3,33px)}.action-key{width:86px;height:58px}.guide{grid-template-columns:1fr;margin-top:14px;gap:0}.hint-tag{font-size:10px}.map-label{font-size:10px;top:5px;left:5px}.dialogue{min-height:92px;padding:10px 12px}.dialogue p{min-height:0;font-size:13px}.modal{padding:10px}.modal .mini-art{width:56px;height:56px}.modal p{margin:5px 0 8px;font-size:12px}.modal .primary,.modal .secondary{font-size:12px;min-height:31px;padding:5px 10px}.overlay{padding:5px}.battle{padding:5px}.battle-status{font-size:10px;padding:3px 5px}.battle-message{font-size:10px;min-height:0;padding:4px;margin-bottom:4px}.battle-actions{gap:3px}.battle-actions button{font-size:10px;min-height:30px}.toast{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="head"><a class="back" href="/">← ホームページ</a><span class="wordmark">PANDA ADVENTURES</span><a class="back" href="/games/panda-catch/">笹キャッチで遊ぶ</a></div></header>
+<main>
+  <section class="hero"><div><p class="eyebrow">RETRO MINI RPG</p><h1>パンダクエスト</h1><p class="subtitle">〜 消えた黄金の笹 〜</p></div><p class="hero-note">小さな村から、黄金の笹を探す旅へ。</p></section>
+  <section class="game-shell" aria-label="パンダクエスト ゲーム">
+    <div class="screen">
+      <canvas id="world" width="480" height="288" tabindex="0" aria-label="冒険フィールド"></canvas>
+      <div id="mapLabel" class="map-label">笹の里</div><div id="hint" class="hint-tag"></div>
+      <div id="battle" class="battle" hidden>
+        <div class="battle-top">
+          <div class="battle-status"><b>パン <span id="battlePlayerLevel"></span></b><span id="battlePlayerHP"></span><div class="meter"><div id="battlePlayerBar"></div></div></div>
+          <div class="battle-status"><b id="enemyName"></b><span id="enemyHP"></span><div class="meter"><div id="enemyBar"></div></div></div>
+        </div>
+        <div class="battle-stage"><canvas id="playerSprite" width="32" height="32"></canvas><canvas id="enemySprite" width="32" height="32"></canvas></div>
+        <div><p class="battle-message" id="battleMessage" role="status" aria-live="polite"></p><div class="battle-actions"><button data-battle="attack">こうげき</button><button data-battle="skill">笹の一撃<br>SP 2</button><button data-battle="guard">まもる<br>SP +1</button><button data-battle="heal">薬草</button><button data-battle="run">にげる</button></div></div>
+      </div>
+      <div id="overlay" class="overlay">
+        <div class="modal"><canvas class="mini-art" id="titleArt" width="32" height="32"></canvas><h2 id="overlayTitle">黄金の笹を探せ！</h2><p id="overlayText">村の大切な黄金の笹が消えてしまった。<br>パンの小さな冒険が始まります。</p><div id="overlayActions" class="actions"><button id="start" class="primary">冒険を始める</button><button id="continue" class="secondary" hidden>つづきから</button></div></div>
+      </div>
+    </div>
+    <aside class="sidebar">
+      <section class="panel player">
+        <div class="playerhead"><canvas id="avatar" class="avatar" width="32" height="32"></canvas><div><div class="pname">パン <span class="small" id="level">Lv.1</span></div><div class="small" id="equip">竹の杖</div></div></div>
+        <div class="meter-label"><span>HP 体力</span><b id="hpLabel">32 / 32</b></div><div class="meter"><div id="hpBar"></div></div>
+        <div class="meter-label"><span>SP 必殺技</span><b id="spLabel">3 / 3</b></div><div class="meter sp"><div id="spBar"></div></div>
+        <div class="meter-label"><span>EXP 経験</span><b id="xpLabel">0 / 18</b></div><div class="meter exp"><div id="xpBar"></div></div>
+        <div class="stats"><span>こうげき <b id="atkLabel">7</b></span><span>笹コイン <b id="coinsLabel">0</b></span><span>薬草 <b id="herbsLabel">2</b></span><span>宝物 <b id="treasureLabel">―</b></span></div>
+      </section>
+      <section class="panel"><div class="quest-label">つぎの目的</div><p class="quest" id="quest">ダディに話を聞こう。</p><p class="toast" id="saveStatus" aria-live="polite"></p></section>
+      <div class="panelbuttons"><button id="healField">薬草を使う</button><button id="saveBtn">セーブ</button><button id="mapBtn">地図・進み方</button><button id="resetBtn">最初から</button></div>
+    </aside>
+  </section>
+  <section class="control-area">
+    <div class="dialogue" role="status" aria-live="polite"><div class="speaker" id="speaker">冒険のはじまり</div><p id="message">ダディから話を聞いて、村の外へ出てみよう。</p><div class="choices" id="choices"></div></div>
+    <div class="controlwrap"><div class="controls"><div class="dpad" aria-label="移動ボタン"><button class="up" data-move="up" aria-label="上">▲</button><button class="left" data-move="left" aria-label="左">◀</button><span class="center"></span><button class="right" data-move="right" aria-label="右">▶</button><button class="down" data-move="down" aria-label="下">▼</button></div><button id="interact" class="action-key">はなす<br>しらべる</button></div><p class="keyhelp">PC：矢印 / WASD で移動・Space / Enter で調べる</p></div>
+  </section>
+  <section class="guide" aria-label="遊び方">
+    <article><h2>遊び方</h2><p>パンダのパンを動かし、動物や宝箱のそばで「はなす・しらべる」。モンスターと出会ったらコマンドを選んで戦おう。体力が減ったら薬草や宿屋で回復できます。</p></article>
+    <article><h2>冒険のヒント</h2><p>村の東に竹の森、その先に月影の洞窟があります。森の宝箱を開けるには、近くのイノシシを倒しましょう。進行は自動保存され、セーブボタンでも保存できます。戦闘中は数字キー1～5でコマンドを選べます。</p></article>
+  </section>
+  <div class="bottom"><a href="/">ホームへ戻る</a><span>オリジナルミニRPG · 無料 · ログイン不要</span></div>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), world=$("world"), ctx=world.getContext("2d");
+ctx.imageSmoothingEnabled=false;
+const W=20,H=12,T=24, SAVE="panda-quest-v1";
+const dirs={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]};
+const rect=(c,x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x,y,w,h)};
+const rand=(x,y,k=0)=>((Math.imul(x+13,14207)^Math.imul(y+7,38119)^Math.imul(k+1,5689))>>>0)%997;
+function makeMap(fill,border="#"){
+ const a=Array.from({length:H},()=>Array(W).fill(fill));
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++)if(x===0||y===0||x===W-1||y===H-1)a[y][x]=border;
+ return a;
+}
+const area=(a,x,y,w,h,t)=>{for(let j=y;j<y+h;j++)for(let i=x;i<x+w;i++)if(a[j]&&i>=0&&i<W)a[j][i]=t};
+const village=makeMap(".");
+area(village,1,6,19,1,":");area(village,5,3,1,7,":");area(village,11,3,1,7,":");area(village,3,4,13,1,":");area(village,2,2,3,2,"h");area(village,8,2,3,2,"h");area(village,13,2,3,2,"h");area(village,15,8,3,2,"w");area(village,1,9,3,2,"#");area(village,7,9,3,2,"#");
+const forest=makeMap(".");
+area(forest,0,6,20,1,":");area(forest,10,1,1,10,"w");forest[6][10]="=";forest[9][10]="=";
+area(forest,2,1,3,4,"#");area(forest,6,2,2,3,"#");area(forest,3,8,3,3,"#");area(forest,7,9,2,2,"#");area(forest,12,1,2,3,"#");area(forest,16,4,2,2,"#");area(forest,17,8,2,3,"#");
+area(forest,15,3,5,1,":");area(forest,15,3,1,4,":");area(forest,12,8,1,3,":");area(forest,10,9,6,1,":");forest[9][10]="=";forest[6][19]="#";
+const cave=makeMap("c");
+area(cave,0,3,6,1,"c");area(cave,5,1,1,8,"#");cave[3][5]="c";cave[7][5]="c";area(cave,10,4,1,7,"#");cave[8][10]="c";area(cave,14,1,1,5,"#");cave[3][14]="c";area(cave,2,9,3,2,"w");area(cave,16,2,3,2,"w");area(cave,12,9,3,2,"#");
+const maps={
+ village:{name:"笹の里",grid:village,exits:[{x:19,y:6,to:"forest",tx:1,ty:6}],npcs:[{id:"daddy",x:5,y:5,type:"daddy",name:"ダディ"},{id:"papan",x:11,y:7,type:"papan",name:"パパン"},{id:"inn",x:3,y:4,type:"sloth",name:"宿屋のナマケモノ"},{id:"shop",x:14,y:4,type:"wombat",name:"道具屋のウォンバット"}]},
+ forest:{name:"竹の森",grid:forest,exits:[{x:0,y:6,to:"village",tx:18,ty:6},{x:19,y:3,to:"cave",tx:1,ty:3}],npcs:[],chests:[{id:"key",x:15,y:9,name:"月の宝箱"}]},
+ cave:{name:"月影の洞窟",grid:cave,exits:[{x:0,y:3,to:"forest",tx:18,ty:3}],npcs:[],chests:[{id:"supply",x:8,y:2,name:"古い宝箱"}]}
+};
+const enemies=[
+ {id:"moth",map:"forest",x:5,y:5,type:"moth",name:"竹やぶモス",hp:15,atk:4,xp:9,coins:8},
+ {id:"mush",map:"forest",x:8,y:7,type:"mush",name:"おこり茸",hp:20,atk:5,xp:11,coins:10},
+ {id:"boar",map:"forest",x:15,y:8,type:"boar",name:"月のイノシシ",hp:28,atk:7,xp:17,coins:15},
+ {id:"bat",map:"cave",x:7,y:3,type:"bat",name:"月影コウモリ",hp:26,atk:7,xp:15,coins:14},
+ {id:"rock",map:"cave",x:12,y:7,type:"rock",name:"石の番人",hp:35,atk:8,xp:22,coins:19},
+ {id:"boss",map:"cave",x:17,y:7,type:"boss",name:"くいしんぼう大狸",hp:54,atk:10,xp:35,coins:30}
+];
+function newState(){return {v:1,map:"village",x:6,y:7,face:"up",hp:32,sp:3,lvl:1,xp:0,coins:10,herbs:2,staff:false,quest:false,key:false,supply:false,gold:false,cleared:false,defeated:[]}}
+let s=newState(),started=false,battle=null,modal=false,noticeTimer,walkTick=0;
+function maxHP(){return 32+(s.lvl-1)*8}function maxSP(){return 3+Math.floor((s.lvl-1)/2)}function attack(){return 7+(s.lvl-1)*2+(s.staff?3:0)}function xpTarget(){return 18+(s.lvl-1)*12}
+function aliveEnemies(){return enemies.filter(e=>e.map===s.map&&!s.defeated.includes(e.id))}
+function hasSave(){try{return !!load()}catch{return false}}
+function load(){
+ try{const a=JSON.parse(localStorage.getItem(SAVE)||"null");if(!a||a.v!==1||!maps[a.map]||!Array.isArray(a.defeated))return null;
+ if(!Number.isInteger(a.x)||!Number.isInteger(a.y)||a.x<0||a.x>=W||a.y<0||a.y>=H||!Number.isInteger(a.lvl)||a.lvl<1||a.lvl>20||!Number.isFinite(a.hp)||a.hp<1)return null;
+ return {...newState(),...a};
+ }catch{return null}
+}
+function save(silent=false){if(!started||battle)return false;try{localStorage.setItem(SAVE,JSON.stringify(s));if(!silent)notify("セーブしました。");return true}catch{if(!silent)notify("このブラウザでは保存できません。");return false}}
+function notify(t){$("saveStatus").textContent=t;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>$("saveStatus").textContent="",3600)}
+function say(w,t,options=[]){$("speaker").textContent=w;$("message").textContent=t;let a=$("choices");a.replaceChildren();for(const [label,fn] of options){let b=document.createElement("button");b.className="secondary";b.textContent=label;b.addEventListener("click",fn);a.append(b)}}
+function showOverlay(title,desc,choices,art="panda"){
+ modal=true;$("overlayTitle").textContent=title;$("overlayText").textContent=desc;let box=$("overlayActions");box.replaceChildren();for(const [label,fn,primary] of choices){let b=document.createElement("button");b.textContent=label;b.className=primary?"primary":"secondary";b.addEventListener("click",fn);box.append(b)}drawSpriteCanvas($("titleArt"),art);$("overlay").hidden=false;
+}
+function closeOverlay(){modal=false;$("overlay").hidden=true}
+function title(){
+ showOverlay("黄金の笹を探せ！","村の大切な黄金の笹が消えた。パンの小さな冒険が始まります。",[
+ ["冒険を始める",()=>{if(hasSave())showOverlay("新しい冒険？","保存済みの冒険を上書きします。",[["新しく始める",()=>begin(false),true],["戻る",title,false]]);else begin(false)},true],
+ ...(hasSave()?[["つづきから",()=>begin(true),false]]:[])
+ ]);
+}
+function begin(resume){s=resume?(load()||newState()):newState();started=true;battle=null;closeOverlay();$("battle").hidden=true;say("パン",resume?"冒険の続きを始めよう。":"黄金の笹が消えたみたいだ。まずはダディに話を聞こう。");save(true);render();world.focus?.({preventScroll:true})}
+function reset(){showOverlay("最初から遊ぶ？","現在の冒険データを上書きします。",[["最初から",()=>begin(false),true],["やめる",closeOverlay,false]])}
+function questText(){if(s.cleared)return "冒険クリア！ 村を自由に歩こう。";if(s.gold)return "黄金の笹をダディに届けよう。";if(!s.quest)return "村のダディに話を聞こう。";if(!s.key)return "竹の森で月の鍵を見つけよう。";return "月影の洞窟で黄金の笹を探そう。"}
+function ui(){
+ $("level").textContent="Lv."+s.lvl;$("equip").textContent=s.staff?"丈夫な竹の杖":"竹の杖";$("hpLabel").textContent=s.hp+" / "+maxHP();$("spLabel").textContent=s.sp+" / "+maxSP();$("xpLabel").textContent=s.xp+" / "+xpTarget();
+ $("hpBar").style.width=(s.hp/maxHP()*100)+"%";$("spBar").style.width=(s.sp/maxSP()*100)+"%";$("xpBar").style.width=Math.min(100,s.xp/xpTarget()*100)+"%";$("atkLabel").textContent=attack();$("coinsLabel").textContent=s.coins;$("herbsLabel").textContent=s.herbs;$("treasureLabel").textContent=s.gold?"黄金の笹":s.key?"月の鍵":"―";$("quest").textContent=questText();$("mapLabel").textContent=maps[s.map].name;$("healField").disabled=!started||!!battle||s.herbs===0||s.hp===maxHP();$("saveBtn").disabled=!started||!!battle;$("resetBtn").disabled=!!battle;$("mapBtn").disabled=!!battle||!started;
+}
+function drawTile(c,x,y,t,px,py){
+ const p=(a,b,w,h,col)=>rect(c,px+a,py+b,w,h,col),seed=rand(x,y);
+ if(s.map==="cave"){
+  p(0,0,T,T,t==="#"?"#3e4250":"#77717a");
+  if(t==="#"){p(0,0,24,4,"#5a5563");p(0,5,24,2,"#2b303b");p(0,15,24,3,"#343845");p(seed%13,7,3,6,"#4c4a58");}
+  else if(t==="w"){p(0,0,24,24,"#344b65");p(2,6,9,2,"#657997");p(12,15,10,2,"#4e6b90");p(0,20,5,2,"#7186a0");}
+  else{p(seed%17,seed%13,3,2,"#90828a");p((seed+11)%18,(seed+4)%18,3,2,"#625b69");}
+  return;
+ }
+ p(0,0,T,T,t===":"?"#d3b98a":"#94b36d");
+ if(t===":"){p(0,0,24,2,"#dfc79b");p(seed%20,(seed+7)%20,3,2,"#bca174");p((seed+7)%20,(seed+2)%20,2,2,"#e5cda3");}
+ else if(t==="#" ){p(0,0,24,24,"#789d5d");p(10,16,5,7,"#715541");p(5,5,15,14,"#285b43");p(2,9,20,8,"#316f49");p(6,2,13,8,"#42845a");p(9,4,6,3,"#74a96a");p(4,12,5,3,"#4b8b58");}
+ else if(t==="h"){p(0,0,24,24,"#b5a477");p(2,2,20,20,"#dbb579");p(3,2,18,6,"#9f674b");p(0,0,24,4,"#715441");p(4,10,7,7,"#735b4b");p(5,11,5,5,"#f6da9c");p(14,12,5,9,"#80583c");}
+ else if(t==="w"){p(0,0,24,24,"#548aa3");p(0,0,24,2,"#8cb6b4");p(seed%10,5,8,2,"#8ac0c2");p(9,15,10,2,"#72acb4");}
+ else if(t==="="){p(0,0,24,24,"#588da3");p(0,3,24,18,"#ad8655");for(let i=0;i<24;i+=6){p(i,3,1,18,"#684b3b");}p(0,3,24,2,"#d8b575");p(0,19,24,2,"#805b3e");}
+ else{p(seed%19,(seed+2)%19,2,3,"#739c5a");p((seed+8)%19,(seed+12)%20,2,2,"#a7c47d");if(seed%9===0){p(12,12,2,2,"#f6e4a3");p(13,11,1,4,"#f2cf7d");}}
+}
+function sprite(c,type,x,y,scale=1,face="down"){
+ const p=(a,b,w,h,col)=>rect(c,x+a*scale,y+b*scale,w*scale,h*scale,col);
+ const dark="#27332f",cream="#fff1d7",shade="#d9d1b4",light="#feefcf";
+ // Original 32×32 pixel sprites. Each style has its own silhouette.
+ if(type==="panda"||type==="daddy"||type==="papan"){
+  const scarf=type==="daddy"?"#7c9958":type==="papan"?"#d3a34c":"#b96b47";
+  p(8,27,7,3,"#26372e");p(17,27,7,3,"#26372e");p(8,17,16,12,dark);p(11,19,10,9,cream);p(5,17,5,9,dark);p(22,17,5,9,dark);
+  p(5,4,7,7,dark);p(20,4,7,7,dark);p(7,7,18,13,cream);p(5,10,22,7,cream);p(9,18,14,3,shade);
+  if(face==="up"&&type==="panda"){p(7,10,18,8,cream);p(9,18,14,2,shade)}
+  else{p(8,11,5,5,dark);p(19,11,5,5,dark);p(10,12,2,2,"#faf0d5");p(20,12,2,2,"#faf0d5");p(14,15,4,3,dark);p(13,18,6,1,"#9f896b");if(type==="daddy"){p(7,12,7,1,"#786d56");p(18,12,7,1,"#786d56");p(14,12,4,1,"#786d56")}}
+  p(10,20,12,3,scarf);p(20,22,3,5,scarf);
+  if(type==="papan"){p(10,5,12,3,"#d9b44c");p(13,2,7,4,"#f3d36d")}
+ }else if(type==="wombat"||type==="sloth"){
+  const body=type==="wombat"?"#9a7961":"#a89a76",d="#645746";
+  p(7,8,18,17,body);p(5,6,7,8,d);p(20,6,7,8,d);p(9,18,14,9,body);p(7,25,7,4,d);p(18,25,7,4,d);p(9,10,14,12,light);p(10,13,4,4,d);p(18,13,4,4,d);p(14,17,4,3,d);p(7,21,18,3,type==="wombat"?"#728e6a":"#8b6d87");p(12,23,8,4,"#ead4a5");
+ }else if(type==="moth"){
+  p(3,7,9,14,"#d6b75e");p(0,12,8,12,"#b88b4a");p(20,7,9,14,"#d6b75e");p(24,12,8,12,"#b88b4a");p(7,12,6,5,"#f6da79");p(19,12,6,5,"#f6da79");p(13,7,6,19,"#5e6b4f");p(12,5,8,5,"#9e9366");p(10,2,2,6,"#614d42");p(20,2,2,6,"#614d42");p(14,9,1,2,dark);p(17,9,1,2,dark);
+ }else if(type==="mush"){
+  p(10,13,12,15,"#dfc998");p(7,10,18,8,"#a56360");p(4,6,24,9,"#b96560");p(9,3,14,6,"#c77d67");p(9,7,4,3,"#f2d6a4");p(19,5,4,3,"#f2d6a4");p(12,18,3,3,dark);p(18,18,3,3,dark);p(14,23,5,1,"#9d7963");p(8,27,7,3,"#77634f");p(18,27,7,3,"#77634f");
+ }else if(type==="boar"){
+  p(4,10,24,15,"#a47b61");p(6,6,8,8,"#805b4d");p(20,6,8,8,"#805b4d");p(3,15,9,8,"#d3a27b");p(6,17,2,2,"#755544");p(11,13,3,3,dark);p(3,22,3,4,"#f7e2b0");p(9,23,5,6,"#685044");p(21,23,5,6,"#685044");p(27,11,3,4,"#805b4d");
+ }else if(type==="bat"){
+  p(0,7,12,12,"#74688e");p(20,7,12,12,"#74688e");p(3,10,9,9,"#9b84ab");p(20,10,9,9,"#9b84ab");p(7,18,7,5,"#514967");p(18,18,7,5,"#514967");p(11,9,10,15,"#504a65");p(10,5,5,7,"#625576");p(17,5,5,7,"#625576");p(13,13,2,2,"#f5d18c");p(17,13,2,2,"#f5d18c");p(14,19,4,2,"#ddd0b1");
+ }else if(type==="rock"){
+  p(6,6,20,19,"#656d78");p(9,3,14,5,"#878d8c");p(3,13,8,10,"#858b8c");p(22,13,8,10,"#858b8c");p(8,23,8,7,"#454d56");p(17,23,8,7,"#454d56");p(10,9,12,8,"#4e5a63");p(12,11,3,3,"#f3c975");p(18,11,3,3,"#f3c975");p(13,20,6,3,"#9e9b91");
+ }else if(type==="boss"){
+  p(4,4,7,9,"#634a3a");p(21,4,7,9,"#634a3a");p(6,8,20,14,"#a07b55");p(3,13,26,10,"#8d694e");p(10,9,12,15,"#e3caa2");p(6,12,7,6,"#493b37");p(19,12,7,6,"#493b37");p(9,13,2,2,"#f8dca1");p(21,13,2,2,"#f8dca1");p(14,17,4,3,"#43382f");p(7,22,18,8,"#8d694e");p(10,22,12,7,"#ddc8a3");p(27,21,4,7,"#b18a5e");p(27,24,4,2,"#493b37");p(5,27,8,4,"#493b37");p(20,27,8,4,"#493b37");
+ }else if(type==="gold"){
+  p(9,2,6,27,"#b58439");p(10,2,3,27,"#f7d477");p(15,3,11,4,"#f7d477");p(17,8,12,4,"#eed08a");p(2,11,8,4,"#e9b64c");p(4,20,6,4,"#f4d778");p(8,5,8,2,"#fff0ab");p(8,15,8,2,"#fff0ab");p(8,25,8,2,"#fff0ab");
+ }
+}
+function drawSpriteCanvas(canvas,type){const c=canvas.getContext("2d");c.clearRect(0,0,canvas.width,canvas.height);c.imageSmoothingEnabled=false;sprite(c,type,0,0,1)}
+function entitySprite(type,x,y,face){ctx.save();rect(ctx,x*T+5,y*T+19,14,3,"#233b3040");sprite(ctx,type,x*T,y*T,.75,face);ctx.restore()}
+function drawChest(x,y,opened){
+ const p=(a,b,w,h,col)=>rect(ctx,x*T+a,y*T+b,w,h,col);p(3,19,18,3,"#263b3b55");p(4,9,16,11,"#6c4935");p(3,6,18,7,"#ab7448");p(4,7,16,3,"#d6a45a");p(4,13,16,2,"#513e35");p(10,11,4,6,"#f1c469");if(opened){p(3,2,18,6,"#8d5e40");p(4,8,16,5,"#352f2b")}
+}
+function marker(x,y,col="#e8cd78"){
+ const px=x*T+12,py=y*T+2;rect(ctx,px-2,py,4,5,col);rect(ctx,px-1,py+6,2,2,col);
+}
+function drawWorld(){
+ const m=maps[s.map];ctx.clearRect(0,0,world.width,world.height);
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++)drawTile(ctx,x,y,m.grid[y][x],x*T,y*T);
+ for(const e of m.exits){const x=e.x*T,y=e.y*T;rect(ctx,x+3,y+8,18,8,"#f1dfa288");rect(ctx,x+7,y+11,10,2,"#f7ebbd");rect(ctx,x+(e.x===0?6:16),y+9,2,6,"#f7ebbd")}
+ for(const a of m.chests||[]){drawChest(a.x,a.y,a.id==="key"?s.key:s.supply);if(!(a.id==="key"?s.key:s.supply))marker(a.x,a.y)}
+ for(const n of m.npcs){entitySprite(n.type,n.x,n.y);marker(n.x,n.y,"#f5ead0")}
+ for(const e of aliveEnemies()){entitySprite(e.type,e.x,e.y);marker(e.x,e.y,"#ea9b71")}
+ if(s.gold&&s.map==="cave"){} // Treasure travels with the player after the final battle.
+ entitySprite("panda",s.x,s.y,s.face);
+}
+function nearest(){
+ const m=maps[s.map],all=[...m.npcs.map(x=>({...x,kind:"npc"})),...(m.chests||[]).map(x=>({...x,kind:"chest"})),...aliveEnemies().map(x=>({...x,kind:"enemy"}))];
+ const [dx,dy]=dirs[s.face]||dirs.down;
+ return all.find(e=>e.x===s.x+dx&&e.y===s.y+dy)||all.find(e=>Math.abs(e.x-s.x)+Math.abs(e.y-s.y)<=1);
+}
+function render(){drawWorld();ui();const n=nearest();$("hint").textContent=started&&!battle&&n?(n.kind==="enemy"?"戦う：":"調べる：")+n.name:""}
+function blocked(x,y){return !maps[s.map].grid[y]||!maps[s.map].grid[y][x]||["#","w","h"].includes(maps[s.map].grid[y][x])||maps[s.map].npcs.some(n=>n.x===x&&n.y===y)||(maps[s.map].chests||[]).some(n=>n.x===x&&n.y===y)}
+function move(d){
+ if(!started||battle||modal)return;
+ s.face=d;const [dx,dy]=dirs[d],x=s.x+dx,y=s.y+dy,m=maps[s.map];const en=aliveEnemies().find(e=>e.x===x&&e.y===y);if(en){startBattle(en);return}
+ if(blocked(x,y)){render();return}
+ $("choices").replaceChildren();const ex=m.exits.find(e=>e.x===x&&e.y===y);
+ if(ex){
+  if(s.map==="village"&&!s.quest){say("パン","先にダディに話を聞こう。");render();return}
+  if(ex.to==="cave"&&!s.key){say("月の扉","鍵がかかっている。森に月の鍵があるらしい。");render();return}
+  s.map=ex.to;s.x=ex.tx;s.y=ex.ty;
+  say("パン",ex.to==="village"?"笹の里に戻ってきた。":ex.to==="forest"?"竹の森。川の向こうにも道が続いている。":"洞窟の奥から、不思議な光が見える。");
+ }else{s.x=x;s.y=y}
+ if(++walkTick%3===0||ex)save(true);render();
+}
+function interact(){
+ if(!started||battle||modal)return;const n=nearest();if(!n){say("パン","近くに話せる動物や宝箱はないみたい。");return}
+ if(n.kind==="enemy"){startBattle(n);return}
+ if(n.kind==="chest"){
+  if(n.id==="key"){
+   if(s.key)say("月の宝箱","空の宝箱だ。");
+   else if(!s.defeated.includes("boar"))say("月の宝箱","月のイノシシが守っている。先に近くのイノシシを倒そう。");
+   else{s.key=true;say("パン","月の鍵を手に入れた！ 森の北東にある洞窟の扉を開けられそうだ。");}
+  }else if(s.supply)say("古い宝箱","空の宝箱だ。");
+  else{s.supply=true;s.herbs+=2;s.coins+=12;say("パン","薬草2個と笹コイン12枚を手に入れた！")}
+  save(true);render();return;
+ }
+ switch(n.id){
+  case "daddy":
+   if(s.gold&&!s.cleared){s.cleared=true;say("ダディ","おかえり、パン！ 黄金の笹が戻った。村のみんなが喜んでいるよ。");save(true);render();showOverlay("冒険クリア！","黄金の笹を取り戻した！ パンは笹の里の小さな勇者になりました。 レベル "+s.lvl+"・笹コイン "+s.coins+" 枚。",[["村を歩く",closeOverlay,true],["もう一度遊ぶ",reset,false]],"gold");return}
+   if(s.cleared)say("ダディ","今日も笹がおいしいね。おつかれさま、パン。");
+   else if(!s.quest){s.quest=true;say("ダディ","村の黄金の笹がなくなった。竹の森の奥から怪しい物音がしたんじゃ。東の道から探しに行ってくれないか。");}
+   else say("ダディ","森のモンスターには気をつけるんじゃ。危なくなったら宿屋へ戻っておいで。");
+   break;
+  case "papan":say("パパン","森の北東に洞窟があるんだって。でも月の鍵がないと入れないみたい。森で宝箱を見たよ！");break;
+  case "inn":say(n.name,"あわてなくていいよ。ひと休みしていくかい？（無料）",[["休む",()=>{s.hp=maxHP();s.sp=maxSP();say(n.name,"ゆっくり休んだ。体力とSPが全回復！");save(true);render()}],["また今度",()=>say(n.name,"いつでもおいで。")]]);break;
+  case "shop":
+   say(n.name,"備えあれば憂いなし！ いい道具があるよ。",[
+    ["薬草 6枚",()=>buy("herb")],
+    [s.staff?"杖は購入済み":"丈夫な杖 18枚",()=>buy("staff")],
+    ["また今度",()=>say(n.name,"気をつけていってらっしゃい！")]
+   ]);break;
+ }
+ save(true);render();
+}
+function buy(item){
+ if(item==="staff"&&s.staff){say("ウォンバット","もう丈夫な杖を持っているよ。");return}
+ let cost=item==="herb"?6:18;if(s.coins<cost){say("ウォンバット","笹コインが足りないよ。");return}
+ s.coins-=cost;if(item==="herb")s.herbs++;else s.staff=true;say("ウォンバット",item==="herb"?"薬草を1個買った！":"丈夫な竹の杖を装備した！ 攻撃力が3上がった。");save(true);render();
+}
+function heal(){if(!started||battle||modal||s.herbs<1||s.hp>=maxHP())return;s.herbs--;s.hp=Math.min(maxHP(),s.hp+18);say("パン","薬草を使った！ 体力を回復した。");save(true);render()}
+function startBattle(e){
+ if(!started||battle||modal)return;
+ battle={e,hp:e.hp,turn:0};$("battle").classList.toggle("cave",s.map==="cave");$("battle").hidden=false;
+ drawSpriteCanvas($("playerSprite"),"panda");drawSpriteCanvas($("enemySprite"),e.type);$("battleMessage").textContent=e.name+" が現れた！";battleUI();ui();$("hint").textContent="";
+}
+function battleUI(){
+ if(!battle)return;const e=battle.e;$("battlePlayerLevel").textContent="Lv."+s.lvl;$("battlePlayerHP").textContent="HP "+s.hp+"/"+maxHP()+"　SP "+s.sp;$("battlePlayerBar").style.width=(s.hp/maxHP()*100)+"%";
+ $("enemyName").textContent=e.name;$("enemyHP").textContent="HP "+Math.max(0,battle.hp)+"/"+e.hp;$("enemyBar").style.width=Math.max(0,battle.hp/e.hp*100)+"%";document.querySelector('[data-battle="skill"]').disabled=s.sp<2;document.querySelector('[data-battle="heal"]').disabled=s.herbs<1||s.hp===maxHP();ui();
+}
+const roll=(low,high)=>low+Math.floor(Math.random()*(high-low+1));
+function battleAction(action){
+ if(!battle||modal)return;let b=battle,e=b.e,log="",guard=false;
+ if(action==="run"){battle=null;$("battle").hidden=true;say("パン","いったん引き返した。準備を整えてから挑もう。");s.sp=Math.min(maxSP(),s.sp+1);save(true);render();return}
+ if(action==="attack"){let dmg=Math.max(1,attack()+roll(-1,2));b.hp-=dmg;log=dmg+" ダメージ！";}
+ else if(action==="skill"&&s.sp>=2){s.sp-=2;let dmg=Math.round(attack()*1.75)+roll(0,2);b.hp-=dmg;log="笹の一撃！ "+dmg+" ダメージ！";}
+ else if(action==="guard"){guard=true;s.sp=Math.min(maxSP(),s.sp+1);log="身を守った。SP回復！";}
+ else if(action==="heal"&&s.herbs>0&&s.hp<maxHP()){s.herbs--;s.hp=Math.min(maxHP(),s.hp+18);log="薬草で体力回復！";}
+ else return;
+ if(b.hp<=0){victory(e,log);return}
+ b.turn++;let heavy=e.id==="boss"&&b.turn%3===0;let dmg=Math.max(1,e.atk+roll(-1,1)+(heavy?4:0)-Math.floor((s.lvl-1)/2));if(guard)dmg=Math.max(1,Math.floor(dmg/3));s.hp=Math.max(0,s.hp-dmg);
+ if(s.hp<=0){defeat(e);return}
+ $("battleMessage").textContent=log+" "+(heavy?"大狸の突進！ ":"相手の攻撃！ ")+dmg+" ダメージを受けた。";battleUI();
+}
+function victory(e,log){
+ battle=null;$("battle").hidden=true;s.defeated.push(e.id);s.xp+=e.xp;s.coins+=e.coins;s.sp=Math.min(maxSP(),s.sp+1);
+ let extra="";while(s.xp>=xpTarget()){s.xp-=xpTarget();s.lvl++;s.hp=maxHP();s.sp=maxSP();extra+=" レベル "+s.lvl+" に上がった！ 体力全回復！"}
+ if(e.id==="boss"){s.gold=true;extra+=" 黄金の笹を取り戻した！ ダディのところへ帰ろう。"}
+ else if(e.id==="boar"){extra+=" 月の宝箱を開けられるようになった！"}
+ say("勝利！",log+" "+e.name+" を追い払った。経験値"+e.xp+"、笹コイン"+e.coins+"枚。"+extra);save(true);render();
+}
+function defeat(e){
+ battle=null;$("battle").hidden=true;s.map="village";s.x=6;s.y=7;s.face="up";s.hp=maxHP();s.sp=maxSP();s.coins=Math.floor(s.coins/2);save(true);render();say("ダディ","大丈夫かい？ 村で休んで回復したよ。笹コインは半分になったけど、経験や宝物は残っている。");showOverlay("パンは村に帰った","体力がなくなってしまった。道具や薬草を準備して、また挑戦しよう。",[["冒険を続ける",closeOverlay,true]]);
+}
+function showMap(){
+ if(!started||battle||modal)return;
+ showOverlay("冒険の地図","笹の里 →（東）竹の森 →（北東）月影の洞窟。森の月のイノシシを倒し、宝箱から鍵を手に入れて洞窟へ。黄金の笹を手に入れたら村のダディに届けよう。",[["閉じる",closeOverlay,true]],"gold")
+}
+$("interact").addEventListener("click",interact);$("healField").addEventListener("click",heal);$("saveBtn").addEventListener("click",()=>save());$("resetBtn").addEventListener("click",()=>{if(started&&!battle&&!modal)reset()});$("mapBtn").addEventListener("click",showMap);
+document.querySelectorAll("[data-battle]").forEach(el=>el.addEventListener("click",()=>battleAction(el.dataset.battle)));
+let hold=null,delay=null;
+function stopHold(){clearInterval(hold);clearTimeout(delay);hold=null;delay=null}
+document.querySelectorAll("[data-move]").forEach(el=>{
+ el.addEventListener("pointerdown",e=>{e.preventDefault();stopHold();el.setPointerCapture(e.pointerId);move(el.dataset.move);delay=setTimeout(()=>{hold=setInterval(()=>move(el.dataset.move),130)},270)});
+ el.addEventListener("pointerup",stopHold);el.addEventListener("pointercancel",stopHold);el.addEventListener("lostpointercapture",stopHold);
+ el.addEventListener("click",e=>{if(e.detail===0)move(el.dataset.move)})
+});
+let lastMove=0;
+document.addEventListener("keydown",e=>{
+ const key=e.key.toLowerCase();const d={arrowup:"up",w:"up",arrowdown:"down",s:"down",arrowleft:"left",a:"left",arrowright:"right",d:"right"}[key];
+ if(!started||modal)return;if(d&&!battle){e.preventDefault();world.focus?.({preventScroll:true});let now=Date.now();if(!e.repeat||now-lastMove>110){move(d);lastMove=now}return}
+ if((key===" "||key==="enter")&&!battle&&e.target.tagName!=="BUTTON"){e.preventDefault();if(!e.repeat)interact()}
+ if(battle&&!e.repeat){let a={"1":"attack","2":"skill","3":"guard","4":"heal","5":"run"}[key];if(a){e.preventDefault();battleAction(a)}}
+});
+window.addEventListener("blur",stopHold);window.addEventListener("pagehide",()=>save(true));
+drawSpriteCanvas($("avatar"),"panda");render();title();
+</script>
+</body>
+</html>
