@@ -1,0 +1,42 @@
+{
+  "backgrounds": {
+    "ashtail_roots": "backgrounds/ashtail_roots.webp",
+    "cedar": "backgrounds/cedar.webp",
+    "cedar_dawn": "backgrounds/cedar_dawn.webp",
+    "cedar_night": "backgrounds/cedar_night.webp",
+    "den_dawn": "backgrounds/den_dawn.webp",
+    "den_inside": "backgrounds/den_inside.webp",
+    "den_mouth": "backgrounds/den_mouth.webp",
+    "den_shadow": "backgrounds/den_shadow.webp",
+    "forest_dark": "backgrounds/forest_dark.webp",
+    "forest_dawn": "backgrounds/forest_dawn.webp",
+    "forest_dusk": "backgrounds/forest_dusk.webp",
+    "forest_edge": "backgrounds/forest_edge.webp",
+    "fork": "backgrounds/fork.webp",
+    "fork_shadow": "backgrounds/fork_shadow.webp",
+    "hollow": "backgrounds/hollow.webp",
+    "hollow_black": "backgrounds/hollow_black.webp",
+    "hollow_edge": "backgrounds/hollow_edge.webp",
+    "hollow_mist": "backgrounds/hollow_mist.webp",
+    "memory_cubs": "backgrounds/memory_cubs.webp",
+    "ridge": "backgrounds/ridge.webp",
+    "ridge_at_dawn_ash": "backgrounds/ridge_at_dawn_ash.webp",
+    "ridge_dawn": "backgrounds/ridge_dawn.webp",
+    "ridge_night": "backgrounds/ridge_night.webp",
+    "stream": "backgrounds/stream.webp",
+    "stream_shadow": "backgrounds/stream_shadow.webp",
+    "stream_wind": "backgrounds/stream_wind.webp",
+    "tracks": "backgrounds/tracks.webp",
+    "tracks_shadow": "backgrounds/tracks_shadow.webp"
+  },
+  "bgm": {
+    "intro": "audio/intro.mp3",
+    "tension": "audio/tension.mp3",
+    "climax": "audio/climax.mp3",
+    "dawn": "audio/dawn.mp3"
+  },
+  "sfx": {
+    "mother_call": "audio/mother_call.mp3",
+    "reply_echo": "audio/reply_echo.mp3"
+  }
+}
