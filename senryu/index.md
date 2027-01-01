@@ -7,6 +7,8 @@ title: パンダの英語川柳
 
 *Gentle English Haiku Inspired by a Plush Panda*
 
+川柳の次は、[日英対訳で読むホラーノベル『鳴いてはいけない夜』](/animal-nightmares/episode01/)へ。
+
 <div class="cards">
 
 <div class="card" id="work-panda-children-soap-bubbles-sunset-garden">
