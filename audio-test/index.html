@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>音声再生テスト | papan2222</title>
+<style>
+:root{color-scheme:light dark;--bg:#101820;--panel:#1a2630;--ink:#f2f5f7;--muted:#b6c6d2;--line:#3c5060;--accent:#9be6cf;--err:#ffaca4}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,sans-serif}main{max-width:730px;margin:auto;padding:24px 16px 56px}h1{font-size:1.6rem;line-height:1.25;margin:0 0 8px}h2{font-size:1.15rem;margin:0 0 12px}p{margin:7px 0 12px}section{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:16px;margin:14px 0}.muted,small{color:var(--muted);font-size:.88rem}button,select{font:inherit;min-height:46px;border-radius:8px;padding:9px 13px;border:1px solid var(--line);background:#273b49;color:var(--ink)}button{cursor:pointer;font-weight:650}button.primary{background:var(--accent);color:#142b25;border-color:var(--accent)}button:disabled{opacity:.5;cursor:default}button:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}.status{padding:8px 10px;background:var(--bg);border-radius:7px;overflow-wrap:anywhere}.success{color:var(--accent)}.error{color:var(--err)}label{display:block;margin:8px 0}select{width:100%;max-width:100%}.sample{font-size:1.12rem;color:var(--accent);font-weight:600}.voiceList{max-height:215px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.85rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0;font:12px/1.5 ui-monospace,monospace}textarea{display:block;width:100%;height:230px;resize:vertical;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;font:12px/1.5 ui-monospace,monospace}summary{cursor:pointer}.media{border-top:1px solid var(--line);padding-top:12px;margin-top:14px}.media strong{display:block}.media audio{display:none}.checks{display:grid;gap:6px}.checks label{margin:0}.checks select{margin:4px 0 7px}
+@media(prefers-color-scheme:light){:root{--bg:#f2f5f4;--panel:#fff;--ink:#15282c;--muted:#485c65;--line:#c6d4d6;--accent:#08694f;--err:#a71f24}button,select{background:#edf3f2;color:var(--ink)}button.primary{background:#08694f;color:white}}
+</style>
+</head>
+<body><main>
+<h1>音声再生テスト</h1>
+<p class="muted">Xアプリ内ブラウザ・Chrome・Safariで比較するための独立テストページです。音はボタンを押したときだけ再生します。</p>
+<section aria-labelledby="env-heading">
+<h2 id="env-heading">ブラウザ情報</h2>
+<div id="api" class="status" role="status">確認中…</div>
+<p class="muted" id="voiceCount">音声一覧を確認中…</p>
+<button id="refresh">音声一覧を再取得</button>
+<details><summary>取得した音声一覧（全言語）</summary><pre class="voiceList" id="voices">確認中…</pre></details>
+<details><summary>ブラウザ識別情報</summary><pre id="ua"></pre></details>
+</section>
+<section>
+<h2>英語読み上げ比較</h2>
+<p class="sample" lang="en" id="sample">Owl thought about the stars all night, and it couldn’t sleep.</p>
+<label for="rate">読み上げ速度（Web Speech・MP3共通）</label>
+<select id="rate"><option value=".75">0.75倍（ゆっくり）</option><option value="1" selected>1.0倍（標準）</option><option value="1.25">1.25倍</option><option value="1.5">1.5倍</option></select>
+<div class="media">
+<strong>① Web Speech API（ブラウザの合成音声）</strong>
+<label for="voice">英語音声</label><select id="voice"><option value="">自動選択（en-US）</option></select>
+<div class="controls"><button id="speak" class="primary">英語を読み上げる</button><button id="speechStop">停止</button></div>
+<div class="status" id="speechStatus" role="status">未テスト</div>
+</div>
+<div class="media">
+<strong>② MP3（録音済み英語音声）</strong>
+<p class="muted">どうぶつ英単語の既存音声を使用。Web Speech APIを使いません。</p>
+<div class="controls"><button class="primary" id="mp3Play">MP3を再生</button><button id="mp3Stop">停止</button></div>
+<div class="status" id="mp3Status" role="status">未テスト</div>
+<audio id="mp3Audio" preload="none" src="../animalenglish/audio/about-1-2.mp3"></audio>
+</div></section>
+<section>
+<h2>ゲーム用音声（MP3）</h2>
+<p class="muted">短いテスト用サンプル。BGMと効果音を同時再生することもできます。</p>
+<div class="media"><strong>③ BGM（約8秒・繰り返し）</strong><div class="controls"><button class="primary" id="bgmPlay">BGMを再生</button><button id="bgmStop">停止</button></div><div class="status" role="status" id="bgmStatus">未テスト</div><audio id="bgmAudio" src="./bgm-test.mp3" loop preload="none"></audio></div>
+<div class="media"><strong>④ 効果音（約2秒）</strong><div class="controls"><button class="primary" id="sfxPlay">効果音を再生</button><button id="sfxStop">停止</button></div><div class="status" role="status" id="sfxStatus">未テスト</div><audio id="sfxAudio" src="./sfx-test.mp3" preload="none"></audio></div>
+<button id="allStop">すべての音を停止</button>
+</section>
+<section>
+<h2>実際に音が聞こえたか</h2>
+<p class="muted">「再生開始」と表示されても、端末から音が出たとは限りません。耳で聞いて判定してください。</p>
+<div class="checks" id="checks"></div>
+</section>
+<section>
+<h2>再生結果・エラーログ</h2>
+<p class="muted">音声が出ない場合の原因を確認できます。ログは端末内のみで保持し、外部に送信しません。</p>
+<textarea readonly id="log" aria-label="テスト結果ログ"></textarea>
+<div class="controls"><button id="copy" class="primary">結果をコピー</button><button id="clear">ログを消去</button></div><div id="copyStatus" role="status" class="muted"></div>
+</section>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const supported='speechSynthesis' in window && typeof window.SpeechSynthesisUtterance==='function';
+const synth=supported?window.speechSynthesis:null;
+let voices=[], current=null, speechToken=0, speechTimer=0, logs=[];
+const tests=[['speech','Web Speech API'],['mp3','英語MP3'],['bgm','BGM'],['sfx','効果音']];
+const status=(id,message,kind='')=>{const el=$(id);el.textContent=message;el.className='status '+kind};
+function log(message){logs.push(new Date().toLocaleTimeString('ja-JP')+' '+message);if(logs.length>200)logs.shift();$('log').value=logs.join('\n');$('log').scrollTop=$('log').scrollHeight}
+function result(id,msg,kind){status(id+'Status',msg,kind);log(tests.find(t=>t[0]===id)[1]+': '+msg)}
+function refresh(){if(!supported){$('voiceCount').textContent='音声一覧取得不可：Web Speech API 非対応';$('voices').textContent='取得不可';return}try{
+const sel=$('voice'),previous=sel.value;voices=Array.from(synth.getVoices());const en=voices.filter(v=>/^en(?:[-_]|$)/i.test(v.lang));
+sel.replaceChildren(new Option('自動選択（en-US）',''));en.forEach(v=>sel.add(new Option(v.name+' / '+v.lang+(v.localService?' / 端末音声':' / 外部音声'),String(voices.indexOf(v)))));
+if(Array.from(sel.options).some(o=>o.value===previous))sel.value=previous;
+$('voiceCount').textContent='全音声 '+voices.length+'件 / 英語音声 '+en.length+'件'+(voices.length?'':'（0件でも自動選択で試せます）');
+$('voices').textContent=voices.map(v=>v.name+' | '+v.lang+' | '+(v.localService?'local':'remote')+(v.default?' | default':'')).join('\n')||'音声一覧が空です。';
+log('音声一覧: 全 '+voices.length+'件 / 英語 '+en.length+'件');
+}catch(e){$('voiceCount').textContent='音声一覧取得エラー: '+e.message;log('音声一覧取得エラー: '+e.message)}}
+function stopSpeech(report=true){speechToken++;clearTimeout(speechTimer);if(synth){try{synth.cancel()}catch(e){log('停止エラー: '+e.message)}}current=null;if(report)result('speech','停止しました')}
+function startSpeech(){if(!supported){result('speech','非対応：Web Speech APIがありません','error');return}stopSpeech(false);const token=speechToken;try{
+const u=new SpeechSynthesisUtterance($('sample').textContent.trim());current=u;u.lang='en-US';u.rate=Number($('rate').value);const v=$('voice').value;if(v!==''&&voices[Number(v)]){u.voice=voices[Number(v)];u.lang=u.voice.lang}
+let started=false;
+u.onstart=()=>{if(token!==speechToken)return;started=true;clearTimeout(speechTimer);result('speech','再生開始イベントを受信','success');speechTimer=setTimeout(()=>{if(token===speechToken)result('speech','開始後30秒以内に終了イベントなし。実際の音を確認してください','error')},30000)};
+u.onend=()=>{if(token!==speechToken)return;clearTimeout(speechTimer);result('speech',started?'読み上げ終了':'終了イベント受信（開始イベントなし）',started?'success':'');current=null};
+u.onerror=e=>{if(token!==speechToken)return;clearTimeout(speechTimer);result('speech','エラー: '+(e.error||e.message||'unknown'),'error');current=null};
+result('speech','読み上げ要求: '+u.lang+' / '+u.rate+'倍 / '+(u.voice?u.voice.name:'自動選択'));speechTimer=setTimeout(()=>{if(token===speechToken&&!started)result('speech','8秒以内に開始イベントなし。音声が出ない可能性があります','error')},8000);
+synth.speak(u);
+}catch(e){clearTimeout(speechTimer);result('speech','例外: '+e.name+' '+e.message,'error')}}
+$('api').textContent=supported?'Web Speech API: 利用可能（実際の再生可否は未確認）':'Web Speech API: 非対応';
+$('api').classList.add(supported?'success':'error');$('ua').textContent=navigator.userAgent;
+log('Web Speech API: '+(supported?'あり':'なし'));log('ブラウザ: '+navigator.userAgent);log('HTMLAudio MP3: '+(document.createElement('audio').canPlayType('audio/mpeg')||'判定なし'));
+$('refresh').addEventListener('click',refresh);$('speak').addEventListener('click',startSpeech);$('speechStop').addEventListener('click',()=>stopSpeech());refresh();
+if(synth){if(typeof synth.addEventListener==='function')synth.addEventListener('voiceschanged',refresh);else synth.onvoiceschanged=refresh;setTimeout(refresh,1000)}
+const media={};
+for(const id of ['mp3','bgm','sfx']){
+const a=$(id+'Audio');let token=0,timer=0,active=false,moved=false;
+function playbackError(){const e=a.error;return e?'メディアエラー '+e.code+' '+(e.message||({1:'中断',2:'ネットワーク',3:'デコード',4:'形式・URL非対応'}[e.code]||'')):'不明なメディアエラー'}
+function play(){const t=++token;clearTimeout(timer);active=true;moved=false;try{a.pause();if(a.readyState>0)a.currentTime=0;a.playbackRate=id==='mp3'?Number($('rate').value):1;result(id,'再生要求');timer=setTimeout(()=>{if(t===token&&!moved)result(id,'8秒以内に再生位置が進みません','error')},8000);const p=a.play();if(p&&typeof p.catch==='function')p.catch(e=>{if(t!==token)return;clearTimeout(timer);active=false;result(id,'再生エラー: '+e.name+' '+e.message,'error')})}catch(e){clearTimeout(timer);active=false;result(id,'例外: '+e.name+' '+e.message,'error')}}
+function stop(){token++;active=false;clearTimeout(timer);a.pause();try{a.currentTime=0}catch(e){}result(id,'停止しました')}
+a.addEventListener('playing',()=>{if(active&&!moved)result(id,'再生開始イベント受信','success')});
+a.addEventListener('timeupdate',()=>{if(active&&!moved&&a.currentTime>.03){moved=true;clearTimeout(timer);result(id,'再生位置が進行中（耳で確認）','success')}});
+a.addEventListener('ended',()=>{if(active){clearTimeout(timer);active=false;result(id,'再生終了','success')}});
+a.addEventListener('error',()=>{if(active){clearTimeout(timer);active=false;result(id,playbackError(),'error')}});
+a.addEventListener('waiting',()=>{if(active)log(id+': データ読み込み待ち')});
+$(id+'Play').addEventListener('click',play);$(id+'Stop').addEventListener('click',stop);media[id]={a,stop};
+}
+$('rate').addEventListener('change',()=>{try{media.mp3.a.playbackRate=Number($('rate').value);log('速度変更: '+$('rate').value+'倍（Web Speechは次回開始時に適用）')}catch(e){log('速度変更エラー: '+e.message)}});
+$('allStop').addEventListener('click',()=>{stopSpeech();Object.values(media).forEach(m=>m.stop())});
+for(const [id,label] of tests){const l=document.createElement('label');l.textContent=label;const s=document.createElement('select');s.id=id+'Heard';for(const item of ['未確認','聞こえた','聞こえない','途中で止まった'])s.add(new Option(item,item));s.addEventListener('change',()=>log('耳で確認: '+label+' = '+s.value));l.append(s);$('checks').append(l)}
+function report(){return '音声テスト結果\n'+navigator.userAgent+'\n'+$('api').textContent+'\n'+$('voiceCount').textContent+'\n速度: '+$('rate').value+'倍\n'+tests.map(([id,label])=>label+': '+$(id+'Heard').value+' / '+$(id+'Status').textContent).join('\n')+'\n\n'+logs.join('\n')}
+$('copy').addEventListener('click',async()=>{const value=report();try{if(!navigator.clipboard||!navigator.clipboard.writeText)throw Error('clipboard API 非対応');await navigator.clipboard.writeText(value);$('copyStatus').textContent='コピーしました。'}catch(e){$('log').value=value;$('log').focus();$('log').select();$('log').setSelectionRange(0,value.length);let ok=false;try{ok=document.execCommand('copy')}catch(err){}$('copyStatus').textContent=ok?'コピーしました。':'自動コピー不可。選択した文字を長押ししてコピーしてください。'}});
+$('clear').addEventListener('click',()=>{logs=[];$('log').value='';$('copyStatus').textContent='ログを消去しました。'});
+</script>
+</body></html>
