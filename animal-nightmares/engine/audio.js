@@ -142,7 +142,7 @@ export function sound(media,asset,p,notice){
   }
   return {scene,stop,enable,
     get talking(){return !!voice},
-    speak(n,finish){
+    speak(n,finish,onStart){
       stop()
       const session=voice={}
       function done(error){
@@ -156,7 +156,11 @@ export function sound(media,asset,p,notice){
         clearTimeout(session.timer)
         session.timer=setTimeout(()=>done(true),15000)
       }
-      player.onplaying=()=>{volume();watch()}
+      player.onplaying=()=>{
+        if(voice!==session)return
+        volume();watch()
+        if(!session.started){session.started=true;onStart?.()}
+      }
       player.ontimeupdate=watch
       player.onended=()=>done(false)
       player.onpause=()=>{if(player.paused)done(false)}

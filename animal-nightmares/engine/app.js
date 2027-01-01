@@ -1,5 +1,5 @@
 import {enter,advance} from './routes.js'
-import {sound} from './audio.js?v=emma1'
+import {sound} from './audio.js?v=ga4-1'
 const $=s=>document.querySelector(s), body=document.body, main=$('main'), foot=$('footer'), modal=$('dialog')
 const root=new URL(body.hasAttribute('data-episode')?'./':'episode01/',location.href).href
 const key='animal-nightmares:01:v1'
@@ -54,8 +54,42 @@ async function init(){
  }
  const p=state.prefs, audio=sound(media,asset,p,notice)
  let n,mode='',timer,selected,studyOpen=true
+ // Keep analytics independent of the save format and the playback loop.
+ function track(event,params={}){
+   try{
+     window.gtag?.('event','an_'+event,{
+       send_to:'G-ECLQS369ZP',episode_id:'episode01',...params
+     })
+   }catch{/* Analytics must never interrupt play. */}
+ }
+ const chapters=new Set(), pages=new Set(), endings=new Set()
+ function reached(node,emit){
+   const chapter_id='chapter_'+node.chapter
+   if(emit && !chapters.has(node.chapter))track('chapter_reached',{chapter_id})
+   chapters.add(node.chapter)
+   if(emit && !pages.has(node.id))track('page_reached',{chapter_id,story_page:node.id})
+   pages.add(node.id)
+   if(node.ending_id){
+     if(emit && !endings.has(node.ending_id))track('ending_reached',{ending_id:node.ending_id})
+     endings.add(node.ending_id)
+   }
+ }
+ function resume(source){
+   render()
+   for(const step of state.path)reached(nodes[step.id],false)
+   track('resume',{resume_source:source,story_page:n.id})
+ }
+ const viewed=new Set()
+ const studyObserver=window.IntersectionObserver && new IntersectionObserver(entries=>{
+   for(const entry of entries){
+     if(!entry.isIntersecting || !entry.target.isConnected || !n || viewed.has(n.id))continue
+     viewed.add(n.id)
+     track('study_view',{story_page:n.id})
+   }
+ })
  const tools=()=>btn('archive','結末 '+Object.keys(state.ends).length+' / 5')+btn('settings','設定')
  function home(){
+   studyObserver?.disconnect()
    n=null;mode='';clearTimeout(timer);audio.stop();audio.scene(null)
    body.className='';foot.innerHTML=''
    $('nav').innerHTML=tools()+ (state.manual.length?btn('load','保存から再開'):'')
@@ -87,6 +121,7 @@ async function init(){
    if(!state.read.includes(n.id))state.read.push(n.id)
    state.path=path
    render()
+   reached(n,true)
  }
  function render(){
    audio.stop();selected=undefined
@@ -114,7 +149,15 @@ async function init(){
    ${btn('confirm','この行動を選ぶ',primary+' disabled')}</section>`:''}
    ${n.ending_id?'<section><b>END　／　'+Object.keys(state.ends).length+' of 5</b><p>'+caution+'</p>'+btn('archive','到達した結末')+'</section>':''}
    <small>自動で次へ ｜ ${p.delay}秒後に進みます。<br>一度読んだページを飛ばす ｜ 未読・選択肢・結末で停止します。</small>`
-   $('details').ontoggle=()=>studyOpen=$('details').open
+   const study=main.querySelector('details')
+   studyObserver?.disconnect()
+   const term=study.querySelector('dt')
+   if(term)studyObserver?.observe(term)
+   study.ontoggle=()=>studyOpen=study.open
+   // The panel starts open. Only count an intentional reopening.
+   study.querySelector('summary').onclick=()=>{
+     if(!study.open)track('study_open',{story_page:n.id})
+   }
    $('h1').focus({preventScroll:true});scrollTo(0,0)
    // Resolve inherited cues from this run, including after back/load.
    const cue=path.map(s=>nodes[s.id].bgm).filter(Boolean).at(-1) || 'silence'
@@ -162,9 +205,13 @@ async function init(){
      save();audio.enable();home();$('#mix').focus()
    }else if(id==='start'){
      if(state.path.length&&!confirm('現在の自動保存を置き換えて、最初から始めますか？'))return
+     const replay=state.path.length>0
      state.path=[enter(nodes,d.start)];render()
-   }else if(id==='resume')render()
-   else if(id==='load'&&confirm('自動保存を手動保存の内容に置き換えますか？')){state.path=state.manual.slice();render()}
+     chapters.clear();pages.clear();endings.clear();viewed.clear()
+     track('game_start',{start_type:replay?'replay':'new'})
+     reached(n,true)
+   }else if(id==='resume')resume('auto')
+   else if(id==='load'&&confirm('自動保存を手動保存の内容に置き換えますか？')){state.path=state.manual.slice();resume('manual')}
    else if(id==='home'||id==='homeEnd'){halt();if(confirm('タイトルに戻りますか？'))home()}
    else if(id==='close')modal.close()
    else if(id==='settings')settings()
@@ -189,7 +236,7 @@ async function init(){
      halt()
      const done=()=>$('#voice').textContent='▷ 英文読み上げ'
      if(audio.talking){audio.stop();done()}
-     else{$('#voice').textContent='■ 読み上げ停止';audio.speak(n,done)}
+     else{$('#voice').textContent='■ 読み上げ停止';audio.speak(n,done,()=>track('narration_start',{story_page:n.id}))}
    }
  }
  home()
