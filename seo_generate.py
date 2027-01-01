@@ -7,7 +7,7 @@ from xml.sax.saxutils import escape
 ROOT=Path(__file__).resolve().parent
 BASE="https://papan2222.github.io"
 def h(s): return html.escape(str(s), quote=True)
-urls=[BASE+x for x in ("/","/blog/","/quotes/","/senryu/","/pandalife/","/game/","/games/panda-survivor/","/animal-nightmares/episode01/","/animalenglish/")]
+urls=[BASE+x for x in ("/","/blog/","/quotes/","/senryu/","/pandalife/","/game/","/games/panda-survivor/","/animal-nightmares/series/","/animal-nightmares/episode01/","/animalenglish/")]
 for section, source in (("pandalife","works.json"),("game","gallery.json")):
     rows=json.loads((ROOT/section/source).read_text(encoding="utf-8"))
     seen=set()
