@@ -1,5 +1,5 @@
 import {enter,advance} from './routes.js'
-import {sound} from './audio.js'
+import {sound} from './audio.js?v=emma1'
 const $=s=>document.querySelector(s), body=document.body, main=$('main'), foot=$('footer'), modal=$('dialog')
 const root=new URL(body.hasAttribute('data-episode')?'./':'episode01/',location.href).href
 const key='animal-nightmares:01:v1'
@@ -105,7 +105,7 @@ async function init(){
    main.dataset.lang=p.lang
    $('nav').innerHTML=btn('home','タイトル')+btn('history','閲覧履歴')+btn('save','保存')+btn('settings','設定')
    main.innerHTML=`<div class="row"><b>${p.lang==='en'?d.chapters[n.chapter].en:d.chapters[n.chapter].ja}　·　${path.length} ページ</b>
-   ${btn('voice','▷ 英文読み上げ',!window.speechSynthesis||p.voiceMute||!p.voice?'disabled':'')}</div>
+   ${btn('voice','▷ 英文読み上げ',p.voiceMute||!p.voice?'disabled':'')}</div>
    <h1 tabindex="-1">${pair(n.ending_id?d.endings[n.ending_id]:n.title)}</h1>
    <article>${prose(n)}</article>
    <details ${studyOpen?'open':''}><summary>英語学習</summary><dl>${n.study.vocabulary.map(v=>`<div><dt lang="en">${v.expression}</dt><dd>${v.meaning_ja}</dd></div>`).join('')}</dl>
@@ -116,7 +116,9 @@ async function init(){
    <small>自動で次へ ｜ ${p.delay}秒後に進みます。<br>一度読んだページを飛ばす ｜ 未読・選択肢・結末で停止します。</small>`
    $('details').ontoggle=()=>studyOpen=$('details').open
    $('h1').focus({preventScroll:true});scrollTo(0,0)
-   audio.scene(n,mode==='skip')
+   // Resolve inherited cues from this run, including after back/load.
+   const cue=path.map(s=>nodes[s.id].bgm).filter(Boolean).at(-1) || 'silence'
+   audio.scene({...n,bgm:cue},mode==='skip')
    controls();schedule()
  }
  function show(title,html){
@@ -145,7 +147,7 @@ async function init(){
    main.dataset.lang=p.lang
    if(!n)home()
    if(n){
-     $('#voice').disabled=!window.speechSynthesis||p.voiceMute||!p.voice
+     $('#voice').disabled=p.voiceMute||!p.voice
      $('main small').innerHTML=$('main small').innerHTML.replace(/\d+秒/,p.delay+'秒')
      $('main b').textContent=(p.lang==='en'?d.chapters[n.chapter].en:d.chapters[n.chapter].ja)+'　·　'+state.path.length+' ページ'
    }
