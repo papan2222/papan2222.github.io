@@ -66,25 +66,49 @@ export function attachSpeech(canvas,camera,model,action){
   const bubble=document.createElement('div');
   bubble.id='pantaro-speech';
   bubble.role='status';
-  bubble.innerHTML='<strong lang="en"></strong><span lang="ja"></span>';
+  bubble.innerHTML='<div class="reading" tabindex="0"><strong lang="en"></strong><div class="translation" lang="ja"></div><div class="study" lang="ja"><b lang="en"></b><span></span></div></div>';
+  const reading=bubble.firstChild;
   bubble.hidden=true;
   const css=document.createElement('style');
   css.textContent=`
-  #pantaro-speech{position:absolute;top:0;left:0;z-index:3;pointer-events:none;
-    box-sizing:border-box;width:max-content;max-width:min(355px,calc(100% - 16px));
-    padding:11px 15px;background:#fffef5;color:#203e32;border-radius:17px;
-    box-shadow:0 3px 16px #16322236;font:15px/1.42 system-ui,sans-serif;
-    text-align:center;overflow-wrap:anywhere}
+  #pantaro-speech{position:absolute;top:0;left:0;z-index:3;
+    box-sizing:border-box;width:max-content;max-width:min(660px,calc(100% - 20px));
+    background:#fffef5;color:#203e32;border-radius:18px;
+    box-shadow:0 4px 20px #16322238;font:30px/1.3 system-ui,sans-serif;
+    text-align:left;overflow-wrap:anywhere}
+  #pantaro-speech .reading{box-sizing:border-box;max-height:var(--room);overflow:auto;
+    touch-action:pan-y;overscroll-behavior:contain;padding:14px 20px;border-radius:inherit}
   #pantaro-speech::after{content:"";position:absolute;left:var(--tip);bottom:-9px;
     border:10px solid transparent;border-top-color:#fffef5;border-bottom:0}
-  #pantaro-speech span{display:block;margin-top:4px;color:#475e4c;font-size:.92em}
-  @media(max-width:500px),(max-height:480px){#pantaro-speech{font-size:13px;padding:8px 11px}}
+  #pantaro-speech.side{width:var(--side-width)}
+  #pantaro-speech.side::after{top:50%;left:100%;bottom:auto;border:10px solid transparent;border-left-color:#fffef5}
+  #pantaro-speech.side.right::after{left:auto;right:100%;border-color:transparent #fffef5 transparent transparent}
+  #pantaro-speech.detached::after{display:none}
+  #pantaro-speech .translation{margin-top:6px;color:#364e3c;font-size:.92em}
+  #pantaro-speech .study{margin-top:10px;border-top:1px solid #c6d8bb;padding-top:8px;
+    font:18px/1.48 system-ui,sans-serif;color:#304b3a}
+  #pantaro-speech .study b{color:#116345;margin-right:.55em}
+  #pantaro-speech .study b::before{content:"英語メモ";display:inline-block;
+    font:bold 12px/1.6 system-ui;background:#dcecd1;color:#245136;
+    border-radius:5px;padding:1px 6px;vertical-align:middle;margin-right:7px}
+  @media(max-width:600px),(max-height:480px){
+    #pantaro-speech{font-size:26px}
+    #pantaro-speech .reading{padding:10px 13px}
+    #pantaro-speech .study{font-size:16px}}
   `;
   view.append(css,bubble);
-  let pending,timer,press;
+  let pending,press,version=0;
+  function dismiss(e){
+    if(bubble.contains(e.target) && e.key!=='Escape')return;
+    version++;
+    bubble.hidden=true;
+  }
+  for(const event of ['pointerdown','wheel','keydown'])
+    document.addEventListener(event,dismiss,{capture:true,passive:true});
   const pointers=new Set();
   async function speak(){
-    if(!pending)pending=fetch(new URL('lines.json',import.meta.url))
+    const request=++version;
+    if(!pending)pending=fetch(new URL('lines.json?v=3',import.meta.url))
       .then(r=>{if(!r.ok)throw Error(r.status);return r.json();})
       .then(rows=>{
         let storage;
@@ -93,13 +117,16 @@ export function attachSpeech(canvas,camera,model,action){
       });
     try{
       const draw=await pending;
-      const {en,ja}=draw(action());
-      bubble.firstChild.textContent=en;
-      bubble.lastChild.textContent=ja;
+      if(request!==version)return;
+      const {en,ja,term,note}=draw(action());
+      reading.querySelector('strong').textContent=en;
+      reading.querySelector('.translation').textContent=ja;
+      reading.querySelector('b').textContent=term||'';
+      reading.querySelector('span').textContent=note||'';
+      reading.querySelector('.study').hidden=!note;
       bubble.hidden=false;
       update();
-      clearTimeout(timer);
-      timer=setTimeout(()=>bubble.hidden=true,Math.min(11000,4500+en.length*52));
+      reading.scrollTop=0;
     }catch(e){pending=null;console.warn('セリフを読み込めません',e);}
   }
   canvas.addEventListener('pointerdown',e=>{
@@ -123,6 +150,7 @@ export function attachSpeech(canvas,camera,model,action){
     ray.setFromCamera({x:2*(e.clientX-r.left)/r.width-1,y:1-2*(e.clientY-r.top)/r.height},camera);
     if(ray.intersectObjects(meshes,false).length)speak();
   },true);
+  let side=false, right=false, layoutKey;
   function update(){
     if(bubble.hidden)return;
     const w=canvas.clientWidth,h=canvas.clientHeight;
@@ -130,15 +158,33 @@ export function attachSpeech(canvas,camera,model,action){
     const x=(pos.x+1)*w/2;
     let y=(1-pos.y)*h/2;
     const visible=Math.abs(pos.z)<=1&&x>=0&&x<=w&&y>=0&&y<=h;
-    bubble.style.visibility=visible?'visible':'hidden';
-    if(!visible)return;
+    // Keep the text readable even if autonomous walking takes the head off camera.
+    const key=w+','+h;
+    if(key!==layoutKey){
+      layoutKey=key;
+      side=h<510 && w>=550;
+      bubble.classList.toggle('side',side);
+      bubble.style.setProperty('--side-width',Math.floor(w*.40)+'px');
+      bubble.style.setProperty('--room',Math.max(100,Math.floor(side?h-78:h*.43))+'px');
+    }
+    if(side){
+      // A little hysteresis keeps the card from switching sides at every step.
+      if(x<w*.47)right=true;
+      if(x>w*.53)right=false;
+      bubble.classList.toggle('right',right);
+      bubble.classList.toggle('detached',!visible);
+      const left=right?w-bubble.offsetWidth-8:8;
+      bubble.style.transform='translate('+left+'px,'+Math.floor((h-bubble.offsetHeight)/2)+'px)';
+      return;
+    }
     for(const ear of ears){
       ear.getWorldPosition(pos).project(camera);
       y=Math.min(y,(1-pos.y)*h/2);
     }
     const width=bubble.offsetWidth;
-    const left=Math.max(8,Math.min(w-width-8,x-width/2));
-    const top=Math.max(5,y-bubble.offsetHeight-22);
+    const left=visible?Math.max(8,Math.min(w-width-8,x-width/2)):(w-width)/2;
+    const top=visible?Math.max(6,y-bubble.offsetHeight-22):6;
+    bubble.classList.toggle('detached',!visible||top+bubble.offsetHeight>y);
     bubble.style.transform='translate('+Math.round(left)+'px,'+Math.round(top)+'px)';
     bubble.style.setProperty('--tip',Math.max(8,Math.min(width-28,x-left-10))+'px');
   }

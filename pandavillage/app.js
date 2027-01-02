@@ -64,6 +64,6 @@ try{
  mixer=new THREE.AnimationMixer(model);for(const [k,,,n] of specs){const clip=gltf.animations.find(a=>a.name===n);if(!clip)throw Error('モーション不足: '+n);clips.set(k,mixer.clipAction(clip));buttons.get(k).disabled=false}
  activate('Idle',false);model.updateMatrixWorld(true);const box=new THREE.Box3();model.traverse(o=>{if(o.isMesh&&o!==bamboo){if(!o.geometry.boundingBox)o.geometry.computeBoundingBox();box.union(o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld))}});if(Number.isFinite(box.min.y))model.position.y=-box.min.y/.72;
  loaded=true;setFollow(true);setAuto(true);$('pause').disabled=false;$('loading').hidden=true;
- import("./speech.js").then(({attachSpeech})=>{updateSpeech=attachSpeech(renderer.domElement,camera,model,()=>current)}).catch(e=>console.warn("会話機能を読み込めません",e));
+ import("./speech.js?v=3").then(({attachSpeech})=>{updateSpeech=attachSpeech(renderer.domElement,camera,model,()=>current)}).catch(e=>console.warn("会話機能を読み込めません",e));
  }catch(e){error(e.message)}},undefined,e=>error('GLBファイルを読み込めませんでした。'));
 }catch(e){error(e.message)}
