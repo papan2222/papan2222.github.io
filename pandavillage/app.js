@@ -4,6 +4,7 @@ import {OrbitControls} from './vendor/OrbitControls.js';
 import {buildWorld,blobTexture} from './world.js';
 import {SoftwareRenderer} from './software.js';
 import {PLACES,clear,plan,segmentClear} from './nav.js';
+let updateSpeech;
 const $=id=>document.getElementById(id);
 const specs=[
  ['Walk','歩く','🚶','Panda_Walk_V2'],['Idle','待機','🌿','Panda_Idle_V1'],['Look','見回す','👀','Panda_Look_V1'],['Wave','手を振る','👋','Panda_Wave_V2'],['Sit','座る','🪑','Panda_Sit_V1'],['Sleep','昼寝','💤','Panda_Sleep_V2'],['Eat','食事','🎋','Panda_Eat_V1'],['Jump','ジャンプ','⬆','Panda_Jump_V1']
@@ -43,7 +44,7 @@ function tick(){requestAnimationFrame(tick);const dt=Math.min(frameClock.getDelt
  const place=nearestPlace();$('location').textContent=place.name;
  let f=active?active.time/active.getClip().duration:0;if(current==='Walk'&&route.length){const remaining=route.reduce((a,p,i)=>a+Math.hypot(p.x-(i?route[i-1].x:actor.position.x),p.z-(i?route[i-1].z:actor.position.z)),0);f=1-remaining/routeStartDist}$('progress').style.width=THREE.MathUtils.clamp(f*100,0,100)+'%';
  }
- controls.update();renderer.render(scene,camera);
+ controls.update();renderer.render(scene,camera);updateSpeech?.();
 }
 try{
  try{renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'low-power'})}catch(e){renderer=new SoftwareRenderer();document.querySelector('footer span').textContent='軽量描画モード・ブラウザ内で自律行動'}renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;$('view').append(renderer.domElement);
@@ -63,5 +64,6 @@ try{
  mixer=new THREE.AnimationMixer(model);for(const [k,,,n] of specs){const clip=gltf.animations.find(a=>a.name===n);if(!clip)throw Error('モーション不足: '+n);clips.set(k,mixer.clipAction(clip));buttons.get(k).disabled=false}
  activate('Idle',false);model.updateMatrixWorld(true);const box=new THREE.Box3();model.traverse(o=>{if(o.isMesh&&o!==bamboo){if(!o.geometry.boundingBox)o.geometry.computeBoundingBox();box.union(o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld))}});if(Number.isFinite(box.min.y))model.position.y=-box.min.y/.72;
  loaded=true;setFollow(true);setAuto(true);$('pause').disabled=false;$('loading').hidden=true;
+ import("./speech.js").then(({attachSpeech})=>{updateSpeech=attachSpeech(renderer.domElement,camera,model,()=>current)}).catch(e=>console.warn("会話機能を読み込めません",e));
  }catch(e){error(e.message)}},undefined,e=>error('GLBファイルを読み込めませんでした。'));
 }catch(e){error(e.message)}
