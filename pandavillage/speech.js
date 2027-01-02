@@ -2,8 +2,7 @@ import {Vector3,Raycaster} from 'three';
 
 // All lines make sense independently. Prefer the current activity while
 // unused matches exist, then draw from the rest of the same cycle.
-export function makeDeck(rows, storage) {
-  const key='pandavillage.speech.1';
+export function makeDeck(rows, storage,key='pandavillage.speech.1') {
   const groups=new Map(), seen=new Set(), en=new Set(), ja=new Set();
   const clean=s=>s.normalize('NFKC').toLowerCase().replace(/[\s\p{P}]/gu,'');
   const lines=rows.filter(r=>{
@@ -36,6 +35,7 @@ export function makeDeck(rows, storage) {
         [bag[0],bag[bag.length-1]]=[bag.at(-1),bag[0]];
     }
   }
+  const recent=[];
   fill();
   return action=>{
     if(!groups.size){used.clear();fill();}
@@ -44,7 +44,16 @@ export function makeDeck(rows, storage) {
     if(!available.includes(action)||Math.random()>.6){
       k=available.includes('Any')?'Any':available[Math.floor(Math.random()*available.length)];
     }
-    const bag=groups.get(k), line=bag.pop();
+    const bag=groups.get(k);
+    // Avoid familiar setups and punchlines while alternatives remain.
+    if(key==='wombat.speech.1'){
+      const i=bag.findLastIndex(row=>!recent.some(prev=>
+        prev.term===row.term || prev.en.split('.')[0]===row.en.split('.')[0]));
+      if(i>=0)[bag[i],bag[bag.length-1]]=[bag.at(-1),bag[i]];
+      recent.push(bag.at(-1));
+      if(recent.length>12)recent.shift();
+    }
+    const line=bag.pop();
     if(!bag.length)groups.delete(k);
     last=line.id;used.add(last);
     try{storage?.setItem(key,JSON.stringify({last,used:[...used]}));}catch{}
@@ -52,7 +61,7 @@ export function makeDeck(rows, storage) {
   };
 }
 
-export function attachSpeech(canvas,camera,model,action){
+export function attachSpeech(canvas,camera,model,action,guest){
   const view=canvas.parentElement;
   const ray=new Raycaster(), pos=new Vector3();
   const meshes=[], ears=[];
@@ -97,7 +106,9 @@ export function attachSpeech(canvas,camera,model,action){
     #pantaro-speech .study{font-size:16px}}
   `;
   view.append(css,bubble);
-  let pending,press,version=0;
+  const decks=new Map();
+  let speaker;
+  let press,version=0;
   function dismiss(e){
     if(bubble.contains(e.target) && e.key!=='Escape')return;
     version++;
@@ -106,19 +117,21 @@ export function attachSpeech(canvas,camera,model,action){
   for(const event of ['pointerdown','wheel','keydown'])
     document.addEventListener(event,dismiss,{capture:true,passive:true});
   const pointers=new Set();
-  async function speak(){
+  async function speak(other){
+    const file=other?"wombat.json":"lines.json?v=3";
     const request=++version;
-    if(!pending)pending=fetch(new URL('lines.json?v=3',import.meta.url))
+    if(!decks.has(file))decks.set(file,fetch(new URL(file,import.meta.url))
       .then(r=>{if(!r.ok)throw Error(r.status);return r.json();})
       .then(rows=>{
         let storage;
         try{storage=localStorage;}catch{}
-        return makeDeck(rows,storage);
-      });
+        return makeDeck(rows,storage,other?'wombat.speech.1':undefined);
+      }));
     try{
-      const draw=await pending;
+      const draw=await decks.get(file);
       if(request!==version)return;
-      const {en,ja,term,note}=draw(action());
+      const {en,ja,term,note}=draw(other?other.action():action());
+      speaker=other;
       reading.querySelector('strong').textContent=en;
       reading.querySelector('.translation').textContent=ja;
       reading.querySelector('b').textContent=term||'';
@@ -127,7 +140,7 @@ export function attachSpeech(canvas,camera,model,action){
       bubble.hidden=false;
       update();
       reading.scrollTop=0;
-    }catch(e){pending=null;console.warn('セリフを読み込めません',e);}
+    }catch(e){decks.delete(file);console.warn('セリフを読み込めません',e);}
   }
   canvas.addEventListener('pointerdown',e=>{
     pointers.add(e.pointerId);
@@ -148,13 +161,21 @@ export function attachSpeech(canvas,camera,model,action){
     if(!start||e.timeStamp-start.timeStamp>700)return;
     const r=canvas.getBoundingClientRect();
     ray.setFromCamera({x:2*(e.clientX-r.left)/r.width-1,y:1-2*(e.clientY-r.top)/r.height},camera);
-    if(ray.intersectObjects(meshes,false).length)speak();
+    const panda=ray.intersectObjects(meshes,false)[0];
+    const other=guest?.();
+    const hit=other&&ray.intersectObject(other.model,true)[0];
+    if(hit&&(!panda||hit.distance<panda.distance))speak(other);
+    else if(panda)speak();
   },true);
   let side=false, right=false, layoutKey;
   function update(){
     if(bubble.hidden)return;
     const w=canvas.clientWidth,h=canvas.clientHeight;
-    (head||model).getWorldPosition(pos).project(camera);
+    if(speaker){
+      speaker.model.getWorldPosition(pos);
+      pos.y+=1;
+      pos.project(camera);
+    }else (head||model).getWorldPosition(pos).project(camera);
     const x=(pos.x+1)*w/2;
     let y=(1-pos.y)*h/2;
     const visible=Math.abs(pos.z)<=1&&x>=0&&x<=w&&y>=0&&y<=h;
@@ -177,7 +198,7 @@ export function attachSpeech(canvas,camera,model,action){
       bubble.style.transform='translate('+left+'px,'+Math.floor((h-bubble.offsetHeight)/2)+'px)';
       return;
     }
-    for(const ear of ears){
+    if(!speaker)for(const ear of ears){
       ear.getWorldPosition(pos).project(camera);
       y=Math.min(y,(1-pos.y)*h/2);
     }

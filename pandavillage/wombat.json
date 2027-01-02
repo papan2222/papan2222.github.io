@@ -1,0 +1,4098 @@
+[
+ {
+  "id": "w0",
+  "action": "Dig",
+  "en": "I dug a spare hole. It's full of nothing.",
+  "ja": "予備の穴を掘った。無が満杯だ。",
+  "term": "full of",
+  "note": "〜でいっぱい"
+ },
+ {
+  "id": "w1",
+  "action": "Dig",
+  "en": "I dug a spare hole. The bottom came separately.",
+  "ja": "予備の穴を掘った。底は別便で届いた。",
+  "term": "separately",
+  "note": "別々に"
+ },
+ {
+  "id": "w2",
+  "action": "Dig",
+  "en": "I dug a spare hole. I'm keeping it upside down.",
+  "ja": "予備の穴を掘った。逆さに保管してる。",
+  "term": "upside down",
+  "note": "上下逆さまに"
+ },
+ {
+  "id": "w3",
+  "action": "Dig",
+  "en": "I dug a spare hole. It leaks sky.",
+  "ja": "予備の穴を掘った。空が漏れる。",
+  "term": "leaks",
+  "note": "漏らす"
+ },
+ {
+  "id": "w4",
+  "action": "Dig",
+  "en": "I ordered a hole. It's full of nothing.",
+  "ja": "穴を注文した。無が満杯だ。",
+  "term": "full of",
+  "note": "〜でいっぱい"
+ },
+ {
+  "id": "w5",
+  "action": "Dig",
+  "en": "I ordered a hole. The bottom came separately.",
+  "ja": "穴を注文した。底は別便で届いた。",
+  "term": "separately",
+  "note": "別々に"
+ },
+ {
+  "id": "w6",
+  "action": "Dig",
+  "en": "I ordered a hole. I'm keeping it upside down.",
+  "ja": "穴を注文した。逆さに保管してる。",
+  "term": "upside down",
+  "note": "上下逆さまに"
+ },
+ {
+  "id": "w7",
+  "action": "Dig",
+  "en": "I ordered a hole. It leaks sky.",
+  "ja": "穴を注文した。空が漏れる。",
+  "term": "leaks",
+  "note": "漏らす"
+ },
+ {
+  "id": "w8",
+  "action": "Dig",
+  "en": "I inherited a tunnel. It's full of nothing.",
+  "ja": "トンネルを相続した。無が満杯だ。",
+  "term": "full of",
+  "note": "〜でいっぱい"
+ },
+ {
+  "id": "w9",
+  "action": "Dig",
+  "en": "I inherited a tunnel. The bottom came separately.",
+  "ja": "トンネルを相続した。底は別便で届いた。",
+  "term": "separately",
+  "note": "別々に"
+ },
+ {
+  "id": "w10",
+  "action": "Dig",
+  "en": "I inherited a tunnel. I'm keeping it upside down.",
+  "ja": "トンネルを相続した。逆さに保管してる。",
+  "term": "upside down",
+  "note": "上下逆さまに"
+ },
+ {
+  "id": "w11",
+  "action": "Dig",
+  "en": "I inherited a tunnel. It leaks sky.",
+  "ja": "トンネルを相続した。空が漏れる。",
+  "term": "leaks",
+  "note": "漏らす"
+ },
+ {
+  "id": "w12",
+  "action": "Dig",
+  "en": "I rented a basement. It's full of nothing.",
+  "ja": "地下室を借りた。無が満杯だ。",
+  "term": "full of",
+  "note": "〜でいっぱい"
+ },
+ {
+  "id": "w13",
+  "action": "Dig",
+  "en": "I rented a basement. The bottom came separately.",
+  "ja": "地下室を借りた。底は別便で届いた。",
+  "term": "separately",
+  "note": "別々に"
+ },
+ {
+  "id": "w14",
+  "action": "Dig",
+  "en": "I rented a basement. I'm keeping it upside down.",
+  "ja": "地下室を借りた。逆さに保管してる。",
+  "term": "upside down",
+  "note": "上下逆さまに"
+ },
+ {
+  "id": "w15",
+  "action": "Dig",
+  "en": "I rented a basement. It leaks sky.",
+  "ja": "地下室を借りた。空が漏れる。",
+  "term": "leaks",
+  "note": "漏らす"
+ },
+ {
+  "id": "w16",
+  "action": "Dig",
+  "en": "I bought a well. It's full of nothing.",
+  "ja": "井戸を買った。無が満杯だ。",
+  "term": "full of",
+  "note": "〜でいっぱい"
+ },
+ {
+  "id": "w17",
+  "action": "Dig",
+  "en": "I bought a well. The bottom came separately.",
+  "ja": "井戸を買った。底は別便で届いた。",
+  "term": "separately",
+  "note": "別々に"
+ },
+ {
+  "id": "w18",
+  "action": "Dig",
+  "en": "I bought a well. I'm keeping it upside down.",
+  "ja": "井戸を買った。逆さに保管してる。",
+  "term": "upside down",
+  "note": "上下逆さまに"
+ },
+ {
+  "id": "w19",
+  "action": "Dig",
+  "en": "I bought a well. It leaks sky.",
+  "ja": "井戸を買った。空が漏れる。",
+  "term": "leaks",
+  "note": "漏らす"
+ },
+ {
+  "id": "w20",
+  "action": "Sleep",
+  "en": "I hired a rooster. It wakes me up for naps.",
+  "ja": "雄鶏を雇った。昼寝の時間に起こしてくれる。",
+  "term": "wakes me up",
+  "note": "私を起こす"
+ },
+ {
+  "id": "w21",
+  "action": "Sleep",
+  "en": "I hired a rooster. It snores in shifts with me.",
+  "ja": "雄鶏を雇った。僕と交代でいびきをかく。",
+  "term": "in shifts",
+  "note": "交代で"
+ },
+ {
+  "id": "w22",
+  "action": "Sleep",
+  "en": "I hired a rooster. I asked it to whisper at noon.",
+  "ja": "雄鶏を雇った。正午はささやくよう頼んだ。",
+  "term": "whisper",
+  "note": "ささやく"
+ },
+ {
+  "id": "w23",
+  "action": "Sleep",
+  "en": "I hired a rooster. It needs more sleep than I do.",
+  "ja": "雄鶏を雇った。僕より睡眠が必要らしい。",
+  "term": "sleep",
+  "note": "睡眠"
+ },
+ {
+  "id": "w24",
+  "action": "Sleep",
+  "en": "I set an alarm. It wakes me up for naps.",
+  "ja": "目覚ましをかけた。昼寝の時間に起こしてくれる。",
+  "term": "wakes me up",
+  "note": "私を起こす"
+ },
+ {
+  "id": "w25",
+  "action": "Sleep",
+  "en": "I set an alarm. It snores in shifts with me.",
+  "ja": "目覚ましをかけた。僕と交代でいびきをかく。",
+  "term": "in shifts",
+  "note": "交代で"
+ },
+ {
+  "id": "w26",
+  "action": "Sleep",
+  "en": "I set an alarm. I asked it to whisper at noon.",
+  "ja": "目覚ましをかけた。正午はささやくよう頼んだ。",
+  "term": "whisper",
+  "note": "ささやく"
+ },
+ {
+  "id": "w27",
+  "action": "Sleep",
+  "en": "I set an alarm. It needs more sleep than I do.",
+  "ja": "目覚ましをかけた。僕より睡眠が必要らしい。",
+  "term": "sleep",
+  "note": "睡眠"
+ },
+ {
+  "id": "w28",
+  "action": "Sleep",
+  "en": "I trained a cricket. It wakes me up for naps.",
+  "ja": "コオロギを訓練した。昼寝の時間に起こしてくれる。",
+  "term": "wakes me up",
+  "note": "私を起こす"
+ },
+ {
+  "id": "w29",
+  "action": "Sleep",
+  "en": "I trained a cricket. It snores in shifts with me.",
+  "ja": "コオロギを訓練した。僕と交代でいびきをかく。",
+  "term": "in shifts",
+  "note": "交代で"
+ },
+ {
+  "id": "w30",
+  "action": "Sleep",
+  "en": "I trained a cricket. I asked it to whisper at noon.",
+  "ja": "コオロギを訓練した。正午はささやくよう頼んだ。",
+  "term": "whisper",
+  "note": "ささやく"
+ },
+ {
+  "id": "w31",
+  "action": "Sleep",
+  "en": "I trained a cricket. It needs more sleep than I do.",
+  "ja": "コオロギを訓練した。僕より睡眠が必要らしい。",
+  "term": "sleep",
+  "note": "睡眠"
+ },
+ {
+  "id": "w32",
+  "action": "Sleep",
+  "en": "I bought a clock. It wakes me up for naps.",
+  "ja": "時計を買った。昼寝の時間に起こしてくれる。",
+  "term": "wakes me up",
+  "note": "私を起こす"
+ },
+ {
+  "id": "w33",
+  "action": "Sleep",
+  "en": "I bought a clock. It snores in shifts with me.",
+  "ja": "時計を買った。僕と交代でいびきをかく。",
+  "term": "in shifts",
+  "note": "交代で"
+ },
+ {
+  "id": "w34",
+  "action": "Sleep",
+  "en": "I bought a clock. I asked it to whisper at noon.",
+  "ja": "時計を買った。正午はささやくよう頼んだ。",
+  "term": "whisper",
+  "note": "ささやく"
+ },
+ {
+  "id": "w35",
+  "action": "Sleep",
+  "en": "I bought a clock. It needs more sleep than I do.",
+  "ja": "時計を買った。僕より睡眠が必要らしい。",
+  "term": "sleep",
+  "note": "睡眠"
+ },
+ {
+  "id": "w36",
+  "action": "Sleep",
+  "en": "I put a bell by my bed. It wakes me up for naps.",
+  "ja": "枕元に鈴を置いた。昼寝の時間に起こしてくれる。",
+  "term": "wakes me up",
+  "note": "私を起こす"
+ },
+ {
+  "id": "w37",
+  "action": "Sleep",
+  "en": "I put a bell by my bed. It snores in shifts with me.",
+  "ja": "枕元に鈴を置いた。僕と交代でいびきをかく。",
+  "term": "in shifts",
+  "note": "交代で"
+ },
+ {
+  "id": "w38",
+  "action": "Sleep",
+  "en": "I put a bell by my bed. I asked it to whisper at noon.",
+  "ja": "枕元に鈴を置いた。正午はささやくよう頼んだ。",
+  "term": "whisper",
+  "note": "ささやく"
+ },
+ {
+  "id": "w39",
+  "action": "Sleep",
+  "en": "I put a bell by my bed. It needs more sleep than I do.",
+  "ja": "枕元に鈴を置いた。僕より睡眠が必要らしい。",
+  "term": "sleep",
+  "note": "睡眠"
+ },
+ {
+  "id": "w40",
+  "action": "Walk",
+  "en": "I followed my footprints. My house got there first.",
+  "ja": "自分の足跡をたどった。家のほうが先に着いた。",
+  "term": "first",
+  "note": "先に"
+ },
+ {
+  "id": "w41",
+  "action": "Walk",
+  "en": "I followed my footprints. I overtook yesterday.",
+  "ja": "自分の足跡をたどった。昨日を追い越した。",
+  "term": "overtook",
+  "note": "追い越した"
+ },
+ {
+  "id": "w42",
+  "action": "Walk",
+  "en": "I followed my footprints. The finish line was following me.",
+  "ja": "自分の足跡をたどった。ゴールもついてきた。",
+  "term": "finish line",
+  "note": "ゴール"
+ },
+ {
+  "id": "w43",
+  "action": "Walk",
+  "en": "I followed my footprints. I met myself coming the other way.",
+  "ja": "自分の足跡をたどった。向こうから僕が来た。",
+  "term": "the other way",
+  "note": "反対方向"
+ },
+ {
+  "id": "w44",
+  "action": "Walk",
+  "en": "I walked in a circle. My house got there first.",
+  "ja": "円を描いて歩いた。家のほうが先に着いた。",
+  "term": "first",
+  "note": "先に"
+ },
+ {
+  "id": "w45",
+  "action": "Walk",
+  "en": "I walked in a circle. I overtook yesterday.",
+  "ja": "円を描いて歩いた。昨日を追い越した。",
+  "term": "overtook",
+  "note": "追い越した"
+ },
+ {
+  "id": "w46",
+  "action": "Walk",
+  "en": "I walked in a circle. The finish line was following me.",
+  "ja": "円を描いて歩いた。ゴールもついてきた。",
+  "term": "finish line",
+  "note": "ゴール"
+ },
+ {
+  "id": "w47",
+  "action": "Walk",
+  "en": "I walked in a circle. I met myself coming the other way.",
+  "ja": "円を描いて歩いた。向こうから僕が来た。",
+  "term": "the other way",
+  "note": "反対方向"
+ },
+ {
+  "id": "w48",
+  "action": "Walk",
+  "en": "I took the long way home. My house got there first.",
+  "ja": "遠回りして帰った。家のほうが先に着いた。",
+  "term": "first",
+  "note": "先に"
+ },
+ {
+  "id": "w49",
+  "action": "Walk",
+  "en": "I took the long way home. I overtook yesterday.",
+  "ja": "遠回りして帰った。昨日を追い越した。",
+  "term": "overtook",
+  "note": "追い越した"
+ },
+ {
+  "id": "w50",
+  "action": "Walk",
+  "en": "I took the long way home. The finish line was following me.",
+  "ja": "遠回りして帰った。ゴールもついてきた。",
+  "term": "finish line",
+  "note": "ゴール"
+ },
+ {
+  "id": "w51",
+  "action": "Walk",
+  "en": "I took the long way home. I met myself coming the other way.",
+  "ja": "遠回りして帰った。向こうから僕が来た。",
+  "term": "the other way",
+  "note": "反対方向"
+ },
+ {
+  "id": "w52",
+  "action": "Walk",
+  "en": "I went around the pond. My house got there first.",
+  "ja": "池を一周した。家のほうが先に着いた。",
+  "term": "first",
+  "note": "先に"
+ },
+ {
+  "id": "w53",
+  "action": "Walk",
+  "en": "I went around the pond. I overtook yesterday.",
+  "ja": "池を一周した。昨日を追い越した。",
+  "term": "overtook",
+  "note": "追い越した"
+ },
+ {
+  "id": "w54",
+  "action": "Walk",
+  "en": "I went around the pond. The finish line was following me.",
+  "ja": "池を一周した。ゴールもついてきた。",
+  "term": "finish line",
+  "note": "ゴール"
+ },
+ {
+  "id": "w55",
+  "action": "Walk",
+  "en": "I went around the pond. I met myself coming the other way.",
+  "ja": "池を一周した。向こうから僕が来た。",
+  "term": "the other way",
+  "note": "反対方向"
+ },
+ {
+  "id": "w56",
+  "action": "Walk",
+  "en": "I chased my tail. My house got there first.",
+  "ja": "しっぽを追いかけた。家のほうが先に着いた。",
+  "term": "first",
+  "note": "先に"
+ },
+ {
+  "id": "w57",
+  "action": "Walk",
+  "en": "I chased my tail. I overtook yesterday.",
+  "ja": "しっぽを追いかけた。昨日を追い越した。",
+  "term": "overtook",
+  "note": "追い越した"
+ },
+ {
+  "id": "w58",
+  "action": "Walk",
+  "en": "I chased my tail. The finish line was following me.",
+  "ja": "しっぽを追いかけた。ゴールもついてきた。",
+  "term": "finish line",
+  "note": "ゴール"
+ },
+ {
+  "id": "w59",
+  "action": "Walk",
+  "en": "I chased my tail. I met myself coming the other way.",
+  "ja": "しっぽを追いかけた。向こうから僕が来た。",
+  "term": "the other way",
+  "note": "反対方向"
+ },
+ {
+  "id": "w60",
+  "action": "Eat",
+  "en": "I planted a sandwich. I'm expecting a bumper breakfast.",
+  "ja": "サンドイッチを植えた。朝食は豊作の見込みだ。",
+  "term": "expecting",
+  "note": "期待している"
+ },
+ {
+  "id": "w61",
+  "action": "Eat",
+  "en": "I planted a sandwich. The jam should bloom soon.",
+  "ja": "サンドイッチを植えた。そろそろジャムが咲く。",
+  "term": "bloom",
+  "note": "咲く"
+ },
+ {
+  "id": "w62",
+  "action": "Eat",
+  "en": "I planted a sandwich. The ants have claimed the harvest.",
+  "ja": "サンドイッチを植えた。収穫分はアリが権利を主張した。",
+  "term": "harvest",
+  "note": "収穫"
+ },
+ {
+  "id": "w63",
+  "action": "Eat",
+  "en": "I planted a sandwich. I hope it grows a plate.",
+  "ja": "サンドイッチを植えた。お皿が生えるといい。",
+  "term": "plate",
+  "note": "皿"
+ },
+ {
+  "id": "w64",
+  "action": "Eat",
+  "en": "I watered my toast. I'm expecting a bumper breakfast.",
+  "ja": "トーストに水をやった。朝食は豊作の見込みだ。",
+  "term": "expecting",
+  "note": "期待している"
+ },
+ {
+  "id": "w65",
+  "action": "Eat",
+  "en": "I watered my toast. The jam should bloom soon.",
+  "ja": "トーストに水をやった。そろそろジャムが咲く。",
+  "term": "bloom",
+  "note": "咲く"
+ },
+ {
+  "id": "w66",
+  "action": "Eat",
+  "en": "I watered my toast. The ants have claimed the harvest.",
+  "ja": "トーストに水をやった。収穫分はアリが権利を主張した。",
+  "term": "harvest",
+  "note": "収穫"
+ },
+ {
+  "id": "w67",
+  "action": "Eat",
+  "en": "I watered my toast. I hope it grows a plate.",
+  "ja": "トーストに水をやった。お皿が生えるといい。",
+  "term": "plate",
+  "note": "皿"
+ },
+ {
+  "id": "w68",
+  "action": "Eat",
+  "en": "I buried a biscuit. I'm expecting a bumper breakfast.",
+  "ja": "ビスケットを埋めた。朝食は豊作の見込みだ。",
+  "term": "expecting",
+  "note": "期待している"
+ },
+ {
+  "id": "w69",
+  "action": "Eat",
+  "en": "I buried a biscuit. The jam should bloom soon.",
+  "ja": "ビスケットを埋めた。そろそろジャムが咲く。",
+  "term": "bloom",
+  "note": "咲く"
+ },
+ {
+  "id": "w70",
+  "action": "Eat",
+  "en": "I buried a biscuit. The ants have claimed the harvest.",
+  "ja": "ビスケットを埋めた。収穫分はアリが権利を主張した。",
+  "term": "harvest",
+  "note": "収穫"
+ },
+ {
+  "id": "w71",
+  "action": "Eat",
+  "en": "I buried a biscuit. I hope it grows a plate.",
+  "ja": "ビスケットを埋めた。お皿が生えるといい。",
+  "term": "plate",
+  "note": "皿"
+ },
+ {
+  "id": "w72",
+  "action": "Eat",
+  "en": "I put a pancake in the garden. I'm expecting a bumper breakfast.",
+  "ja": "庭にパンケーキを置いた。朝食は豊作の見込みだ。",
+  "term": "expecting",
+  "note": "期待している"
+ },
+ {
+  "id": "w73",
+  "action": "Eat",
+  "en": "I put a pancake in the garden. The jam should bloom soon.",
+  "ja": "庭にパンケーキを置いた。そろそろジャムが咲く。",
+  "term": "bloom",
+  "note": "咲く"
+ },
+ {
+  "id": "w74",
+  "action": "Eat",
+  "en": "I put a pancake in the garden. The ants have claimed the harvest.",
+  "ja": "庭にパンケーキを置いた。収穫分はアリが権利を主張した。",
+  "term": "harvest",
+  "note": "収穫"
+ },
+ {
+  "id": "w75",
+  "action": "Eat",
+  "en": "I put a pancake in the garden. I hope it grows a plate.",
+  "ja": "庭にパンケーキを置いた。お皿が生えるといい。",
+  "term": "plate",
+  "note": "皿"
+ },
+ {
+  "id": "w76",
+  "action": "Eat",
+  "en": "I sowed some crumbs. I'm expecting a bumper breakfast.",
+  "ja": "パンくずをまいた。朝食は豊作の見込みだ。",
+  "term": "expecting",
+  "note": "期待している"
+ },
+ {
+  "id": "w77",
+  "action": "Eat",
+  "en": "I sowed some crumbs. The jam should bloom soon.",
+  "ja": "パンくずをまいた。そろそろジャムが咲く。",
+  "term": "bloom",
+  "note": "咲く"
+ },
+ {
+  "id": "w78",
+  "action": "Eat",
+  "en": "I sowed some crumbs. The ants have claimed the harvest.",
+  "ja": "パンくずをまいた。収穫分はアリが権利を主張した。",
+  "term": "harvest",
+  "note": "収穫"
+ },
+ {
+  "id": "w79",
+  "action": "Eat",
+  "en": "I sowed some crumbs. I hope it grows a plate.",
+  "ja": "パンくずをまいた。お皿が生えるといい。",
+  "term": "plate",
+  "note": "皿"
+ },
+ {
+  "id": "w80",
+  "action": "Look",
+  "en": "I waved at my reflection. I suspect a copycat.",
+  "ja": "水面の自分に手を振った。まねをする犯人だと思う。",
+  "term": "suspect",
+  "note": "疑う"
+ },
+ {
+  "id": "w81",
+  "action": "Look",
+  "en": "I waved at my reflection. We both agreed I was real.",
+  "ja": "水面の自分に手を振った。本物は僕だと双方が認めた。",
+  "term": "agreed",
+  "note": "同意した"
+ },
+ {
+  "id": "w82",
+  "action": "Look",
+  "en": "I waved at my reflection. I'm clearly the older one.",
+  "ja": "水面の自分に手を振った。明らかに僕が年上だ。",
+  "term": "clearly",
+  "note": "明らかに"
+ },
+ {
+  "id": "w83",
+  "action": "Look",
+  "en": "I waved at my reflection. We share a birthday by accident.",
+  "ja": "水面の自分に手を振った。偶然にも誕生日が同じだ。",
+  "term": "by accident",
+  "note": "偶然に"
+ },
+ {
+  "id": "w84",
+  "action": "Look",
+  "en": "I saluted my shadow. I suspect a copycat.",
+  "ja": "影に敬礼した。まねをする犯人だと思う。",
+  "term": "suspect",
+  "note": "疑う"
+ },
+ {
+  "id": "w85",
+  "action": "Look",
+  "en": "I saluted my shadow. We both agreed I was real.",
+  "ja": "影に敬礼した。本物は僕だと双方が認めた。",
+  "term": "agreed",
+  "note": "同意した"
+ },
+ {
+  "id": "w86",
+  "action": "Look",
+  "en": "I saluted my shadow. I'm clearly the older one.",
+  "ja": "影に敬礼した。明らかに僕が年上だ。",
+  "term": "clearly",
+  "note": "明らかに"
+ },
+ {
+  "id": "w87",
+  "action": "Look",
+  "en": "I saluted my shadow. We share a birthday by accident.",
+  "ja": "影に敬礼した。偶然にも誕生日が同じだ。",
+  "term": "by accident",
+  "note": "偶然に"
+ },
+ {
+  "id": "w88",
+  "action": "Look",
+  "en": "I interviewed my twin. I suspect a copycat.",
+  "ja": "双子の片割れに取材した。まねをする犯人だと思う。",
+  "term": "suspect",
+  "note": "疑う"
+ },
+ {
+  "id": "w89",
+  "action": "Look",
+  "en": "I interviewed my twin. We both agreed I was real.",
+  "ja": "双子の片割れに取材した。本物は僕だと双方が認めた。",
+  "term": "agreed",
+  "note": "同意した"
+ },
+ {
+  "id": "w90",
+  "action": "Look",
+  "en": "I interviewed my twin. I'm clearly the older one.",
+  "ja": "双子の片割れに取材した。明らかに僕が年上だ。",
+  "term": "clearly",
+  "note": "明らかに"
+ },
+ {
+  "id": "w91",
+  "action": "Look",
+  "en": "I interviewed my twin. We share a birthday by accident.",
+  "ja": "双子の片割れに取材した。偶然にも誕生日が同じだ。",
+  "term": "by accident",
+  "note": "偶然に"
+ },
+ {
+  "id": "w92",
+  "action": "Look",
+  "en": "I nodded at the mirror. I suspect a copycat.",
+  "ja": "鏡にうなずいた。まねをする犯人だと思う。",
+  "term": "suspect",
+  "note": "疑う"
+ },
+ {
+  "id": "w93",
+  "action": "Look",
+  "en": "I nodded at the mirror. We both agreed I was real.",
+  "ja": "鏡にうなずいた。本物は僕だと双方が認めた。",
+  "term": "agreed",
+  "note": "同意した"
+ },
+ {
+  "id": "w94",
+  "action": "Look",
+  "en": "I nodded at the mirror. I'm clearly the older one.",
+  "ja": "鏡にうなずいた。明らかに僕が年上だ。",
+  "term": "clearly",
+  "note": "明らかに"
+ },
+ {
+  "id": "w95",
+  "action": "Look",
+  "en": "I nodded at the mirror. We share a birthday by accident.",
+  "ja": "鏡にうなずいた。偶然にも誕生日が同じだ。",
+  "term": "by accident",
+  "note": "偶然に"
+ },
+ {
+  "id": "w96",
+  "action": "Look",
+  "en": "I winked at my portrait. I suspect a copycat.",
+  "ja": "肖像画にウインクした。まねをする犯人だと思う。",
+  "term": "suspect",
+  "note": "疑う"
+ },
+ {
+  "id": "w97",
+  "action": "Look",
+  "en": "I winked at my portrait. We both agreed I was real.",
+  "ja": "肖像画にウインクした。本物は僕だと双方が認めた。",
+  "term": "agreed",
+  "note": "同意した"
+ },
+ {
+  "id": "w98",
+  "action": "Look",
+  "en": "I winked at my portrait. I'm clearly the older one.",
+  "ja": "肖像画にウインクした。明らかに僕が年上だ。",
+  "term": "clearly",
+  "note": "明らかに"
+ },
+ {
+  "id": "w99",
+  "action": "Look",
+  "en": "I winked at my portrait. We share a birthday by accident.",
+  "ja": "肖像画にウインクした。偶然にも誕生日が同じだ。",
+  "term": "by accident",
+  "note": "偶然に"
+ },
+ {
+  "id": "w100",
+  "action": "Idle",
+  "en": "I made a list of chores. I put it to work.",
+  "ja": "家事の一覧を作った。そいつに働いてもらった。",
+  "term": "put it to work",
+  "note": "それを働かせた"
+ },
+ {
+  "id": "w101",
+  "action": "Idle",
+  "en": "I made a list of chores. It looks tired already.",
+  "ja": "家事の一覧を作った。もう疲れた顔をしてる。",
+  "term": "already",
+  "note": "すでに"
+ },
+ {
+  "id": "w102",
+  "action": "Idle",
+  "en": "I made a list of chores. Reading it counts as overtime.",
+  "ja": "家事の一覧を作った。読むと残業になる。",
+  "term": "overtime",
+  "note": "残業"
+ },
+ {
+  "id": "w103",
+  "action": "Idle",
+  "en": "I made a list of chores. I gave it the day off.",
+  "ja": "家事の一覧を作った。今日はそれに休みをあげた。",
+  "term": "day off",
+  "note": "休日"
+ },
+ {
+  "id": "w104",
+  "action": "Idle",
+  "en": "I wrote a plan for today. I put it to work.",
+  "ja": "今日の計画を書いた。そいつに働いてもらった。",
+  "term": "put it to work",
+  "note": "それを働かせた"
+ },
+ {
+  "id": "w105",
+  "action": "Idle",
+  "en": "I wrote a plan for today. It looks tired already.",
+  "ja": "今日の計画を書いた。もう疲れた顔をしてる。",
+  "term": "already",
+  "note": "すでに"
+ },
+ {
+  "id": "w106",
+  "action": "Idle",
+  "en": "I wrote a plan for today. Reading it counts as overtime.",
+  "ja": "今日の計画を書いた。読むと残業になる。",
+  "term": "overtime",
+  "note": "残業"
+ },
+ {
+  "id": "w107",
+  "action": "Idle",
+  "en": "I wrote a plan for today. I gave it the day off.",
+  "ja": "今日の計画を書いた。今日はそれに休みをあげた。",
+  "term": "day off",
+  "note": "休日"
+ },
+ {
+  "id": "w108",
+  "action": "Idle",
+  "en": "I drafted a timetable. I put it to work.",
+  "ja": "時間割の下書きをした。そいつに働いてもらった。",
+  "term": "put it to work",
+  "note": "それを働かせた"
+ },
+ {
+  "id": "w109",
+  "action": "Idle",
+  "en": "I drafted a timetable. It looks tired already.",
+  "ja": "時間割の下書きをした。もう疲れた顔をしてる。",
+  "term": "already",
+  "note": "すでに"
+ },
+ {
+  "id": "w110",
+  "action": "Idle",
+  "en": "I drafted a timetable. Reading it counts as overtime.",
+  "ja": "時間割の下書きをした。読むと残業になる。",
+  "term": "overtime",
+  "note": "残業"
+ },
+ {
+  "id": "w111",
+  "action": "Idle",
+  "en": "I drafted a timetable. I gave it the day off.",
+  "ja": "時間割の下書きをした。今日はそれに休みをあげた。",
+  "term": "day off",
+  "note": "休日"
+ },
+ {
+  "id": "w112",
+  "action": "Idle",
+  "en": "I drew up a budget. I put it to work.",
+  "ja": "予算を組んだ。そいつに働いてもらった。",
+  "term": "put it to work",
+  "note": "それを働かせた"
+ },
+ {
+  "id": "w113",
+  "action": "Idle",
+  "en": "I drew up a budget. It looks tired already.",
+  "ja": "予算を組んだ。もう疲れた顔をしてる。",
+  "term": "already",
+  "note": "すでに"
+ },
+ {
+  "id": "w114",
+  "action": "Idle",
+  "en": "I drew up a budget. Reading it counts as overtime.",
+  "ja": "予算を組んだ。読むと残業になる。",
+  "term": "overtime",
+  "note": "残業"
+ },
+ {
+  "id": "w115",
+  "action": "Idle",
+  "en": "I drew up a budget. I gave it the day off.",
+  "ja": "予算を組んだ。今日はそれに休みをあげた。",
+  "term": "day off",
+  "note": "休日"
+ },
+ {
+  "id": "w116",
+  "action": "Idle",
+  "en": "I wrote my own job description. I put it to work.",
+  "ja": "自分の職務内容を書いた。そいつに働いてもらった。",
+  "term": "put it to work",
+  "note": "それを働かせた"
+ },
+ {
+  "id": "w117",
+  "action": "Idle",
+  "en": "I wrote my own job description. It looks tired already.",
+  "ja": "自分の職務内容を書いた。もう疲れた顔をしてる。",
+  "term": "already",
+  "note": "すでに"
+ },
+ {
+  "id": "w118",
+  "action": "Idle",
+  "en": "I wrote my own job description. Reading it counts as overtime.",
+  "ja": "自分の職務内容を書いた。読むと残業になる。",
+  "term": "overtime",
+  "note": "残業"
+ },
+ {
+  "id": "w119",
+  "action": "Idle",
+  "en": "I wrote my own job description. I gave it the day off.",
+  "ja": "自分の職務内容を書いた。今日はそれに休みをあげた。",
+  "term": "day off",
+  "note": "休日"
+ },
+ {
+  "id": "w120",
+  "action": "Dig",
+  "en": "I found a stone underground. It had no building permit.",
+  "ja": "地中で石を見つけた。建築許可を取ってなかった。",
+  "term": "permit",
+  "note": "許可証"
+ },
+ {
+  "id": "w121",
+  "action": "Dig",
+  "en": "I found a stone underground. It insists it was here first.",
+  "ja": "地中で石を見つけた。先にいたのは自分だと言い張る。",
+  "term": "insists",
+  "note": "言い張る"
+ },
+ {
+  "id": "w122",
+  "action": "Dig",
+  "en": "I found a stone underground. I charged it back rent.",
+  "ja": "地中で石を見つけた。滞納家賃を請求した。",
+  "term": "back rent",
+  "note": "滞納家賃"
+ },
+ {
+  "id": "w123",
+  "action": "Dig",
+  "en": "I found a stone underground. It refused to move upstairs.",
+  "ja": "地中で石を見つけた。地上階への引っ越しを拒まれた。",
+  "term": "refused",
+  "note": "拒んだ"
+ },
+ {
+  "id": "w124",
+  "action": "Dig",
+  "en": "I uncovered a root. It had no building permit.",
+  "ja": "根っこを掘り出した。建築許可を取ってなかった。",
+  "term": "permit",
+  "note": "許可証"
+ },
+ {
+  "id": "w125",
+  "action": "Dig",
+  "en": "I uncovered a root. It insists it was here first.",
+  "ja": "根っこを掘り出した。先にいたのは自分だと言い張る。",
+  "term": "insists",
+  "note": "言い張る"
+ },
+ {
+  "id": "w126",
+  "action": "Dig",
+  "en": "I uncovered a root. I charged it back rent.",
+  "ja": "根っこを掘り出した。滞納家賃を請求した。",
+  "term": "back rent",
+  "note": "滞納家賃"
+ },
+ {
+  "id": "w127",
+  "action": "Dig",
+  "en": "I uncovered a root. It refused to move upstairs.",
+  "ja": "根っこを掘り出した。地上階への引っ越しを拒まれた。",
+  "term": "refused",
+  "note": "拒んだ"
+ },
+ {
+  "id": "w128",
+  "action": "Dig",
+  "en": "I dug up a potato. It had no building permit.",
+  "ja": "芋を掘り出した。建築許可を取ってなかった。",
+  "term": "permit",
+  "note": "許可証"
+ },
+ {
+  "id": "w129",
+  "action": "Dig",
+  "en": "I dug up a potato. It insists it was here first.",
+  "ja": "芋を掘り出した。先にいたのは自分だと言い張る。",
+  "term": "insists",
+  "note": "言い張る"
+ },
+ {
+  "id": "w130",
+  "action": "Dig",
+  "en": "I dug up a potato. I charged it back rent.",
+  "ja": "芋を掘り出した。滞納家賃を請求した。",
+  "term": "back rent",
+  "note": "滞納家賃"
+ },
+ {
+  "id": "w131",
+  "action": "Dig",
+  "en": "I dug up a potato. It refused to move upstairs.",
+  "ja": "芋を掘り出した。地上階への引っ越しを拒まれた。",
+  "term": "refused",
+  "note": "拒んだ"
+ },
+ {
+  "id": "w132",
+  "action": "Dig",
+  "en": "I unearthed a spoon. It had no building permit.",
+  "ja": "スプーンを発掘した。建築許可を取ってなかった。",
+  "term": "permit",
+  "note": "許可証"
+ },
+ {
+  "id": "w133",
+  "action": "Dig",
+  "en": "I unearthed a spoon. It insists it was here first.",
+  "ja": "スプーンを発掘した。先にいたのは自分だと言い張る。",
+  "term": "insists",
+  "note": "言い張る"
+ },
+ {
+  "id": "w134",
+  "action": "Dig",
+  "en": "I unearthed a spoon. I charged it back rent.",
+  "ja": "スプーンを発掘した。滞納家賃を請求した。",
+  "term": "back rent",
+  "note": "滞納家賃"
+ },
+ {
+  "id": "w135",
+  "action": "Dig",
+  "en": "I unearthed a spoon. It refused to move upstairs.",
+  "ja": "スプーンを発掘した。地上階への引っ越しを拒まれた。",
+  "term": "refused",
+  "note": "拒んだ"
+ },
+ {
+  "id": "w136",
+  "action": "Dig",
+  "en": "I found a buried boot. It had no building permit.",
+  "ja": "埋まった長靴を見つけた。建築許可を取ってなかった。",
+  "term": "permit",
+  "note": "許可証"
+ },
+ {
+  "id": "w137",
+  "action": "Dig",
+  "en": "I found a buried boot. It insists it was here first.",
+  "ja": "埋まった長靴を見つけた。先にいたのは自分だと言い張る。",
+  "term": "insists",
+  "note": "言い張る"
+ },
+ {
+  "id": "w138",
+  "action": "Dig",
+  "en": "I found a buried boot. I charged it back rent.",
+  "ja": "埋まった長靴を見つけた。滞納家賃を請求した。",
+  "term": "back rent",
+  "note": "滞納家賃"
+ },
+ {
+  "id": "w139",
+  "action": "Dig",
+  "en": "I found a buried boot. It refused to move upstairs.",
+  "ja": "埋まった長靴を見つけた。地上階への引っ越しを拒まれた。",
+  "term": "refused",
+  "note": "拒んだ"
+ },
+ {
+  "id": "w140",
+  "action": "Walk",
+  "en": "My left foot resigned. I offered a shorter step.",
+  "ja": "左足が辞職した。歩幅の短縮を提案した。",
+  "term": "shorter",
+  "note": "より短い"
+ },
+ {
+  "id": "w141",
+  "action": "Walk",
+  "en": "My left foot resigned. We're negotiating with the hill.",
+  "ja": "左足が辞職した。坂と交渉中だ。",
+  "term": "negotiating",
+  "note": "交渉している"
+ },
+ {
+  "id": "w142",
+  "action": "Walk",
+  "en": "My left foot resigned. The toes want separate holidays.",
+  "ja": "左足が辞職した。指は別々に休暇を取りたいそうだ。",
+  "term": "separate",
+  "note": "別々の"
+ },
+ {
+  "id": "w143",
+  "action": "Walk",
+  "en": "My left foot resigned. I have to commute by rolling.",
+  "ja": "左足が辞職した。転がって通勤するしかない。",
+  "term": "commute",
+  "note": "通勤する"
+ },
+ {
+  "id": "w144",
+  "action": "Walk",
+  "en": "My right foot went on strike. I offered a shorter step.",
+  "ja": "右足がストに入った。歩幅の短縮を提案した。",
+  "term": "shorter",
+  "note": "より短い"
+ },
+ {
+  "id": "w145",
+  "action": "Walk",
+  "en": "My right foot went on strike. We're negotiating with the hill.",
+  "ja": "右足がストに入った。坂と交渉中だ。",
+  "term": "negotiating",
+  "note": "交渉している"
+ },
+ {
+  "id": "w146",
+  "action": "Walk",
+  "en": "My right foot went on strike. The toes want separate holidays.",
+  "ja": "右足がストに入った。指は別々に休暇を取りたいそうだ。",
+  "term": "separate",
+  "note": "別々の"
+ },
+ {
+  "id": "w147",
+  "action": "Walk",
+  "en": "My right foot went on strike. I have to commute by rolling.",
+  "ja": "右足がストに入った。転がって通勤するしかない。",
+  "term": "commute",
+  "note": "通勤する"
+ },
+ {
+  "id": "w148",
+  "action": "Walk",
+  "en": "My front paws called a meeting. I offered a shorter step.",
+  "ja": "前足が会議を招集した。歩幅の短縮を提案した。",
+  "term": "shorter",
+  "note": "より短い"
+ },
+ {
+  "id": "w149",
+  "action": "Walk",
+  "en": "My front paws called a meeting. We're negotiating with the hill.",
+  "ja": "前足が会議を招集した。坂と交渉中だ。",
+  "term": "negotiating",
+  "note": "交渉している"
+ },
+ {
+  "id": "w150",
+  "action": "Walk",
+  "en": "My front paws called a meeting. The toes want separate holidays.",
+  "ja": "前足が会議を招集した。指は別々に休暇を取りたいそうだ。",
+  "term": "separate",
+  "note": "別々の"
+ },
+ {
+  "id": "w151",
+  "action": "Walk",
+  "en": "My front paws called a meeting. I have to commute by rolling.",
+  "ja": "前足が会議を招集した。転がって通勤するしかない。",
+  "term": "commute",
+  "note": "通勤する"
+ },
+ {
+  "id": "w152",
+  "action": "Walk",
+  "en": "My knees filed a complaint. I offered a shorter step.",
+  "ja": "膝から苦情が出た。歩幅の短縮を提案した。",
+  "term": "shorter",
+  "note": "より短い"
+ },
+ {
+  "id": "w153",
+  "action": "Walk",
+  "en": "My knees filed a complaint. We're negotiating with the hill.",
+  "ja": "膝から苦情が出た。坂と交渉中だ。",
+  "term": "negotiating",
+  "note": "交渉している"
+ },
+ {
+  "id": "w154",
+  "action": "Walk",
+  "en": "My knees filed a complaint. The toes want separate holidays.",
+  "ja": "膝から苦情が出た。指は別々に休暇を取りたいそうだ。",
+  "term": "separate",
+  "note": "別々の"
+ },
+ {
+  "id": "w155",
+  "action": "Walk",
+  "en": "My knees filed a complaint. I have to commute by rolling.",
+  "ja": "膝から苦情が出た。転がって通勤するしかない。",
+  "term": "commute",
+  "note": "通勤する"
+ },
+ {
+  "id": "w156",
+  "action": "Walk",
+  "en": "My heels joined a union. I offered a shorter step.",
+  "ja": "かかとが組合に入った。歩幅の短縮を提案した。",
+  "term": "shorter",
+  "note": "より短い"
+ },
+ {
+  "id": "w157",
+  "action": "Walk",
+  "en": "My heels joined a union. We're negotiating with the hill.",
+  "ja": "かかとが組合に入った。坂と交渉中だ。",
+  "term": "negotiating",
+  "note": "交渉している"
+ },
+ {
+  "id": "w158",
+  "action": "Walk",
+  "en": "My heels joined a union. The toes want separate holidays.",
+  "ja": "かかとが組合に入った。指は別々に休暇を取りたいそうだ。",
+  "term": "separate",
+  "note": "別々の"
+ },
+ {
+  "id": "w159",
+  "action": "Walk",
+  "en": "My heels joined a union. I have to commute by rolling.",
+  "ja": "かかとが組合に入った。転がって通勤するしかない。",
+  "term": "commute",
+  "note": "通勤する"
+ },
+ {
+  "id": "w160",
+  "action": "Sleep",
+  "en": "I folded my dream. It won't fit under my pillow.",
+  "ja": "夢を折りたたんだ。枕の下に入らない。",
+  "term": "fit",
+  "note": "収まる"
+ },
+ {
+  "id": "w161",
+  "action": "Sleep",
+  "en": "I folded my dream. It's for emergencies at work.",
+  "ja": "夢を折りたたんだ。職場での非常用だ。",
+  "term": "emergencies",
+  "note": "緊急事態"
+ },
+ {
+  "id": "w162",
+  "action": "Sleep",
+  "en": "I folded my dream. It expired at sunrise.",
+  "ja": "夢を折りたたんだ。日の出で期限が切れた。",
+  "term": "expired",
+  "note": "期限が切れた"
+ },
+ {
+  "id": "w163",
+  "action": "Sleep",
+  "en": "I folded my dream. I'll mail it to my tired aunt.",
+  "ja": "夢を折りたたんだ。疲れたおばに郵送する。",
+  "term": "mail",
+  "note": "郵送する"
+ },
+ {
+  "id": "w164",
+  "action": "Sleep",
+  "en": "I packed a nightmare. It won't fit under my pillow.",
+  "ja": "悪夢を荷造りした。枕の下に入らない。",
+  "term": "fit",
+  "note": "収まる"
+ },
+ {
+  "id": "w165",
+  "action": "Sleep",
+  "en": "I packed a nightmare. It's for emergencies at work.",
+  "ja": "悪夢を荷造りした。職場での非常用だ。",
+  "term": "emergencies",
+  "note": "緊急事態"
+ },
+ {
+  "id": "w166",
+  "action": "Sleep",
+  "en": "I packed a nightmare. It expired at sunrise.",
+  "ja": "悪夢を荷造りした。日の出で期限が切れた。",
+  "term": "expired",
+  "note": "期限が切れた"
+ },
+ {
+  "id": "w167",
+  "action": "Sleep",
+  "en": "I packed a nightmare. I'll mail it to my tired aunt.",
+  "ja": "悪夢を荷造りした。疲れたおばに郵送する。",
+  "term": "mail",
+  "note": "郵送する"
+ },
+ {
+  "id": "w168",
+  "action": "Sleep",
+  "en": "I rolled up my nap. It won't fit under my pillow.",
+  "ja": "昼寝を丸めた。枕の下に入らない。",
+  "term": "fit",
+  "note": "収まる"
+ },
+ {
+  "id": "w169",
+  "action": "Sleep",
+  "en": "I rolled up my nap. It's for emergencies at work.",
+  "ja": "昼寝を丸めた。職場での非常用だ。",
+  "term": "emergencies",
+  "note": "緊急事態"
+ },
+ {
+  "id": "w170",
+  "action": "Sleep",
+  "en": "I rolled up my nap. It expired at sunrise.",
+  "ja": "昼寝を丸めた。日の出で期限が切れた。",
+  "term": "expired",
+  "note": "期限が切れた"
+ },
+ {
+  "id": "w171",
+  "action": "Sleep",
+  "en": "I rolled up my nap. I'll mail it to my tired aunt.",
+  "ja": "昼寝を丸めた。疲れたおばに郵送する。",
+  "term": "mail",
+  "note": "郵送する"
+ },
+ {
+  "id": "w172",
+  "action": "Sleep",
+  "en": "I bottled a yawn. It won't fit under my pillow.",
+  "ja": "あくびを瓶詰めにした。枕の下に入らない。",
+  "term": "fit",
+  "note": "収まる"
+ },
+ {
+  "id": "w173",
+  "action": "Sleep",
+  "en": "I bottled a yawn. It's for emergencies at work.",
+  "ja": "あくびを瓶詰めにした。職場での非常用だ。",
+  "term": "emergencies",
+  "note": "緊急事態"
+ },
+ {
+  "id": "w174",
+  "action": "Sleep",
+  "en": "I bottled a yawn. It expired at sunrise.",
+  "ja": "あくびを瓶詰めにした。日の出で期限が切れた。",
+  "term": "expired",
+  "note": "期限が切れた"
+ },
+ {
+  "id": "w175",
+  "action": "Sleep",
+  "en": "I bottled a yawn. I'll mail it to my tired aunt.",
+  "ja": "あくびを瓶詰めにした。疲れたおばに郵送する。",
+  "term": "mail",
+  "note": "郵送する"
+ },
+ {
+  "id": "w176",
+  "action": "Sleep",
+  "en": "I saved a snore. It won't fit under my pillow.",
+  "ja": "いびきを取っておいた。枕の下に入らない。",
+  "term": "fit",
+  "note": "収まる"
+ },
+ {
+  "id": "w177",
+  "action": "Sleep",
+  "en": "I saved a snore. It's for emergencies at work.",
+  "ja": "いびきを取っておいた。職場での非常用だ。",
+  "term": "emergencies",
+  "note": "緊急事態"
+ },
+ {
+  "id": "w178",
+  "action": "Sleep",
+  "en": "I saved a snore. It expired at sunrise.",
+  "ja": "いびきを取っておいた。日の出で期限が切れた。",
+  "term": "expired",
+  "note": "期限が切れた"
+ },
+ {
+  "id": "w179",
+  "action": "Sleep",
+  "en": "I saved a snore. I'll mail it to my tired aunt.",
+  "ja": "いびきを取っておいた。疲れたおばに郵送する。",
+  "term": "mail",
+  "note": "郵送する"
+ },
+ {
+  "id": "w180",
+  "action": "Eat",
+  "en": "I weighed my lunch. The answer was two more bowls.",
+  "ja": "昼ごはんの重さを量った。答えはあと二杯だ。",
+  "term": "answer",
+  "note": "答え"
+ },
+ {
+  "id": "w181",
+  "action": "Eat",
+  "en": "I weighed my lunch. I forgot to subtract the table.",
+  "ja": "昼ごはんの重さを量った。テーブルを引き忘れた。",
+  "term": "subtract",
+  "note": "引く"
+ },
+ {
+  "id": "w182",
+  "action": "Eat",
+  "en": "I weighed my lunch. I rounded up to a feast.",
+  "ja": "昼ごはんの重さを量った。切り上げてごちそうにした。",
+  "term": "rounded up",
+  "note": "切り上げた"
+ },
+ {
+  "id": "w183",
+  "action": "Eat",
+  "en": "I weighed my lunch. I ate the results for accuracy.",
+  "ja": "昼ごはんの重さを量った。正確を期して結果を食べた。",
+  "term": "accuracy",
+  "note": "正確さ"
+ },
+ {
+  "id": "w184",
+  "action": "Eat",
+  "en": "I measured my appetite. The answer was two more bowls.",
+  "ja": "食欲を測った。答えはあと二杯だ。",
+  "term": "answer",
+  "note": "答え"
+ },
+ {
+  "id": "w185",
+  "action": "Eat",
+  "en": "I measured my appetite. I forgot to subtract the table.",
+  "ja": "食欲を測った。テーブルを引き忘れた。",
+  "term": "subtract",
+  "note": "引く"
+ },
+ {
+  "id": "w186",
+  "action": "Eat",
+  "en": "I measured my appetite. I rounded up to a feast.",
+  "ja": "食欲を測った。切り上げてごちそうにした。",
+  "term": "rounded up",
+  "note": "切り上げた"
+ },
+ {
+  "id": "w187",
+  "action": "Eat",
+  "en": "I measured my appetite. I ate the results for accuracy.",
+  "ja": "食欲を測った。正確を期して結果を食べた。",
+  "term": "accuracy",
+  "note": "正確さ"
+ },
+ {
+  "id": "w188",
+  "action": "Eat",
+  "en": "I counted my bites. The answer was two more bowls.",
+  "ja": "かじった回数を数えた。答えはあと二杯だ。",
+  "term": "answer",
+  "note": "答え"
+ },
+ {
+  "id": "w189",
+  "action": "Eat",
+  "en": "I counted my bites. I forgot to subtract the table.",
+  "ja": "かじった回数を数えた。テーブルを引き忘れた。",
+  "term": "subtract",
+  "note": "引く"
+ },
+ {
+  "id": "w190",
+  "action": "Eat",
+  "en": "I counted my bites. I rounded up to a feast.",
+  "ja": "かじった回数を数えた。切り上げてごちそうにした。",
+  "term": "rounded up",
+  "note": "切り上げた"
+ },
+ {
+  "id": "w191",
+  "action": "Eat",
+  "en": "I counted my bites. I ate the results for accuracy.",
+  "ja": "かじった回数を数えた。正確を期して結果を食べた。",
+  "term": "accuracy",
+  "note": "正確さ"
+ },
+ {
+  "id": "w192",
+  "action": "Eat",
+  "en": "I calculated the size of dinner. The answer was two more bowls.",
+  "ja": "夕食の大きさを計算した。答えはあと二杯だ。",
+  "term": "answer",
+  "note": "答え"
+ },
+ {
+  "id": "w193",
+  "action": "Eat",
+  "en": "I calculated the size of dinner. I forgot to subtract the table.",
+  "ja": "夕食の大きさを計算した。テーブルを引き忘れた。",
+  "term": "subtract",
+  "note": "引く"
+ },
+ {
+  "id": "w194",
+  "action": "Eat",
+  "en": "I calculated the size of dinner. I rounded up to a feast.",
+  "ja": "夕食の大きさを計算した。切り上げてごちそうにした。",
+  "term": "rounded up",
+  "note": "切り上げた"
+ },
+ {
+  "id": "w195",
+  "action": "Eat",
+  "en": "I calculated the size of dinner. I ate the results for accuracy.",
+  "ja": "夕食の大きさを計算した。正確を期して結果を食べた。",
+  "term": "accuracy",
+  "note": "正確さ"
+ },
+ {
+  "id": "w196",
+  "action": "Eat",
+  "en": "I checked the depth of my soup. The answer was two more bowls.",
+  "ja": "スープの深さを調べた。答えはあと二杯だ。",
+  "term": "answer",
+  "note": "答え"
+ },
+ {
+  "id": "w197",
+  "action": "Eat",
+  "en": "I checked the depth of my soup. I forgot to subtract the table.",
+  "ja": "スープの深さを調べた。テーブルを引き忘れた。",
+  "term": "subtract",
+  "note": "引く"
+ },
+ {
+  "id": "w198",
+  "action": "Eat",
+  "en": "I checked the depth of my soup. I rounded up to a feast.",
+  "ja": "スープの深さを調べた。切り上げてごちそうにした。",
+  "term": "rounded up",
+  "note": "切り上げた"
+ },
+ {
+  "id": "w199",
+  "action": "Eat",
+  "en": "I checked the depth of my soup. I ate the results for accuracy.",
+  "ja": "スープの深さを調べた。正確を期して結果を食べた。",
+  "term": "accuracy",
+  "note": "正確さ"
+ },
+ {
+  "id": "w200",
+  "action": "Look",
+  "en": "The moon is out early. I'll notify the ceiling department.",
+  "ja": "月が早く出てる。天井課に連絡する。",
+  "term": "notify",
+  "note": "知らせる"
+ },
+ {
+  "id": "w201",
+  "action": "Look",
+  "en": "The moon is out early. Someone sat on the switch.",
+  "ja": "月が早く出てる。誰かがスイッチに座ったな。",
+  "term": "switch",
+  "note": "スイッチ"
+ },
+ {
+  "id": "w202",
+  "action": "Look",
+  "en": "The moon is out early. I should have kept the receipt.",
+  "ja": "月が早く出てる。レシートを取っておけばよかった。",
+  "term": "receipt",
+  "note": "レシート"
+ },
+ {
+  "id": "w203",
+  "action": "Look",
+  "en": "The moon is out early. I blame the ladder.",
+  "ja": "月が早く出てる。はしごのせいだと思う。",
+  "term": "blame",
+  "note": "〜のせいにする"
+ },
+ {
+  "id": "w204",
+  "action": "Look",
+  "en": "The sun is behind a cloud. I'll notify the ceiling department.",
+  "ja": "太陽が雲の陰にいる。天井課に連絡する。",
+  "term": "notify",
+  "note": "知らせる"
+ },
+ {
+  "id": "w205",
+  "action": "Look",
+  "en": "The sun is behind a cloud. Someone sat on the switch.",
+  "ja": "太陽が雲の陰にいる。誰かがスイッチに座ったな。",
+  "term": "switch",
+  "note": "スイッチ"
+ },
+ {
+  "id": "w206",
+  "action": "Look",
+  "en": "The sun is behind a cloud. I should have kept the receipt.",
+  "ja": "太陽が雲の陰にいる。レシートを取っておけばよかった。",
+  "term": "receipt",
+  "note": "レシート"
+ },
+ {
+  "id": "w207",
+  "action": "Look",
+  "en": "The sun is behind a cloud. I blame the ladder.",
+  "ja": "太陽が雲の陰にいる。はしごのせいだと思う。",
+  "term": "blame",
+  "note": "〜のせいにする"
+ },
+ {
+  "id": "w208",
+  "action": "Look",
+  "en": "A star is blinking. I'll notify the ceiling department.",
+  "ja": "星が点滅してる。天井課に連絡する。",
+  "term": "notify",
+  "note": "知らせる"
+ },
+ {
+  "id": "w209",
+  "action": "Look",
+  "en": "A star is blinking. Someone sat on the switch.",
+  "ja": "星が点滅してる。誰かがスイッチに座ったな。",
+  "term": "switch",
+  "note": "スイッチ"
+ },
+ {
+  "id": "w210",
+  "action": "Look",
+  "en": "A star is blinking. I should have kept the receipt.",
+  "ja": "星が点滅してる。レシートを取っておけばよかった。",
+  "term": "receipt",
+  "note": "レシート"
+ },
+ {
+  "id": "w211",
+  "action": "Look",
+  "en": "A star is blinking. I blame the ladder.",
+  "ja": "星が点滅してる。はしごのせいだと思う。",
+  "term": "blame",
+  "note": "〜のせいにする"
+ },
+ {
+  "id": "w212",
+  "action": "Look",
+  "en": "The sky is getting dark. I'll notify the ceiling department.",
+  "ja": "空が暗くなってきた。天井課に連絡する。",
+  "term": "notify",
+  "note": "知らせる"
+ },
+ {
+  "id": "w213",
+  "action": "Look",
+  "en": "The sky is getting dark. Someone sat on the switch.",
+  "ja": "空が暗くなってきた。誰かがスイッチに座ったな。",
+  "term": "switch",
+  "note": "スイッチ"
+ },
+ {
+  "id": "w214",
+  "action": "Look",
+  "en": "The sky is getting dark. I should have kept the receipt.",
+  "ja": "空が暗くなってきた。レシートを取っておけばよかった。",
+  "term": "receipt",
+  "note": "レシート"
+ },
+ {
+  "id": "w215",
+  "action": "Look",
+  "en": "The sky is getting dark. I blame the ladder.",
+  "ja": "空が暗くなってきた。はしごのせいだと思う。",
+  "term": "blame",
+  "note": "〜のせいにする"
+ },
+ {
+  "id": "w216",
+  "action": "Look",
+  "en": "The horizon looks crooked. I'll notify the ceiling department.",
+  "ja": "地平線が傾いて見える。天井課に連絡する。",
+  "term": "notify",
+  "note": "知らせる"
+ },
+ {
+  "id": "w217",
+  "action": "Look",
+  "en": "The horizon looks crooked. Someone sat on the switch.",
+  "ja": "地平線が傾いて見える。誰かがスイッチに座ったな。",
+  "term": "switch",
+  "note": "スイッチ"
+ },
+ {
+  "id": "w218",
+  "action": "Look",
+  "en": "The horizon looks crooked. I should have kept the receipt.",
+  "ja": "地平線が傾いて見える。レシートを取っておけばよかった。",
+  "term": "receipt",
+  "note": "レシート"
+ },
+ {
+  "id": "w219",
+  "action": "Look",
+  "en": "The horizon looks crooked. I blame the ladder.",
+  "ja": "地平線が傾いて見える。はしごのせいだと思う。",
+  "term": "blame",
+  "note": "〜のせいにする"
+ },
+ {
+  "id": "w220",
+  "action": "Idle",
+  "en": "I appointed a pebble as judge. It takes a firm stand.",
+  "ja": "小石を裁判官に任命した。立場が揺るがない。",
+  "term": "firm",
+  "note": "揺るぎない"
+ },
+ {
+  "id": "w221",
+  "action": "Idle",
+  "en": "I appointed a pebble as judge. It hasn't missed a day in years.",
+  "ja": "小石を裁判官に任命した。何年も皆勤だ。",
+  "term": "in years",
+  "note": "何年も"
+ },
+ {
+  "id": "w222",
+  "action": "Idle",
+  "en": "I appointed a pebble as judge. It never talks behind my back.",
+  "ja": "小石を裁判官に任命した。陰口を一切言わない。",
+  "term": "behind my back",
+  "note": "私の陰で"
+ },
+ {
+  "id": "w223",
+  "action": "Idle",
+  "en": "I appointed a pebble as judge. It can hold down the paperwork.",
+  "ja": "小石を裁判官に任命した。書類をしっかり押さえられる。",
+  "term": "hold down",
+  "note": "押さえる"
+ },
+ {
+  "id": "w224",
+  "action": "Idle",
+  "en": "I elected a stump as mayor. It takes a firm stand.",
+  "ja": "切り株を村長に選んだ。立場が揺るがない。",
+  "term": "firm",
+  "note": "揺るぎない"
+ },
+ {
+  "id": "w225",
+  "action": "Idle",
+  "en": "I elected a stump as mayor. It hasn't missed a day in years.",
+  "ja": "切り株を村長に選んだ。何年も皆勤だ。",
+  "term": "in years",
+  "note": "何年も"
+ },
+ {
+  "id": "w226",
+  "action": "Idle",
+  "en": "I elected a stump as mayor. It never talks behind my back.",
+  "ja": "切り株を村長に選んだ。陰口を一切言わない。",
+  "term": "behind my back",
+  "note": "私の陰で"
+ },
+ {
+  "id": "w227",
+  "action": "Idle",
+  "en": "I elected a stump as mayor. It can hold down the paperwork.",
+  "ja": "切り株を村長に選んだ。書類をしっかり押さえられる。",
+  "term": "hold down",
+  "note": "押さえる"
+ },
+ {
+  "id": "w228",
+  "action": "Idle",
+  "en": "I hired a brick as a guard. It takes a firm stand.",
+  "ja": "レンガを警備員に雇った。立場が揺るがない。",
+  "term": "firm",
+  "note": "揺るぎない"
+ },
+ {
+  "id": "w229",
+  "action": "Idle",
+  "en": "I hired a brick as a guard. It hasn't missed a day in years.",
+  "ja": "レンガを警備員に雇った。何年も皆勤だ。",
+  "term": "in years",
+  "note": "何年も"
+ },
+ {
+  "id": "w230",
+  "action": "Idle",
+  "en": "I hired a brick as a guard. It never talks behind my back.",
+  "ja": "レンガを警備員に雇った。陰口を一切言わない。",
+  "term": "behind my back",
+  "note": "私の陰で"
+ },
+ {
+  "id": "w231",
+  "action": "Idle",
+  "en": "I hired a brick as a guard. It can hold down the paperwork.",
+  "ja": "レンガを警備員に雇った。書類をしっかり押さえられる。",
+  "term": "hold down",
+  "note": "押さえる"
+ },
+ {
+  "id": "w232",
+  "action": "Idle",
+  "en": "I made a log my deputy. It takes a firm stand.",
+  "ja": "丸太を代理にした。立場が揺るがない。",
+  "term": "firm",
+  "note": "揺るぎない"
+ },
+ {
+  "id": "w233",
+  "action": "Idle",
+  "en": "I made a log my deputy. It hasn't missed a day in years.",
+  "ja": "丸太を代理にした。何年も皆勤だ。",
+  "term": "in years",
+  "note": "何年も"
+ },
+ {
+  "id": "w234",
+  "action": "Idle",
+  "en": "I made a log my deputy. It never talks behind my back.",
+  "ja": "丸太を代理にした。陰口を一切言わない。",
+  "term": "behind my back",
+  "note": "私の陰で"
+ },
+ {
+  "id": "w235",
+  "action": "Idle",
+  "en": "I made a log my deputy. It can hold down the paperwork.",
+  "ja": "丸太を代理にした。書類をしっかり押さえられる。",
+  "term": "hold down",
+  "note": "押さえる"
+ },
+ {
+  "id": "w236",
+  "action": "Idle",
+  "en": "I promoted a boulder to captain. It takes a firm stand.",
+  "ja": "大岩を隊長に昇進させた。立場が揺るがない。",
+  "term": "firm",
+  "note": "揺るぎない"
+ },
+ {
+  "id": "w237",
+  "action": "Idle",
+  "en": "I promoted a boulder to captain. It hasn't missed a day in years.",
+  "ja": "大岩を隊長に昇進させた。何年も皆勤だ。",
+  "term": "in years",
+  "note": "何年も"
+ },
+ {
+  "id": "w238",
+  "action": "Idle",
+  "en": "I promoted a boulder to captain. It never talks behind my back.",
+  "ja": "大岩を隊長に昇進させた。陰口を一切言わない。",
+  "term": "behind my back",
+  "note": "私の陰で"
+ },
+ {
+  "id": "w239",
+  "action": "Idle",
+  "en": "I promoted a boulder to captain. It can hold down the paperwork.",
+  "ja": "大岩を隊長に昇進させた。書類をしっかり押さえられる。",
+  "term": "hold down",
+  "note": "押さえる"
+ },
+ {
+  "id": "w240",
+  "action": "Dig",
+  "en": "I dug north. I stopped at last Tuesday.",
+  "ja": "北に掘った。先週の火曜日で止めた。",
+  "term": "stopped",
+  "note": "止まった"
+ },
+ {
+  "id": "w241",
+  "action": "Dig",
+  "en": "I dug north. I hit a layer of lunch breaks.",
+  "ja": "北に掘った。昼休みの地層にぶつかった。",
+  "term": "layer",
+  "note": "層"
+ },
+ {
+  "id": "w242",
+  "action": "Dig",
+  "en": "I dug north. My compass now points to dinner.",
+  "ja": "北に掘った。方位磁針は今や夕飯を指す。",
+  "term": "points to",
+  "note": "〜を指す"
+ },
+ {
+  "id": "w243",
+  "action": "Dig",
+  "en": "I dug north. I ran out of underground.",
+  "ja": "北に掘った。地下を使い切った。",
+  "term": "ran out of",
+  "note": "〜を使い切った"
+ },
+ {
+  "id": "w244",
+  "action": "Dig",
+  "en": "I tunneled east. I stopped at last Tuesday.",
+  "ja": "東へトンネルを掘った。先週の火曜日で止めた。",
+  "term": "stopped",
+  "note": "止まった"
+ },
+ {
+  "id": "w245",
+  "action": "Dig",
+  "en": "I tunneled east. I hit a layer of lunch breaks.",
+  "ja": "東へトンネルを掘った。昼休みの地層にぶつかった。",
+  "term": "layer",
+  "note": "層"
+ },
+ {
+  "id": "w246",
+  "action": "Dig",
+  "en": "I tunneled east. My compass now points to dinner.",
+  "ja": "東へトンネルを掘った。方位磁針は今や夕飯を指す。",
+  "term": "points to",
+  "note": "〜を指す"
+ },
+ {
+  "id": "w247",
+  "action": "Dig",
+  "en": "I tunneled east. I ran out of underground.",
+  "ja": "東へトンネルを掘った。地下を使い切った。",
+  "term": "ran out of",
+  "note": "〜を使い切った"
+ },
+ {
+  "id": "w248",
+  "action": "Dig",
+  "en": "I dug straight down. I stopped at last Tuesday.",
+  "ja": "真下に掘った。先週の火曜日で止めた。",
+  "term": "stopped",
+  "note": "止まった"
+ },
+ {
+  "id": "w249",
+  "action": "Dig",
+  "en": "I dug straight down. I hit a layer of lunch breaks.",
+  "ja": "真下に掘った。昼休みの地層にぶつかった。",
+  "term": "layer",
+  "note": "層"
+ },
+ {
+  "id": "w250",
+  "action": "Dig",
+  "en": "I dug straight down. My compass now points to dinner.",
+  "ja": "真下に掘った。方位磁針は今や夕飯を指す。",
+  "term": "points to",
+  "note": "〜を指す"
+ },
+ {
+  "id": "w251",
+  "action": "Dig",
+  "en": "I dug straight down. I ran out of underground.",
+  "ja": "真下に掘った。地下を使い切った。",
+  "term": "ran out of",
+  "note": "〜を使い切った"
+ },
+ {
+  "id": "w252",
+  "action": "Dig",
+  "en": "I dug toward the river. I stopped at last Tuesday.",
+  "ja": "川に向かって掘った。先週の火曜日で止めた。",
+  "term": "stopped",
+  "note": "止まった"
+ },
+ {
+  "id": "w253",
+  "action": "Dig",
+  "en": "I dug toward the river. I hit a layer of lunch breaks.",
+  "ja": "川に向かって掘った。昼休みの地層にぶつかった。",
+  "term": "layer",
+  "note": "層"
+ },
+ {
+  "id": "w254",
+  "action": "Dig",
+  "en": "I dug toward the river. My compass now points to dinner.",
+  "ja": "川に向かって掘った。方位磁針は今や夕飯を指す。",
+  "term": "points to",
+  "note": "〜を指す"
+ },
+ {
+  "id": "w255",
+  "action": "Dig",
+  "en": "I dug toward the river. I ran out of underground.",
+  "ja": "川に向かって掘った。地下を使い切った。",
+  "term": "ran out of",
+  "note": "〜を使い切った"
+ },
+ {
+  "id": "w256",
+  "action": "Dig",
+  "en": "I dug past the fence. I stopped at last Tuesday.",
+  "ja": "柵の先まで掘った。先週の火曜日で止めた。",
+  "term": "stopped",
+  "note": "止まった"
+ },
+ {
+  "id": "w257",
+  "action": "Dig",
+  "en": "I dug past the fence. I hit a layer of lunch breaks.",
+  "ja": "柵の先まで掘った。昼休みの地層にぶつかった。",
+  "term": "layer",
+  "note": "層"
+ },
+ {
+  "id": "w258",
+  "action": "Dig",
+  "en": "I dug past the fence. My compass now points to dinner.",
+  "ja": "柵の先まで掘った。方位磁針は今や夕飯を指す。",
+  "term": "points to",
+  "note": "〜を指す"
+ },
+ {
+  "id": "w259",
+  "action": "Dig",
+  "en": "I dug past the fence. I ran out of underground.",
+  "ja": "柵の先まで掘った。地下を使い切った。",
+  "term": "ran out of",
+  "note": "〜を使い切った"
+ },
+ {
+  "id": "w260",
+  "action": "Walk",
+  "en": "I put up a sign. Now the road knows where to go.",
+  "ja": "標識を立てた。これで道も行き先がわかる。",
+  "term": "where to go",
+  "note": "行き先"
+ },
+ {
+  "id": "w261",
+  "action": "Walk",
+  "en": "I put up a sign. I hope the lost hill sees it.",
+  "ja": "標識を立てた。迷子の丘が見てくれるといい。",
+  "term": "lost",
+  "note": "迷子の"
+ },
+ {
+  "id": "w262",
+  "action": "Walk",
+  "en": "I put up a sign. I used my nose as north.",
+  "ja": "標識を立てた。鼻を北と定めた。",
+  "term": "north",
+  "note": "北"
+ },
+ {
+  "id": "w263",
+  "action": "Walk",
+  "en": "I put up a sign. It only works on the way back.",
+  "ja": "標識を立てた。帰り道でしか使えない。",
+  "term": "on the way back",
+  "note": "帰り道に"
+ },
+ {
+  "id": "w264",
+  "action": "Walk",
+  "en": "I painted an arrow. Now the road knows where to go.",
+  "ja": "矢印を描いた。これで道も行き先がわかる。",
+  "term": "where to go",
+  "note": "行き先"
+ },
+ {
+  "id": "w265",
+  "action": "Walk",
+  "en": "I painted an arrow. I hope the lost hill sees it.",
+  "ja": "矢印を描いた。迷子の丘が見てくれるといい。",
+  "term": "lost",
+  "note": "迷子の"
+ },
+ {
+  "id": "w266",
+  "action": "Walk",
+  "en": "I painted an arrow. I used my nose as north.",
+  "ja": "矢印を描いた。鼻を北と定めた。",
+  "term": "north",
+  "note": "北"
+ },
+ {
+  "id": "w267",
+  "action": "Walk",
+  "en": "I painted an arrow. It only works on the way back.",
+  "ja": "矢印を描いた。帰り道でしか使えない。",
+  "term": "on the way back",
+  "note": "帰り道に"
+ },
+ {
+  "id": "w268",
+  "action": "Walk",
+  "en": "I drew a map. Now the road knows where to go.",
+  "ja": "地図を描いた。これで道も行き先がわかる。",
+  "term": "where to go",
+  "note": "行き先"
+ },
+ {
+  "id": "w269",
+  "action": "Walk",
+  "en": "I drew a map. I hope the lost hill sees it.",
+  "ja": "地図を描いた。迷子の丘が見てくれるといい。",
+  "term": "lost",
+  "note": "迷子の"
+ },
+ {
+  "id": "w270",
+  "action": "Walk",
+  "en": "I drew a map. I used my nose as north.",
+  "ja": "地図を描いた。鼻を北と定めた。",
+  "term": "north",
+  "note": "北"
+ },
+ {
+  "id": "w271",
+  "action": "Walk",
+  "en": "I drew a map. It only works on the way back.",
+  "ja": "地図を描いた。帰り道でしか使えない。",
+  "term": "on the way back",
+  "note": "帰り道に"
+ },
+ {
+  "id": "w272",
+  "action": "Walk",
+  "en": "I marked the trail. Now the road knows where to go.",
+  "ja": "小道に目印をつけた。これで道も行き先がわかる。",
+  "term": "where to go",
+  "note": "行き先"
+ },
+ {
+  "id": "w273",
+  "action": "Walk",
+  "en": "I marked the trail. I hope the lost hill sees it.",
+  "ja": "小道に目印をつけた。迷子の丘が見てくれるといい。",
+  "term": "lost",
+  "note": "迷子の"
+ },
+ {
+  "id": "w274",
+  "action": "Walk",
+  "en": "I marked the trail. I used my nose as north.",
+  "ja": "小道に目印をつけた。鼻を北と定めた。",
+  "term": "north",
+  "note": "北"
+ },
+ {
+  "id": "w275",
+  "action": "Walk",
+  "en": "I marked the trail. It only works on the way back.",
+  "ja": "小道に目印をつけた。帰り道でしか使えない。",
+  "term": "on the way back",
+  "note": "帰り道に"
+ },
+ {
+  "id": "w276",
+  "action": "Walk",
+  "en": "I wrote down the directions. Now the road knows where to go.",
+  "ja": "道順を書き留めた。これで道も行き先がわかる。",
+  "term": "where to go",
+  "note": "行き先"
+ },
+ {
+  "id": "w277",
+  "action": "Walk",
+  "en": "I wrote down the directions. I hope the lost hill sees it.",
+  "ja": "道順を書き留めた。迷子の丘が見てくれるといい。",
+  "term": "lost",
+  "note": "迷子の"
+ },
+ {
+  "id": "w278",
+  "action": "Walk",
+  "en": "I wrote down the directions. I used my nose as north.",
+  "ja": "道順を書き留めた。鼻を北と定めた。",
+  "term": "north",
+  "note": "北"
+ },
+ {
+  "id": "w279",
+  "action": "Walk",
+  "en": "I wrote down the directions. It only works on the way back.",
+  "ja": "道順を書き留めた。帰り道でしか使えない。",
+  "term": "on the way back",
+  "note": "帰り道に"
+ },
+ {
+  "id": "w280",
+  "action": "Sleep",
+  "en": "I slept for ten minutes. That was just the rehearsal.",
+  "ja": "十分寝た。今のはリハーサルだ。",
+  "term": "rehearsal",
+  "note": "リハーサル"
+ },
+ {
+  "id": "w281",
+  "action": "Sleep",
+  "en": "I slept for ten minutes. I demand a replay with snacks.",
+  "ja": "十分寝た。おやつ付きの再演を要求する。",
+  "term": "demand",
+  "note": "要求する"
+ },
+ {
+  "id": "w282",
+  "action": "Sleep",
+  "en": "I slept for ten minutes. I'll stay in bed for the credits.",
+  "ja": "十分寝た。エンドロールまで布団にいる。",
+  "term": "credits",
+  "note": "エンドロール"
+ },
+ {
+  "id": "w283",
+  "action": "Sleep",
+  "en": "I slept for ten minutes. The audience was fast asleep.",
+  "ja": "十分寝た。観客はぐっすりだった。",
+  "term": "fast asleep",
+  "note": "ぐっすり眠って"
+ },
+ {
+  "id": "w284",
+  "action": "Sleep",
+  "en": "I dozed off twice. That was just the rehearsal.",
+  "ja": "二度うとうとした。今のはリハーサルだ。",
+  "term": "rehearsal",
+  "note": "リハーサル"
+ },
+ {
+  "id": "w285",
+  "action": "Sleep",
+  "en": "I dozed off twice. I demand a replay with snacks.",
+  "ja": "二度うとうとした。おやつ付きの再演を要求する。",
+  "term": "demand",
+  "note": "要求する"
+ },
+ {
+  "id": "w286",
+  "action": "Sleep",
+  "en": "I dozed off twice. I'll stay in bed for the credits.",
+  "ja": "二度うとうとした。エンドロールまで布団にいる。",
+  "term": "credits",
+  "note": "エンドロール"
+ },
+ {
+  "id": "w287",
+  "action": "Sleep",
+  "en": "I dozed off twice. The audience was fast asleep.",
+  "ja": "二度うとうとした。観客はぐっすりだった。",
+  "term": "fast asleep",
+  "note": "ぐっすり眠って"
+ },
+ {
+  "id": "w288",
+  "action": "Sleep",
+  "en": "I overslept by an hour. That was just the rehearsal.",
+  "ja": "一時間寝坊した。今のはリハーサルだ。",
+  "term": "rehearsal",
+  "note": "リハーサル"
+ },
+ {
+  "id": "w289",
+  "action": "Sleep",
+  "en": "I overslept by an hour. I demand a replay with snacks.",
+  "ja": "一時間寝坊した。おやつ付きの再演を要求する。",
+  "term": "demand",
+  "note": "要求する"
+ },
+ {
+  "id": "w290",
+  "action": "Sleep",
+  "en": "I overslept by an hour. I'll stay in bed for the credits.",
+  "ja": "一時間寝坊した。エンドロールまで布団にいる。",
+  "term": "credits",
+  "note": "エンドロール"
+ },
+ {
+  "id": "w291",
+  "action": "Sleep",
+  "en": "I overslept by an hour. The audience was fast asleep.",
+  "ja": "一時間寝坊した。観客はぐっすりだった。",
+  "term": "fast asleep",
+  "note": "ぐっすり眠って"
+ },
+ {
+  "id": "w292",
+  "action": "Sleep",
+  "en": "I fell asleep at noon. That was just the rehearsal.",
+  "ja": "正午に寝入った。今のはリハーサルだ。",
+  "term": "rehearsal",
+  "note": "リハーサル"
+ },
+ {
+  "id": "w293",
+  "action": "Sleep",
+  "en": "I fell asleep at noon. I demand a replay with snacks.",
+  "ja": "正午に寝入った。おやつ付きの再演を要求する。",
+  "term": "demand",
+  "note": "要求する"
+ },
+ {
+  "id": "w294",
+  "action": "Sleep",
+  "en": "I fell asleep at noon. I'll stay in bed for the credits.",
+  "ja": "正午に寝入った。エンドロールまで布団にいる。",
+  "term": "credits",
+  "note": "エンドロール"
+ },
+ {
+  "id": "w295",
+  "action": "Sleep",
+  "en": "I fell asleep at noon. The audience was fast asleep.",
+  "ja": "正午に寝入った。観客はぐっすりだった。",
+  "term": "fast asleep",
+  "note": "ぐっすり眠って"
+ },
+ {
+  "id": "w296",
+  "action": "Sleep",
+  "en": "I napped through breakfast. That was just the rehearsal.",
+  "ja": "朝食の間ずっと寝てた。今のはリハーサルだ。",
+  "term": "rehearsal",
+  "note": "リハーサル"
+ },
+ {
+  "id": "w297",
+  "action": "Sleep",
+  "en": "I napped through breakfast. I demand a replay with snacks.",
+  "ja": "朝食の間ずっと寝てた。おやつ付きの再演を要求する。",
+  "term": "demand",
+  "note": "要求する"
+ },
+ {
+  "id": "w298",
+  "action": "Sleep",
+  "en": "I napped through breakfast. I'll stay in bed for the credits.",
+  "ja": "朝食の間ずっと寝てた。エンドロールまで布団にいる。",
+  "term": "credits",
+  "note": "エンドロール"
+ },
+ {
+  "id": "w299",
+  "action": "Sleep",
+  "en": "I napped through breakfast. The audience was fast asleep.",
+  "ja": "朝食の間ずっと寝てた。観客はぐっすりだった。",
+  "term": "fast asleep",
+  "note": "ぐっすり眠って"
+ },
+ {
+  "id": "w300",
+  "action": "Eat",
+  "en": "I peeled a carrot. It still won't tell me the recipe.",
+  "ja": "ニンジンの皮をむいた。まだレシピを教えてくれない。",
+  "term": "recipe",
+  "note": "レシピ"
+ },
+ {
+  "id": "w301",
+  "action": "Eat",
+  "en": "I peeled a carrot. I hope it likes its new haircut.",
+  "ja": "ニンジンの皮をむいた。新しい髪型を気に入るといい。",
+  "term": "haircut",
+  "note": "髪型"
+ },
+ {
+  "id": "w302",
+  "action": "Eat",
+  "en": "I peeled a carrot. It looks ready for a date.",
+  "ja": "ニンジンの皮をむいた。デートの準備は万端のようだ。",
+  "term": "ready",
+  "note": "準備ができた"
+ },
+ {
+  "id": "w303",
+  "action": "Eat",
+  "en": "I peeled a carrot. I let it inspect me in return.",
+  "ja": "ニンジンの皮をむいた。お返しに僕も検品してもらった。",
+  "term": "in return",
+  "note": "お返しに"
+ },
+ {
+  "id": "w304",
+  "action": "Eat",
+  "en": "I sliced a pear. It still won't tell me the recipe.",
+  "ja": "梨を薄切りにした。まだレシピを教えてくれない。",
+  "term": "recipe",
+  "note": "レシピ"
+ },
+ {
+  "id": "w305",
+  "action": "Eat",
+  "en": "I sliced a pear. I hope it likes its new haircut.",
+  "ja": "梨を薄切りにした。新しい髪型を気に入るといい。",
+  "term": "haircut",
+  "note": "髪型"
+ },
+ {
+  "id": "w306",
+  "action": "Eat",
+  "en": "I sliced a pear. It looks ready for a date.",
+  "ja": "梨を薄切りにした。デートの準備は万端のようだ。",
+  "term": "ready",
+  "note": "準備ができた"
+ },
+ {
+  "id": "w307",
+  "action": "Eat",
+  "en": "I sliced a pear. I let it inspect me in return.",
+  "ja": "梨を薄切りにした。お返しに僕も検品してもらった。",
+  "term": "in return",
+  "note": "お返しに"
+ },
+ {
+  "id": "w308",
+  "action": "Eat",
+  "en": "I washed a radish. It still won't tell me the recipe.",
+  "ja": "大根を洗った。まだレシピを教えてくれない。",
+  "term": "recipe",
+  "note": "レシピ"
+ },
+ {
+  "id": "w309",
+  "action": "Eat",
+  "en": "I washed a radish. I hope it likes its new haircut.",
+  "ja": "大根を洗った。新しい髪型を気に入るといい。",
+  "term": "haircut",
+  "note": "髪型"
+ },
+ {
+  "id": "w310",
+  "action": "Eat",
+  "en": "I washed a radish. It looks ready for a date.",
+  "ja": "大根を洗った。デートの準備は万端のようだ。",
+  "term": "ready",
+  "note": "準備ができた"
+ },
+ {
+  "id": "w311",
+  "action": "Eat",
+  "en": "I washed a radish. I let it inspect me in return.",
+  "ja": "大根を洗った。お返しに僕も検品してもらった。",
+  "term": "in return",
+  "note": "お返しに"
+ },
+ {
+  "id": "w312",
+  "action": "Eat",
+  "en": "I buttered a potato. It still won't tell me the recipe.",
+  "ja": "芋にバターを塗った。まだレシピを教えてくれない。",
+  "term": "recipe",
+  "note": "レシピ"
+ },
+ {
+  "id": "w313",
+  "action": "Eat",
+  "en": "I buttered a potato. I hope it likes its new haircut.",
+  "ja": "芋にバターを塗った。新しい髪型を気に入るといい。",
+  "term": "haircut",
+  "note": "髪型"
+ },
+ {
+  "id": "w314",
+  "action": "Eat",
+  "en": "I buttered a potato. It looks ready for a date.",
+  "ja": "芋にバターを塗った。デートの準備は万端のようだ。",
+  "term": "ready",
+  "note": "準備ができた"
+ },
+ {
+  "id": "w315",
+  "action": "Eat",
+  "en": "I buttered a potato. I let it inspect me in return.",
+  "ja": "芋にバターを塗った。お返しに僕も検品してもらった。",
+  "term": "in return",
+  "note": "お返しに"
+ },
+ {
+  "id": "w316",
+  "action": "Eat",
+  "en": "I sprinkled salt on a tomato. It still won't tell me the recipe.",
+  "ja": "トマトに塩を振った。まだレシピを教えてくれない。",
+  "term": "recipe",
+  "note": "レシピ"
+ },
+ {
+  "id": "w317",
+  "action": "Eat",
+  "en": "I sprinkled salt on a tomato. I hope it likes its new haircut.",
+  "ja": "トマトに塩を振った。新しい髪型を気に入るといい。",
+  "term": "haircut",
+  "note": "髪型"
+ },
+ {
+  "id": "w318",
+  "action": "Eat",
+  "en": "I sprinkled salt on a tomato. It looks ready for a date.",
+  "ja": "トマトに塩を振った。デートの準備は万端のようだ。",
+  "term": "ready",
+  "note": "準備ができた"
+ },
+ {
+  "id": "w319",
+  "action": "Eat",
+  "en": "I sprinkled salt on a tomato. I let it inspect me in return.",
+  "ja": "トマトに塩を振った。お返しに僕も検品してもらった。",
+  "term": "in return",
+  "note": "お返しに"
+ },
+ {
+  "id": "w320",
+  "action": "Look",
+  "en": "A bird flew overhead. My airspace is getting crowded.",
+  "ja": "鳥が頭上を飛んだ。僕の領空が混んできた。",
+  "term": "airspace",
+  "note": "領空"
+ },
+ {
+  "id": "w321",
+  "action": "Look",
+  "en": "A bird flew overhead. I checked the flight schedule.",
+  "ja": "鳥が頭上を飛んだ。飛行時刻表を確認した。",
+  "term": "flight",
+  "note": "飛行"
+ },
+ {
+  "id": "w322",
+  "action": "Look",
+  "en": "A bird flew overhead. I'll build a runway on my back.",
+  "ja": "鳥が頭上を飛んだ。背中に滑走路を作ろう。",
+  "term": "runway",
+  "note": "滑走路"
+ },
+ {
+  "id": "w323",
+  "action": "Look",
+  "en": "A bird flew overhead. I signaled with both ears.",
+  "ja": "鳥が頭上を飛んだ。両耳で合図を送った。",
+  "term": "signaled",
+  "note": "合図した"
+ },
+ {
+  "id": "w324",
+  "action": "Look",
+  "en": "A leaf landed on me. My airspace is getting crowded.",
+  "ja": "葉っぱが僕に着陸した。僕の領空が混んできた。",
+  "term": "airspace",
+  "note": "領空"
+ },
+ {
+  "id": "w325",
+  "action": "Look",
+  "en": "A leaf landed on me. I checked the flight schedule.",
+  "ja": "葉っぱが僕に着陸した。飛行時刻表を確認した。",
+  "term": "flight",
+  "note": "飛行"
+ },
+ {
+  "id": "w326",
+  "action": "Look",
+  "en": "A leaf landed on me. I'll build a runway on my back.",
+  "ja": "葉っぱが僕に着陸した。背中に滑走路を作ろう。",
+  "term": "runway",
+  "note": "滑走路"
+ },
+ {
+  "id": "w327",
+  "action": "Look",
+  "en": "A leaf landed on me. I signaled with both ears.",
+  "ja": "葉っぱが僕に着陸した。両耳で合図を送った。",
+  "term": "signaled",
+  "note": "合図した"
+ },
+ {
+  "id": "w328",
+  "action": "Look",
+  "en": "A bee circled my ear. My airspace is getting crowded.",
+  "ja": "蜂が耳の周りを旋回した。僕の領空が混んできた。",
+  "term": "airspace",
+  "note": "領空"
+ },
+ {
+  "id": "w329",
+  "action": "Look",
+  "en": "A bee circled my ear. I checked the flight schedule.",
+  "ja": "蜂が耳の周りを旋回した。飛行時刻表を確認した。",
+  "term": "flight",
+  "note": "飛行"
+ },
+ {
+  "id": "w330",
+  "action": "Look",
+  "en": "A bee circled my ear. I'll build a runway on my back.",
+  "ja": "蜂が耳の周りを旋回した。背中に滑走路を作ろう。",
+  "term": "runway",
+  "note": "滑走路"
+ },
+ {
+  "id": "w331",
+  "action": "Look",
+  "en": "A bee circled my ear. I signaled with both ears.",
+  "ja": "蜂が耳の周りを旋回した。両耳で合図を送った。",
+  "term": "signaled",
+  "note": "合図した"
+ },
+ {
+  "id": "w332",
+  "action": "Look",
+  "en": "A butterfly touched my nose. My airspace is getting crowded.",
+  "ja": "蝶が鼻に触れた。僕の領空が混んできた。",
+  "term": "airspace",
+  "note": "領空"
+ },
+ {
+  "id": "w333",
+  "action": "Look",
+  "en": "A butterfly touched my nose. I checked the flight schedule.",
+  "ja": "蝶が鼻に触れた。飛行時刻表を確認した。",
+  "term": "flight",
+  "note": "飛行"
+ },
+ {
+  "id": "w334",
+  "action": "Look",
+  "en": "A butterfly touched my nose. I'll build a runway on my back.",
+  "ja": "蝶が鼻に触れた。背中に滑走路を作ろう。",
+  "term": "runway",
+  "note": "滑走路"
+ },
+ {
+  "id": "w335",
+  "action": "Look",
+  "en": "A butterfly touched my nose. I signaled with both ears.",
+  "ja": "蝶が鼻に触れた。両耳で合図を送った。",
+  "term": "signaled",
+  "note": "合図した"
+ },
+ {
+  "id": "w336",
+  "action": "Look",
+  "en": "A feather drifted past. My airspace is getting crowded.",
+  "ja": "羽が漂って通り過ぎた。僕の領空が混んできた。",
+  "term": "airspace",
+  "note": "領空"
+ },
+ {
+  "id": "w337",
+  "action": "Look",
+  "en": "A feather drifted past. I checked the flight schedule.",
+  "ja": "羽が漂って通り過ぎた。飛行時刻表を確認した。",
+  "term": "flight",
+  "note": "飛行"
+ },
+ {
+  "id": "w338",
+  "action": "Look",
+  "en": "A feather drifted past. I'll build a runway on my back.",
+  "ja": "羽が漂って通り過ぎた。背中に滑走路を作ろう。",
+  "term": "runway",
+  "note": "滑走路"
+ },
+ {
+  "id": "w339",
+  "action": "Look",
+  "en": "A feather drifted past. I signaled with both ears.",
+  "ja": "羽が漂って通り過ぎた。両耳で合図を送った。",
+  "term": "signaled",
+  "note": "合図した"
+ },
+ {
+  "id": "w340",
+  "action": "Idle",
+  "en": "I'm waiting for Monday. I saved it a seat.",
+  "ja": "月曜日を待ってる。席を取っておいた。",
+  "term": "saved",
+  "note": "取っておいた"
+ },
+ {
+  "id": "w341",
+  "action": "Idle",
+  "en": "I'm waiting for Monday. It knows my address.",
+  "ja": "月曜日を待ってる。僕の住所は知ってるはずだ。",
+  "term": "address",
+  "note": "住所"
+ },
+ {
+  "id": "w342",
+  "action": "Idle",
+  "en": "I'm waiting for Monday. It always comes without luggage.",
+  "ja": "月曜日を待ってる。いつも手ぶらで来る。",
+  "term": "luggage",
+  "note": "荷物"
+ },
+ {
+  "id": "w343",
+  "action": "Idle",
+  "en": "I'm waiting for Monday. I hope it brings exact change.",
+  "ja": "月曜日を待ってる。お釣りなしで払ってほしい。",
+  "term": "exact change",
+  "note": "ちょうどの小銭"
+ },
+ {
+  "id": "w344",
+  "action": "Idle",
+  "en": "I'm waiting for spring. I saved it a seat.",
+  "ja": "春を待ってる。席を取っておいた。",
+  "term": "saved",
+  "note": "取っておいた"
+ },
+ {
+  "id": "w345",
+  "action": "Idle",
+  "en": "I'm waiting for spring. It knows my address.",
+  "ja": "春を待ってる。僕の住所は知ってるはずだ。",
+  "term": "address",
+  "note": "住所"
+ },
+ {
+  "id": "w346",
+  "action": "Idle",
+  "en": "I'm waiting for spring. It always comes without luggage.",
+  "ja": "春を待ってる。いつも手ぶらで来る。",
+  "term": "luggage",
+  "note": "荷物"
+ },
+ {
+  "id": "w347",
+  "action": "Idle",
+  "en": "I'm waiting for spring. I hope it brings exact change.",
+  "ja": "春を待ってる。お釣りなしで払ってほしい。",
+  "term": "exact change",
+  "note": "ちょうどの小銭"
+ },
+ {
+  "id": "w348",
+  "action": "Idle",
+  "en": "I'm waiting for noon. I saved it a seat.",
+  "ja": "正午を待ってる。席を取っておいた。",
+  "term": "saved",
+  "note": "取っておいた"
+ },
+ {
+  "id": "w349",
+  "action": "Idle",
+  "en": "I'm waiting for noon. It knows my address.",
+  "ja": "正午を待ってる。僕の住所は知ってるはずだ。",
+  "term": "address",
+  "note": "住所"
+ },
+ {
+  "id": "w350",
+  "action": "Idle",
+  "en": "I'm waiting for noon. It always comes without luggage.",
+  "ja": "正午を待ってる。いつも手ぶらで来る。",
+  "term": "luggage",
+  "note": "荷物"
+ },
+ {
+  "id": "w351",
+  "action": "Idle",
+  "en": "I'm waiting for noon. I hope it brings exact change.",
+  "ja": "正午を待ってる。お釣りなしで払ってほしい。",
+  "term": "exact change",
+  "note": "ちょうどの小銭"
+ },
+ {
+  "id": "w352",
+  "action": "Idle",
+  "en": "I'm waiting for tomorrow. I saved it a seat.",
+  "ja": "明日を待ってる。席を取っておいた。",
+  "term": "saved",
+  "note": "取っておいた"
+ },
+ {
+  "id": "w353",
+  "action": "Idle",
+  "en": "I'm waiting for tomorrow. It knows my address.",
+  "ja": "明日を待ってる。僕の住所は知ってるはずだ。",
+  "term": "address",
+  "note": "住所"
+ },
+ {
+  "id": "w354",
+  "action": "Idle",
+  "en": "I'm waiting for tomorrow. It always comes without luggage.",
+  "ja": "明日を待ってる。いつも手ぶらで来る。",
+  "term": "luggage",
+  "note": "荷物"
+ },
+ {
+  "id": "w355",
+  "action": "Idle",
+  "en": "I'm waiting for tomorrow. I hope it brings exact change.",
+  "ja": "明日を待ってる。お釣りなしで払ってほしい。",
+  "term": "exact change",
+  "note": "ちょうどの小銭"
+ },
+ {
+  "id": "w356",
+  "action": "Idle",
+  "en": "I'm waiting for sunset. I saved it a seat.",
+  "ja": "日没を待ってる。席を取っておいた。",
+  "term": "saved",
+  "note": "取っておいた"
+ },
+ {
+  "id": "w357",
+  "action": "Idle",
+  "en": "I'm waiting for sunset. It knows my address.",
+  "ja": "日没を待ってる。僕の住所は知ってるはずだ。",
+  "term": "address",
+  "note": "住所"
+ },
+ {
+  "id": "w358",
+  "action": "Idle",
+  "en": "I'm waiting for sunset. It always comes without luggage.",
+  "ja": "日没を待ってる。いつも手ぶらで来る。",
+  "term": "luggage",
+  "note": "荷物"
+ },
+ {
+  "id": "w359",
+  "action": "Idle",
+  "en": "I'm waiting for sunset. I hope it brings exact change.",
+  "ja": "日没を待ってる。お釣りなしで払ってほしい。",
+  "term": "exact change",
+  "note": "ちょうどの小銭"
+ },
+ {
+  "id": "w360",
+  "action": "Dig",
+  "en": "I installed a door underground. The view is pure soil.",
+  "ja": "地下にドアを付けた。眺めは土一色だ。",
+  "term": "view",
+  "note": "眺め"
+ },
+ {
+  "id": "w361",
+  "action": "Dig",
+  "en": "I installed a door underground. The worms asked for privacy.",
+  "ja": "地下にドアを付けた。ミミズに私生活を守れと言われた。",
+  "term": "privacy",
+  "note": "私生活の自由"
+ },
+ {
+  "id": "w362",
+  "action": "Dig",
+  "en": "I installed a door underground. It leads to the same room.",
+  "ja": "地下にドアを付けた。同じ部屋に通じてる。",
+  "term": "leads to",
+  "note": "〜に通じる"
+ },
+ {
+  "id": "w363",
+  "action": "Dig",
+  "en": "I installed a door underground. It improved the resale value of dirt.",
+  "ja": "地下にドアを付けた。土の転売価格が上がった。",
+  "term": "resale value",
+  "note": "転売価格"
+ },
+ {
+  "id": "w364",
+  "action": "Dig",
+  "en": "I built a staircase in my den. The view is pure soil.",
+  "ja": "巣穴に階段を作った。眺めは土一色だ。",
+  "term": "view",
+  "note": "眺め"
+ },
+ {
+  "id": "w365",
+  "action": "Dig",
+  "en": "I built a staircase in my den. The worms asked for privacy.",
+  "ja": "巣穴に階段を作った。ミミズに私生活を守れと言われた。",
+  "term": "privacy",
+  "note": "私生活の自由"
+ },
+ {
+  "id": "w366",
+  "action": "Dig",
+  "en": "I built a staircase in my den. It leads to the same room.",
+  "ja": "巣穴に階段を作った。同じ部屋に通じてる。",
+  "term": "leads to",
+  "note": "〜に通じる"
+ },
+ {
+  "id": "w367",
+  "action": "Dig",
+  "en": "I built a staircase in my den. It improved the resale value of dirt.",
+  "ja": "巣穴に階段を作った。土の転売価格が上がった。",
+  "term": "resale value",
+  "note": "転売価格"
+ },
+ {
+  "id": "w368",
+  "action": "Dig",
+  "en": "I added a window to my tunnel. The view is pure soil.",
+  "ja": "トンネルに窓を増やした。眺めは土一色だ。",
+  "term": "view",
+  "note": "眺め"
+ },
+ {
+  "id": "w369",
+  "action": "Dig",
+  "en": "I added a window to my tunnel. The worms asked for privacy.",
+  "ja": "トンネルに窓を増やした。ミミズに私生活を守れと言われた。",
+  "term": "privacy",
+  "note": "私生活の自由"
+ },
+ {
+  "id": "w370",
+  "action": "Dig",
+  "en": "I added a window to my tunnel. It leads to the same room.",
+  "ja": "トンネルに窓を増やした。同じ部屋に通じてる。",
+  "term": "leads to",
+  "note": "〜に通じる"
+ },
+ {
+  "id": "w371",
+  "action": "Dig",
+  "en": "I added a window to my tunnel. It improved the resale value of dirt.",
+  "ja": "トンネルに窓を増やした。土の転売価格が上がった。",
+  "term": "resale value",
+  "note": "転売価格"
+ },
+ {
+  "id": "w372",
+  "action": "Dig",
+  "en": "I put a balcony in my burrow. The view is pure soil.",
+  "ja": "巣穴にバルコニーを付けた。眺めは土一色だ。",
+  "term": "view",
+  "note": "眺め"
+ },
+ {
+  "id": "w373",
+  "action": "Dig",
+  "en": "I put a balcony in my burrow. The worms asked for privacy.",
+  "ja": "巣穴にバルコニーを付けた。ミミズに私生活を守れと言われた。",
+  "term": "privacy",
+  "note": "私生活の自由"
+ },
+ {
+  "id": "w374",
+  "action": "Dig",
+  "en": "I put a balcony in my burrow. It leads to the same room.",
+  "ja": "巣穴にバルコニーを付けた。同じ部屋に通じてる。",
+  "term": "leads to",
+  "note": "〜に通じる"
+ },
+ {
+  "id": "w375",
+  "action": "Dig",
+  "en": "I put a balcony in my burrow. It improved the resale value of dirt.",
+  "ja": "巣穴にバルコニーを付けた。土の転売価格が上がった。",
+  "term": "resale value",
+  "note": "転売価格"
+ },
+ {
+  "id": "w376",
+  "action": "Dig",
+  "en": "I built a porch below ground. The view is pure soil.",
+  "ja": "地中に玄関ポーチを作った。眺めは土一色だ。",
+  "term": "view",
+  "note": "眺め"
+ },
+ {
+  "id": "w377",
+  "action": "Dig",
+  "en": "I built a porch below ground. The worms asked for privacy.",
+  "ja": "地中に玄関ポーチを作った。ミミズに私生活を守れと言われた。",
+  "term": "privacy",
+  "note": "私生活の自由"
+ },
+ {
+  "id": "w378",
+  "action": "Dig",
+  "en": "I built a porch below ground. It leads to the same room.",
+  "ja": "地中に玄関ポーチを作った。同じ部屋に通じてる。",
+  "term": "leads to",
+  "note": "〜に通じる"
+ },
+ {
+  "id": "w379",
+  "action": "Dig",
+  "en": "I built a porch below ground. It improved the resale value of dirt.",
+  "ja": "地中に玄関ポーチを作った。土の転売価格が上がった。",
+  "term": "resale value",
+  "note": "転売価格"
+ },
+ {
+  "id": "w380",
+  "action": "Walk",
+  "en": "I took one step. The village moved underneath me.",
+  "ja": "一歩進んだ。村が僕の下を移動した。",
+  "term": "underneath",
+  "note": "〜の下で"
+ },
+ {
+  "id": "w381",
+  "action": "Walk",
+  "en": "I took one step. I must have pushed the planet.",
+  "ja": "一歩進んだ。地球を押したに違いない。",
+  "term": "planet",
+  "note": "惑星"
+ },
+ {
+  "id": "w382",
+  "action": "Walk",
+  "en": "I took one step. I felt the world roll a little.",
+  "ja": "一歩進んだ。世界が少し転がるのを感じた。",
+  "term": "a little",
+  "note": "少し"
+ },
+ {
+  "id": "w383",
+  "action": "Walk",
+  "en": "I took one step. I'll undo that before bedtime.",
+  "ja": "一歩進んだ。寝る前に元に戻そう。",
+  "term": "undo",
+  "note": "元に戻す"
+ },
+ {
+  "id": "w384",
+  "action": "Walk",
+  "en": "I crossed the bridge. The village moved underneath me.",
+  "ja": "橋を渡った。村が僕の下を移動した。",
+  "term": "underneath",
+  "note": "〜の下で"
+ },
+ {
+  "id": "w385",
+  "action": "Walk",
+  "en": "I crossed the bridge. I must have pushed the planet.",
+  "ja": "橋を渡った。地球を押したに違いない。",
+  "term": "planet",
+  "note": "惑星"
+ },
+ {
+  "id": "w386",
+  "action": "Walk",
+  "en": "I crossed the bridge. I felt the world roll a little.",
+  "ja": "橋を渡った。世界が少し転がるのを感じた。",
+  "term": "a little",
+  "note": "少し"
+ },
+ {
+  "id": "w387",
+  "action": "Walk",
+  "en": "I crossed the bridge. I'll undo that before bedtime.",
+  "ja": "橋を渡った。寝る前に元に戻そう。",
+  "term": "undo",
+  "note": "元に戻す"
+ },
+ {
+  "id": "w388",
+  "action": "Walk",
+  "en": "I climbed a slope. The village moved underneath me.",
+  "ja": "坂を登った。村が僕の下を移動した。",
+  "term": "underneath",
+  "note": "〜の下で"
+ },
+ {
+  "id": "w389",
+  "action": "Walk",
+  "en": "I climbed a slope. I must have pushed the planet.",
+  "ja": "坂を登った。地球を押したに違いない。",
+  "term": "planet",
+  "note": "惑星"
+ },
+ {
+  "id": "w390",
+  "action": "Walk",
+  "en": "I climbed a slope. I felt the world roll a little.",
+  "ja": "坂を登った。世界が少し転がるのを感じた。",
+  "term": "a little",
+  "note": "少し"
+ },
+ {
+  "id": "w391",
+  "action": "Walk",
+  "en": "I climbed a slope. I'll undo that before bedtime.",
+  "ja": "坂を登った。寝る前に元に戻そう。",
+  "term": "undo",
+  "note": "元に戻す"
+ },
+ {
+  "id": "w392",
+  "action": "Walk",
+  "en": "I turned left. The village moved underneath me.",
+  "ja": "左に曲がった。村が僕の下を移動した。",
+  "term": "underneath",
+  "note": "〜の下で"
+ },
+ {
+  "id": "w393",
+  "action": "Walk",
+  "en": "I turned left. I must have pushed the planet.",
+  "ja": "左に曲がった。地球を押したに違いない。",
+  "term": "planet",
+  "note": "惑星"
+ },
+ {
+  "id": "w394",
+  "action": "Walk",
+  "en": "I turned left. I felt the world roll a little.",
+  "ja": "左に曲がった。世界が少し転がるのを感じた。",
+  "term": "a little",
+  "note": "少し"
+ },
+ {
+  "id": "w395",
+  "action": "Walk",
+  "en": "I turned left. I'll undo that before bedtime.",
+  "ja": "左に曲がった。寝る前に元に戻そう。",
+  "term": "undo",
+  "note": "元に戻す"
+ },
+ {
+  "id": "w396",
+  "action": "Walk",
+  "en": "I walked backward. The village moved underneath me.",
+  "ja": "後ろ向きに歩いた。村が僕の下を移動した。",
+  "term": "underneath",
+  "note": "〜の下で"
+ },
+ {
+  "id": "w397",
+  "action": "Walk",
+  "en": "I walked backward. I must have pushed the planet.",
+  "ja": "後ろ向きに歩いた。地球を押したに違いない。",
+  "term": "planet",
+  "note": "惑星"
+ },
+ {
+  "id": "w398",
+  "action": "Walk",
+  "en": "I walked backward. I felt the world roll a little.",
+  "ja": "後ろ向きに歩いた。世界が少し転がるのを感じた。",
+  "term": "a little",
+  "note": "少し"
+ },
+ {
+  "id": "w399",
+  "action": "Walk",
+  "en": "I walked backward. I'll undo that before bedtime.",
+  "ja": "後ろ向きに歩いた。寝る前に元に戻そう。",
+  "term": "undo",
+  "note": "元に戻す"
+ },
+ {
+  "id": "w400",
+  "action": "Sleep",
+  "en": "I tried counting sheep. They kept counting me back.",
+  "ja": "羊を数えてみた。向こうも僕を数え返してきた。",
+  "term": "kept counting",
+  "note": "数え続けた"
+ },
+ {
+  "id": "w401",
+  "action": "Sleep",
+  "en": "I tried counting sheep. They demanded a recount.",
+  "ja": "羊を数えてみた。数え直しを要求された。",
+  "term": "recount",
+  "note": "数え直し"
+ },
+ {
+  "id": "w402",
+  "action": "Sleep",
+  "en": "I tried counting sheep. They fell asleep before I did.",
+  "ja": "羊を数えてみた。僕より先に寝てしまった。",
+  "term": "before I did",
+  "note": "私より先に"
+ },
+ {
+  "id": "w403",
+  "action": "Sleep",
+  "en": "I tried counting sheep. They all answered to seven.",
+  "ja": "羊を数えてみた。全員が七番と呼ぶと返事した。",
+  "term": "answered",
+  "note": "返事をした"
+ },
+ {
+  "id": "w404",
+  "action": "Sleep",
+  "en": "I counted the stars. They kept counting me back.",
+  "ja": "星を数えた。向こうも僕を数え返してきた。",
+  "term": "kept counting",
+  "note": "数え続けた"
+ },
+ {
+  "id": "w405",
+  "action": "Sleep",
+  "en": "I counted the stars. They demanded a recount.",
+  "ja": "星を数えた。数え直しを要求された。",
+  "term": "recount",
+  "note": "数え直し"
+ },
+ {
+  "id": "w406",
+  "action": "Sleep",
+  "en": "I counted the stars. They fell asleep before I did.",
+  "ja": "星を数えた。僕より先に寝てしまった。",
+  "term": "before I did",
+  "note": "私より先に"
+ },
+ {
+  "id": "w407",
+  "action": "Sleep",
+  "en": "I counted the stars. They all answered to seven.",
+  "ja": "星を数えた。全員が七番と呼ぶと返事した。",
+  "term": "answered",
+  "note": "返事をした"
+ },
+ {
+  "id": "w408",
+  "action": "Sleep",
+  "en": "I counted my toes. They kept counting me back.",
+  "ja": "足の指を数えた。向こうも僕を数え返してきた。",
+  "term": "kept counting",
+  "note": "数え続けた"
+ },
+ {
+  "id": "w409",
+  "action": "Sleep",
+  "en": "I counted my toes. They demanded a recount.",
+  "ja": "足の指を数えた。数え直しを要求された。",
+  "term": "recount",
+  "note": "数え直し"
+ },
+ {
+  "id": "w410",
+  "action": "Sleep",
+  "en": "I counted my toes. They fell asleep before I did.",
+  "ja": "足の指を数えた。僕より先に寝てしまった。",
+  "term": "before I did",
+  "note": "私より先に"
+ },
+ {
+  "id": "w411",
+  "action": "Sleep",
+  "en": "I counted my toes. They all answered to seven.",
+  "ja": "足の指を数えた。全員が七番と呼ぶと返事した。",
+  "term": "answered",
+  "note": "返事をした"
+ },
+ {
+  "id": "w412",
+  "action": "Sleep",
+  "en": "I counted the roof tiles. They kept counting me back.",
+  "ja": "屋根瓦を数えた。向こうも僕を数え返してきた。",
+  "term": "kept counting",
+  "note": "数え続けた"
+ },
+ {
+  "id": "w413",
+  "action": "Sleep",
+  "en": "I counted the roof tiles. They demanded a recount.",
+  "ja": "屋根瓦を数えた。数え直しを要求された。",
+  "term": "recount",
+  "note": "数え直し"
+ },
+ {
+  "id": "w414",
+  "action": "Sleep",
+  "en": "I counted the roof tiles. They fell asleep before I did.",
+  "ja": "屋根瓦を数えた。僕より先に寝てしまった。",
+  "term": "before I did",
+  "note": "私より先に"
+ },
+ {
+  "id": "w415",
+  "action": "Sleep",
+  "en": "I counted the roof tiles. They all answered to seven.",
+  "ja": "屋根瓦を数えた。全員が七番と呼ぶと返事した。",
+  "term": "answered",
+  "note": "返事をした"
+ },
+ {
+  "id": "w416",
+  "action": "Sleep",
+  "en": "I counted the spots on my blanket. They kept counting me back.",
+  "ja": "毛布の水玉を数えた。向こうも僕を数え返してきた。",
+  "term": "kept counting",
+  "note": "数え続けた"
+ },
+ {
+  "id": "w417",
+  "action": "Sleep",
+  "en": "I counted the spots on my blanket. They demanded a recount.",
+  "ja": "毛布の水玉を数えた。数え直しを要求された。",
+  "term": "recount",
+  "note": "数え直し"
+ },
+ {
+  "id": "w418",
+  "action": "Sleep",
+  "en": "I counted the spots on my blanket. They fell asleep before I did.",
+  "ja": "毛布の水玉を数えた。僕より先に寝てしまった。",
+  "term": "before I did",
+  "note": "私より先に"
+ },
+ {
+  "id": "w419",
+  "action": "Sleep",
+  "en": "I counted the spots on my blanket. They all answered to seven.",
+  "ja": "毛布の水玉を数えた。全員が七番と呼ぶと返事した。",
+  "term": "answered",
+  "note": "返事をした"
+ },
+ {
+  "id": "w420",
+  "action": "Eat",
+  "en": "My stomach growled. I took that as a vote for dessert.",
+  "ja": "おなかが鳴った。デザートに一票と解釈した。",
+  "term": "vote",
+  "note": "一票"
+ },
+ {
+  "id": "w421",
+  "action": "Eat",
+  "en": "My stomach growled. I replied in fluent crunches.",
+  "ja": "おなかが鳴った。流暢なポリポリ語で答えた。",
+  "term": "fluent",
+  "note": "流暢な"
+ },
+ {
+  "id": "w422",
+  "action": "Eat",
+  "en": "My stomach growled. I asked for that in writing.",
+  "ja": "おなかが鳴った。書面でお願いした。",
+  "term": "in writing",
+  "note": "書面で"
+ },
+ {
+  "id": "w423",
+  "action": "Eat",
+  "en": "My stomach growled. I think it said my name.",
+  "ja": "おなかが鳴った。僕の名前を呼んだ気がする。",
+  "term": "name",
+  "note": "名前"
+ },
+ {
+  "id": "w424",
+  "action": "Eat",
+  "en": "My belly made a speech. I took that as a vote for dessert.",
+  "ja": "おなかが演説した。デザートに一票と解釈した。",
+  "term": "vote",
+  "note": "一票"
+ },
+ {
+  "id": "w425",
+  "action": "Eat",
+  "en": "My belly made a speech. I replied in fluent crunches.",
+  "ja": "おなかが演説した。流暢なポリポリ語で答えた。",
+  "term": "fluent",
+  "note": "流暢な"
+ },
+ {
+  "id": "w426",
+  "action": "Eat",
+  "en": "My belly made a speech. I asked for that in writing.",
+  "ja": "おなかが演説した。書面でお願いした。",
+  "term": "in writing",
+  "note": "書面で"
+ },
+ {
+  "id": "w427",
+  "action": "Eat",
+  "en": "My belly made a speech. I think it said my name.",
+  "ja": "おなかが演説した。僕の名前を呼んだ気がする。",
+  "term": "name",
+  "note": "名前"
+ },
+ {
+  "id": "w428",
+  "action": "Eat",
+  "en": "My lunch squeaked. I took that as a vote for dessert.",
+  "ja": "昼ごはんがキュッと鳴いた。デザートに一票と解釈した。",
+  "term": "vote",
+  "note": "一票"
+ },
+ {
+  "id": "w429",
+  "action": "Eat",
+  "en": "My lunch squeaked. I replied in fluent crunches.",
+  "ja": "昼ごはんがキュッと鳴いた。流暢なポリポリ語で答えた。",
+  "term": "fluent",
+  "note": "流暢な"
+ },
+ {
+  "id": "w430",
+  "action": "Eat",
+  "en": "My lunch squeaked. I asked for that in writing.",
+  "ja": "昼ごはんがキュッと鳴いた。書面でお願いした。",
+  "term": "in writing",
+  "note": "書面で"
+ },
+ {
+  "id": "w431",
+  "action": "Eat",
+  "en": "My lunch squeaked. I think it said my name.",
+  "ja": "昼ごはんがキュッと鳴いた。僕の名前を呼んだ気がする。",
+  "term": "name",
+  "note": "名前"
+ },
+ {
+  "id": "w432",
+  "action": "Eat",
+  "en": "My soup bubbled. I took that as a vote for dessert.",
+  "ja": "スープがぽこぽこ言った。デザートに一票と解釈した。",
+  "term": "vote",
+  "note": "一票"
+ },
+ {
+  "id": "w433",
+  "action": "Eat",
+  "en": "My soup bubbled. I replied in fluent crunches.",
+  "ja": "スープがぽこぽこ言った。流暢なポリポリ語で答えた。",
+  "term": "fluent",
+  "note": "流暢な"
+ },
+ {
+  "id": "w434",
+  "action": "Eat",
+  "en": "My soup bubbled. I asked for that in writing.",
+  "ja": "スープがぽこぽこ言った。書面でお願いした。",
+  "term": "in writing",
+  "note": "書面で"
+ },
+ {
+  "id": "w435",
+  "action": "Eat",
+  "en": "My soup bubbled. I think it said my name.",
+  "ja": "スープがぽこぽこ言った。僕の名前を呼んだ気がする。",
+  "term": "name",
+  "note": "名前"
+ },
+ {
+  "id": "w436",
+  "action": "Eat",
+  "en": "My toast cracked. I took that as a vote for dessert.",
+  "ja": "トーストがパリッと鳴った。デザートに一票と解釈した。",
+  "term": "vote",
+  "note": "一票"
+ },
+ {
+  "id": "w437",
+  "action": "Eat",
+  "en": "My toast cracked. I replied in fluent crunches.",
+  "ja": "トーストがパリッと鳴った。流暢なポリポリ語で答えた。",
+  "term": "fluent",
+  "note": "流暢な"
+ },
+ {
+  "id": "w438",
+  "action": "Eat",
+  "en": "My toast cracked. I asked for that in writing.",
+  "ja": "トーストがパリッと鳴った。書面でお願いした。",
+  "term": "in writing",
+  "note": "書面で"
+ },
+ {
+  "id": "w439",
+  "action": "Eat",
+  "en": "My toast cracked. I think it said my name.",
+  "ja": "トーストがパリッと鳴った。僕の名前を呼んだ気がする。",
+  "term": "name",
+  "note": "名前"
+ },
+ {
+  "id": "w440",
+  "action": "Look",
+  "en": "I spotted a rainbow. I tried to pin it down.",
+  "ja": "虹を見つけた。画びょうで留めようとした。",
+  "term": "pin it down",
+  "note": "それを留める"
+ },
+ {
+  "id": "w441",
+  "action": "Look",
+  "en": "I spotted a rainbow. It vanished during the interview.",
+  "ja": "虹を見つけた。面接中に消えた。",
+  "term": "vanished",
+  "note": "消えた"
+ },
+ {
+  "id": "w442",
+  "action": "Look",
+  "en": "I spotted a rainbow. I measured it in sandwiches.",
+  "ja": "虹を見つけた。サンドイッチ単位で測った。",
+  "term": "measured",
+  "note": "測った"
+ },
+ {
+  "id": "w443",
+  "action": "Look",
+  "en": "I spotted a rainbow. I drew a fence around it.",
+  "ja": "虹を見つけた。周りに柵を描いた。",
+  "term": "fence",
+  "note": "柵"
+ },
+ {
+  "id": "w444",
+  "action": "Look",
+  "en": "I saw a cloud shaped like bread. I tried to pin it down.",
+  "ja": "パンの形の雲を見た。画びょうで留めようとした。",
+  "term": "pin it down",
+  "note": "それを留める"
+ },
+ {
+  "id": "w445",
+  "action": "Look",
+  "en": "I saw a cloud shaped like bread. It vanished during the interview.",
+  "ja": "パンの形の雲を見た。面接中に消えた。",
+  "term": "vanished",
+  "note": "消えた"
+ },
+ {
+  "id": "w446",
+  "action": "Look",
+  "en": "I saw a cloud shaped like bread. I measured it in sandwiches.",
+  "ja": "パンの形の雲を見た。サンドイッチ単位で測った。",
+  "term": "measured",
+  "note": "測った"
+ },
+ {
+  "id": "w447",
+  "action": "Look",
+  "en": "I saw a cloud shaped like bread. I drew a fence around it.",
+  "ja": "パンの形の雲を見た。周りに柵を描いた。",
+  "term": "fence",
+  "note": "柵"
+ },
+ {
+  "id": "w448",
+  "action": "Look",
+  "en": "I noticed a patch of fog. I tried to pin it down.",
+  "ja": "ひとかたまりの霧に気づいた。画びょうで留めようとした。",
+  "term": "pin it down",
+  "note": "それを留める"
+ },
+ {
+  "id": "w449",
+  "action": "Look",
+  "en": "I noticed a patch of fog. It vanished during the interview.",
+  "ja": "ひとかたまりの霧に気づいた。面接中に消えた。",
+  "term": "vanished",
+  "note": "消えた"
+ },
+ {
+  "id": "w450",
+  "action": "Look",
+  "en": "I noticed a patch of fog. I measured it in sandwiches.",
+  "ja": "ひとかたまりの霧に気づいた。サンドイッチ単位で測った。",
+  "term": "measured",
+  "note": "測った"
+ },
+ {
+  "id": "w451",
+  "action": "Look",
+  "en": "I noticed a patch of fog. I drew a fence around it.",
+  "ja": "ひとかたまりの霧に気づいた。周りに柵を描いた。",
+  "term": "fence",
+  "note": "柵"
+ },
+ {
+  "id": "w452",
+  "action": "Look",
+  "en": "I found a sunbeam. I tried to pin it down.",
+  "ja": "日差しの筋を見つけた。画びょうで留めようとした。",
+  "term": "pin it down",
+  "note": "それを留める"
+ },
+ {
+  "id": "w453",
+  "action": "Look",
+  "en": "I found a sunbeam. It vanished during the interview.",
+  "ja": "日差しの筋を見つけた。面接中に消えた。",
+  "term": "vanished",
+  "note": "消えた"
+ },
+ {
+  "id": "w454",
+  "action": "Look",
+  "en": "I found a sunbeam. I measured it in sandwiches.",
+  "ja": "日差しの筋を見つけた。サンドイッチ単位で測った。",
+  "term": "measured",
+  "note": "測った"
+ },
+ {
+  "id": "w455",
+  "action": "Look",
+  "en": "I found a sunbeam. I drew a fence around it.",
+  "ja": "日差しの筋を見つけた。周りに柵を描いた。",
+  "term": "fence",
+  "note": "柵"
+ },
+ {
+  "id": "w456",
+  "action": "Look",
+  "en": "I saw a ripple in the pond. I tried to pin it down.",
+  "ja": "池に波紋を見た。画びょうで留めようとした。",
+  "term": "pin it down",
+  "note": "それを留める"
+ },
+ {
+  "id": "w457",
+  "action": "Look",
+  "en": "I saw a ripple in the pond. It vanished during the interview.",
+  "ja": "池に波紋を見た。面接中に消えた。",
+  "term": "vanished",
+  "note": "消えた"
+ },
+ {
+  "id": "w458",
+  "action": "Look",
+  "en": "I saw a ripple in the pond. I measured it in sandwiches.",
+  "ja": "池に波紋を見た。サンドイッチ単位で測った。",
+  "term": "measured",
+  "note": "測った"
+ },
+ {
+  "id": "w459",
+  "action": "Look",
+  "en": "I saw a ripple in the pond. I drew a fence around it.",
+  "ja": "池に波紋を見た。周りに柵を描いた。",
+  "term": "fence",
+  "note": "柵"
+ },
+ {
+  "id": "w460",
+  "action": "Idle",
+  "en": "Pantaro lent me a chair. I've been testing it for six years.",
+  "ja": "パン太郎が椅子を貸してくれた。六年間試験中だ。",
+  "term": "testing",
+  "note": "試験している"
+ },
+ {
+  "id": "w461",
+  "action": "Idle",
+  "en": "Pantaro lent me a chair. It fits my career perfectly.",
+  "ja": "パン太郎が椅子を貸してくれた。僕の経歴にぴったりだ。",
+  "term": "career",
+  "note": "経歴"
+ },
+ {
+  "id": "w462",
+  "action": "Idle",
+  "en": "Pantaro lent me a chair. I sit on it to keep it calm.",
+  "ja": "パン太郎が椅子を貸してくれた。落ち着かせるために座ってる。",
+  "term": "calm",
+  "note": "穏やかな"
+ },
+ {
+  "id": "w463",
+  "action": "Idle",
+  "en": "Pantaro lent me a chair. I'm teaching it to stand up.",
+  "ja": "パン太郎が椅子を貸してくれた。立ち上がり方を教えてる。",
+  "term": "stand up",
+  "note": "立ち上がる"
+ },
+ {
+  "id": "w464",
+  "action": "Idle",
+  "en": "Pantaro gave me a cushion. I've been testing it for six years.",
+  "ja": "パン太郎に座布団をもらった。六年間試験中だ。",
+  "term": "testing",
+  "note": "試験している"
+ },
+ {
+  "id": "w465",
+  "action": "Idle",
+  "en": "Pantaro gave me a cushion. It fits my career perfectly.",
+  "ja": "パン太郎に座布団をもらった。僕の経歴にぴったりだ。",
+  "term": "career",
+  "note": "経歴"
+ },
+ {
+  "id": "w466",
+  "action": "Idle",
+  "en": "Pantaro gave me a cushion. I sit on it to keep it calm.",
+  "ja": "パン太郎に座布団をもらった。落ち着かせるために座ってる。",
+  "term": "calm",
+  "note": "穏やかな"
+ },
+ {
+  "id": "w467",
+  "action": "Idle",
+  "en": "Pantaro gave me a cushion. I'm teaching it to stand up.",
+  "ja": "パン太郎に座布団をもらった。立ち上がり方を教えてる。",
+  "term": "stand up",
+  "note": "立ち上がる"
+ },
+ {
+  "id": "w468",
+  "action": "Idle",
+  "en": "Pantaro found me a bench. I've been testing it for six years.",
+  "ja": "パン太郎がベンチを探してくれた。六年間試験中だ。",
+  "term": "testing",
+  "note": "試験している"
+ },
+ {
+  "id": "w469",
+  "action": "Idle",
+  "en": "Pantaro found me a bench. It fits my career perfectly.",
+  "ja": "パン太郎がベンチを探してくれた。僕の経歴にぴったりだ。",
+  "term": "career",
+  "note": "経歴"
+ },
+ {
+  "id": "w470",
+  "action": "Idle",
+  "en": "Pantaro found me a bench. I sit on it to keep it calm.",
+  "ja": "パン太郎がベンチを探してくれた。落ち着かせるために座ってる。",
+  "term": "calm",
+  "note": "穏やかな"
+ },
+ {
+  "id": "w471",
+  "action": "Idle",
+  "en": "Pantaro found me a bench. I'm teaching it to stand up.",
+  "ja": "パン太郎がベンチを探してくれた。立ち上がり方を教えてる。",
+  "term": "stand up",
+  "note": "立ち上がる"
+ },
+ {
+  "id": "w472",
+  "action": "Idle",
+  "en": "Pantaro offered me a stool. I've been testing it for six years.",
+  "ja": "パン太郎が腰掛けを勧めてくれた。六年間試験中だ。",
+  "term": "testing",
+  "note": "試験している"
+ },
+ {
+  "id": "w473",
+  "action": "Idle",
+  "en": "Pantaro offered me a stool. It fits my career perfectly.",
+  "ja": "パン太郎が腰掛けを勧めてくれた。僕の経歴にぴったりだ。",
+  "term": "career",
+  "note": "経歴"
+ },
+ {
+  "id": "w474",
+  "action": "Idle",
+  "en": "Pantaro offered me a stool. I sit on it to keep it calm.",
+  "ja": "パン太郎が腰掛けを勧めてくれた。落ち着かせるために座ってる。",
+  "term": "calm",
+  "note": "穏やかな"
+ },
+ {
+  "id": "w475",
+  "action": "Idle",
+  "en": "Pantaro offered me a stool. I'm teaching it to stand up.",
+  "ja": "パン太郎が腰掛けを勧めてくれた。立ち上がり方を教えてる。",
+  "term": "stand up",
+  "note": "立ち上がる"
+ },
+ {
+  "id": "w476",
+  "action": "Idle",
+  "en": "Pantaro brought me a mat. I've been testing it for six years.",
+  "ja": "パン太郎が敷物を持ってきた。六年間試験中だ。",
+  "term": "testing",
+  "note": "試験している"
+ },
+ {
+  "id": "w477",
+  "action": "Idle",
+  "en": "Pantaro brought me a mat. It fits my career perfectly.",
+  "ja": "パン太郎が敷物を持ってきた。僕の経歴にぴったりだ。",
+  "term": "career",
+  "note": "経歴"
+ },
+ {
+  "id": "w478",
+  "action": "Idle",
+  "en": "Pantaro brought me a mat. I sit on it to keep it calm.",
+  "ja": "パン太郎が敷物を持ってきた。落ち着かせるために座ってる。",
+  "term": "calm",
+  "note": "穏やかな"
+ },
+ {
+  "id": "w479",
+  "action": "Idle",
+  "en": "Pantaro brought me a mat. I'm teaching it to stand up.",
+  "ja": "パン太郎が敷物を持ってきた。立ち上がり方を教えてる。",
+  "term": "stand up",
+  "note": "立ち上がる"
+ },
+ {
+  "id": "w480",
+  "action": "Dig",
+  "en": "I weighed the dirt. One mountain is missing.",
+  "ja": "土の重さを量った。山が一つ足りない。",
+  "term": "missing",
+  "note": "見当たらない"
+ },
+ {
+  "id": "w481",
+  "action": "Dig",
+  "en": "I weighed the dirt. The shovel wants a second opinion.",
+  "ja": "土の重さを量った。シャベルは別の専門家の意見を求めてる。",
+  "term": "second opinion",
+  "note": "別の専門家の意見"
+ },
+ {
+  "id": "w482",
+  "action": "Dig",
+  "en": "I weighed the dirt. I found yesterday's floor.",
+  "ja": "土の重さを量った。昨日の床を見つけた。",
+  "term": "floor",
+  "note": "床"
+ },
+ {
+  "id": "w483",
+  "action": "Dig",
+  "en": "I weighed the dirt. The dust refuses to line up.",
+  "ja": "土の重さを量った。ほこりが整列を拒む。",
+  "term": "line up",
+  "note": "整列する"
+ },
+ {
+  "id": "w484",
+  "action": "Dig",
+  "en": "I sorted the gravel. One mountain is missing.",
+  "ja": "砂利を仕分けた。山が一つ足りない。",
+  "term": "missing",
+  "note": "見当たらない"
+ },
+ {
+  "id": "w485",
+  "action": "Dig",
+  "en": "I sorted the gravel. The shovel wants a second opinion.",
+  "ja": "砂利を仕分けた。シャベルは別の専門家の意見を求めてる。",
+  "term": "second opinion",
+  "note": "別の専門家の意見"
+ },
+ {
+  "id": "w486",
+  "action": "Dig",
+  "en": "I sorted the gravel. I found yesterday's floor.",
+  "ja": "砂利を仕分けた。昨日の床を見つけた。",
+  "term": "floor",
+  "note": "床"
+ },
+ {
+  "id": "w487",
+  "action": "Dig",
+  "en": "I sorted the gravel. The dust refuses to line up.",
+  "ja": "砂利を仕分けた。ほこりが整列を拒む。",
+  "term": "line up",
+  "note": "整列する"
+ },
+ {
+  "id": "w488",
+  "action": "Dig",
+  "en": "I numbered the grains of sand. One mountain is missing.",
+  "ja": "砂粒に番号を振った。山が一つ足りない。",
+  "term": "missing",
+  "note": "見当たらない"
+ },
+ {
+  "id": "w489",
+  "action": "Dig",
+  "en": "I numbered the grains of sand. The shovel wants a second opinion.",
+  "ja": "砂粒に番号を振った。シャベルは別の専門家の意見を求めてる。",
+  "term": "second opinion",
+  "note": "別の専門家の意見"
+ },
+ {
+  "id": "w490",
+  "action": "Dig",
+  "en": "I numbered the grains of sand. I found yesterday's floor.",
+  "ja": "砂粒に番号を振った。昨日の床を見つけた。",
+  "term": "floor",
+  "note": "床"
+ },
+ {
+  "id": "w491",
+  "action": "Dig",
+  "en": "I numbered the grains of sand. The dust refuses to line up.",
+  "ja": "砂粒に番号を振った。ほこりが整列を拒む。",
+  "term": "line up",
+  "note": "整列する"
+ },
+ {
+  "id": "w492",
+  "action": "Dig",
+  "en": "I labeled the mud. One mountain is missing.",
+  "ja": "泥にラベルを貼った。山が一つ足りない。",
+  "term": "missing",
+  "note": "見当たらない"
+ },
+ {
+  "id": "w493",
+  "action": "Dig",
+  "en": "I labeled the mud. The shovel wants a second opinion.",
+  "ja": "泥にラベルを貼った。シャベルは別の専門家の意見を求めてる。",
+  "term": "second opinion",
+  "note": "別の専門家の意見"
+ },
+ {
+  "id": "w494",
+  "action": "Dig",
+  "en": "I labeled the mud. I found yesterday's floor.",
+  "ja": "泥にラベルを貼った。昨日の床を見つけた。",
+  "term": "floor",
+  "note": "床"
+ },
+ {
+  "id": "w495",
+  "action": "Dig",
+  "en": "I labeled the mud. The dust refuses to line up.",
+  "ja": "泥にラベルを貼った。ほこりが整列を拒む。",
+  "term": "line up",
+  "note": "整列する"
+ },
+ {
+  "id": "w496",
+  "action": "Dig",
+  "en": "I took attendance underground. One mountain is missing.",
+  "ja": "地下で出席を取った。山が一つ足りない。",
+  "term": "missing",
+  "note": "見当たらない"
+ },
+ {
+  "id": "w497",
+  "action": "Dig",
+  "en": "I took attendance underground. The shovel wants a second opinion.",
+  "ja": "地下で出席を取った。シャベルは別の専門家の意見を求めてる。",
+  "term": "second opinion",
+  "note": "別の専門家の意見"
+ },
+ {
+  "id": "w498",
+  "action": "Dig",
+  "en": "I took attendance underground. I found yesterday's floor.",
+  "ja": "地下で出席を取った。昨日の床を見つけた。",
+  "term": "floor",
+  "note": "床"
+ },
+ {
+  "id": "w499",
+  "action": "Dig",
+  "en": "I took attendance underground. The dust refuses to line up.",
+  "ja": "地下で出席を取った。ほこりが整列を拒む。",
+  "term": "line up",
+  "note": "整列する"
+ },
+ {
+  "id": "w500",
+  "action": "Dig",
+  "en": "I dug half a hole. Which half did I get?",
+  "ja": "穴を半分掘った。どっちの半分だ？",
+  "term": "half",
+  "note": "半分"
+ },
+ {
+  "id": "w501",
+  "action": "Dig",
+  "en": "My tunnel has two exits. I forgot the entrance.",
+  "ja": "出口を二つ作った。入口を忘れた。",
+  "term": "entrance",
+  "note": "入口"
+ },
+ {
+  "id": "w502",
+  "action": "Walk",
+  "en": "I left early so my shadow could sleep in.",
+  "ja": "影が朝寝坊できるよう早めに出た。",
+  "term": "sleep in",
+  "note": "朝寝坊する"
+ },
+ {
+  "id": "w503",
+  "action": "Walk",
+  "en": "I took a shortcut. I'll put it back later.",
+  "ja": "近道を取った。あとで戻しておく。",
+  "term": "shortcut",
+  "note": "近道"
+ },
+ {
+  "id": "w504",
+  "action": "Eat",
+  "en": "I ate the menu. It said everything was fresh.",
+  "ja": "献立表を食べた。全部新鮮と書いてあった。",
+  "term": "fresh",
+  "note": "新鮮な"
+ },
+ {
+  "id": "w505",
+  "action": "Eat",
+  "en": "I chew quietly so the next bite won't panic.",
+  "ja": "次の一口が慌てないよう静かにかむ。",
+  "term": "chew",
+  "note": "かむ"
+ },
+ {
+  "id": "w506",
+  "action": "Look",
+  "en": "I shut one eye. The village is still full size.",
+  "ja": "片目を閉じた。村はまだ原寸大だ。",
+  "term": "full size",
+  "note": "原寸大"
+ },
+ {
+  "id": "w507",
+  "action": "Look",
+  "en": "I saw nothing twice. That's a pattern.",
+  "ja": "二度何も見なかった。規則性がある。",
+  "term": "pattern",
+  "note": "規則性"
+ },
+ {
+  "id": "w508",
+  "action": "Idle",
+  "en": "I keep my promises in a drawer. Very safe.",
+  "ja": "約束は引き出しに保管してる。実に安全だ。",
+  "term": "drawer",
+  "note": "引き出し"
+ },
+ {
+  "id": "w509",
+  "action": "Idle",
+  "en": "I'm the village backup hill. Just in case.",
+  "ja": "僕は村の予備の丘だ。念のため。",
+  "term": "Just in case",
+  "note": "念のため"
+ },
+ {
+  "id": "w510",
+  "action": "Sleep",
+  "en": "I dreamed I woke up. That should count.",
+  "ja": "起きた夢を見た。起床に数えていいはずだ。",
+  "term": "count",
+  "note": "数に入る"
+ },
+ {
+  "id": "w511",
+  "action": "Sleep",
+  "en": "I'm saving daylight by closing my eyes.",
+  "ja": "目を閉じて日光を節約してる。",
+  "term": "daylight",
+  "note": "日光"
+ }
+]

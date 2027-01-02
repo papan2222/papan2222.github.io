@@ -1,3 +1,5 @@
+import {resident} from './wombat.js';
+let wombat;
 import * as THREE from 'three';
 import {GLTFLoader} from './vendor/GLTFLoader.js';
 import {OrbitControls} from './vendor/OrbitControls.js';
@@ -29,7 +31,7 @@ function nextAuto(){if(!bag.length){bag=['Idle','Look','Wave','Sit','Sleep','Eat
 function manualAction(key){if(!loaded)return;setAuto(false);route=[];goalPlace=null;if(key==='Walk')journey('Walk');else activate(key,true)}
 function advanceRoute(dt){if(!route.length){if(auto){lastPlace=nearestPlace();activate(goalAction,false)}else journey('Walk');return}const p=route[0],dx=p.x-actor.position.x,dz=p.z-actor.position.z,d=Math.hypot(dx,dz);if(d<.06){route.shift();if(route.length)return;lastPlace=goalPlace||nearestPlace();goalPlace=null;if(auto)activate(goalAction,false);else journey('Walk');return}
 const target=Math.atan2(dx,dz),diff=Math.atan2(Math.sin(target-actor.rotation.y),Math.cos(target-actor.rotation.y));actor.rotation.y+=diff*Math.min(1,dt*5.5);
-const step=Math.min(d,dt*1.28);const next={x:actor.position.x+dx/d*step,z:actor.position.z+dz/d*step};if(clear(next.x,next.z)&&segmentClear({x:actor.position.x,z:actor.position.z},next)){actor.position.x=next.x;actor.position.z=next.z}else{route=[];goalPlace=null;activate('Idle',!auto)}
+const step=Math.min(d,dt*1.28);const next={x:actor.position.x+dx/d*step,z:actor.position.z+dz/d*step};if((!wombat||wombat.allows(next))&&clear(next.x,next.z)&&segmentClear({x:actor.position.x,z:actor.position.z},next)){actor.position.x=next.x;actor.position.z=next.z}else{route=[];goalPlace=null;activate('Idle',!auto)}
 }
 function updateFace(dt){if(!active)return;const t=active.time;let closed=0;if(current==='Sleep'&&t>=4.15&&t<=14.5)closed=Math.min(1,(t-4.15)/.35,(14.5-t)/.4);else{blinkTimer+=dt;if(blinkTimer>=blinkNext){const b=blinkTimer-blinkNext;if(b<.1)closed=b/.1;else if(b<.15)closed=1;else if(b<.25)closed=1-(b-.15)/.1;else{blinkTimer=0;blinkNext=3+Math.random()*4}}}for(const [o,index] of blinkMeshes){o.morphTargetInfluences[index]=THREE.MathUtils.clamp(closed,0,1);if(o.name.startsWith('Highlight')||o.name.startsWith('SmallGlint'))o.visible=closed<.82;}if(bamboo)bamboo.visible=current==='Eat'&&t>=1.5&&t<=9.5}
 function updateDay(dt){if(autoTime&&!paused)hour=(hour+dt*24/300)%24;const label=timeLabel();if(label!==lastClock){$('clock').textContent=label;$('phase').textContent=hour<5||hour>=20?'夜':hour<10?'朝':hour<16?'昼':'夕方';lastClock=label}
@@ -39,7 +41,7 @@ function updateDay(dt){if(autoTime&&!paused)hour=(hour+dt*24/300)%24;const label
  scene.background.set(a.sky).lerp(new THREE.Color(b.sky),t);scene.fog.color.copy(scene.background);sun.color.set(a.sun).lerp(new THREE.Color(b.sun),t);sun.intensity=lerp(a.int,b.int);ambient.color.set(a.hem).lerp(new THREE.Color(b.hem),t);ambient.intensity=lerp(a.hemi,b.hemi);renderer.toneMappingExposure=lerp(a.ex,b.ex);world.windows.emissiveIntensity=hour>=19||hour<6?.75:0;const angle=(hour-6)/24*Math.PI*2;sun.position.set(Math.cos(angle)*9,Math.max(4,Math.sin(angle)*11),6);
 }
 function tick(){requestAnimationFrame(tick);const dt=Math.min(frameClock.getDelta(),.35);updateDay(dt);const rt=performance.now()/1000;world.ripples.forEach((r,i)=>{r.material.opacity=.12+.12*(.5+.5*Math.sin(rt*1.3+i*1.4))});
- if(loaded){if(!paused){mixer.update(dt);if(current==='Walk')advanceRoute(dt*speed);else if(auto&&active.time>=active.getClip().duration-.001)nextAuto();updateFace(dt*speed)}shadow.position.x=actor.position.x;shadow.position.z=actor.position.z;
+ if(loaded){if(!paused){wombat?.update(dt*speed);mixer.update(dt);if(current==='Walk')advanceRoute(dt*speed);else if(auto&&active.time>=active.getClip().duration-.001)nextAuto();updateFace(dt*speed)}shadow.position.x=actor.position.x;shadow.position.z=actor.position.z;
  if(follow){const desired=actor.position.clone().add(new THREE.Vector3(0,1.15,0));const delta=desired.sub(controls.target).multiplyScalar(1-Math.exp(-dt*3));camera.position.add(delta);controls.target.add(delta)}
  const place=nearestPlace();$('location').textContent=place.name;
  let f=active?active.time/active.getClip().duration:0;if(current==='Walk'&&route.length){const remaining=route.reduce((a,p,i)=>a+Math.hypot(p.x-(i?route[i-1].x:actor.position.x),p.z-(i?route[i-1].z:actor.position.z)),0);f=1-remaining/routeStartDist}$('progress').style.width=THREE.MathUtils.clamp(f*100,0,100)+'%';
@@ -64,6 +66,9 @@ try{
  mixer=new THREE.AnimationMixer(model);for(const [k,,,n] of specs){const clip=gltf.animations.find(a=>a.name===n);if(!clip)throw Error('モーション不足: '+n);clips.set(k,mixer.clipAction(clip));buttons.get(k).disabled=false}
  activate('Idle',false);model.updateMatrixWorld(true);const box=new THREE.Box3();model.traverse(o=>{if(o.isMesh&&o!==bamboo){if(!o.geometry.boundingBox)o.geometry.computeBoundingBox();box.union(o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld))}});if(Number.isFinite(box.min.y))model.position.y=-box.min.y/.72;
  loaded=true;setFollow(true);setAuto(true);$('pause').disabled=false;$('loading').hidden=true;
- import("./speech.js?v=3").then(({attachSpeech})=>{updateSpeech=attachSpeech(renderer.domElement,camera,model,()=>current)}).catch(e=>console.warn("会話機能を読み込めません",e));
+ new GLTFLoader().load('./wombat_v2.glb',data=>{
+   wombat=resident(data,scene,actor,shadow);
+ },undefined,console.error);
+ import("./speech.js?v=4").then(({attachSpeech})=>{updateSpeech=attachSpeech(renderer.domElement,camera,model,()=>current,()=>wombat)}).catch(e=>console.warn("会話機能を読み込めません",e));
  }catch(e){error(e.message)}},undefined,e=>error('GLBファイルを読み込めませんでした。'));
 }catch(e){error(e.message)}
