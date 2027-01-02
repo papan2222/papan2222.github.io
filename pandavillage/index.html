@@ -1,12 +1,12 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>パンダ村｜パン太郎が暮らすレトロ3Dの村</title>
-<meta name="description" content="パンダのパン太郎が散歩、食事、昼寝などを自由に楽しむ、レトロ風の3D動物村。朝昼夕夜の変化や8種類の動作を、PC・スマートフォンのブラウザで無料で楽しめます。">
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>パンダ村｜パン太郎の暮らしを3Dで眺める Panda Village</title>
+<meta name="description" content="竹を食べたり、木陰で昼寝をしたり。朝から夜へと移り変わる3Dの村で、パンダのパン太郎が気ままに過ごす様子を眺められます。スマホやPCのブラウザで無料で楽しめます。">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://papan2222.github.io/pandavillage/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="パンダ村">
-<meta property="og:title" content="パンダ村｜パン太郎が暮らすレトロ3Dの村">
-<meta property="og:description" content="パンダのパン太郎が散歩、食事、昼寝などを自由に楽しむ、レトロ風の3D動物村。朝昼夕夜の変化や8種類の動作を、PC・スマートフォンのブラウザで無料で楽しめます。">
+<meta property="og:title" content="パンダ村｜パン太郎の暮らしを3Dで眺める Panda Village">
+<meta property="og:description" content="竹を食べたり、木陰で昼寝をしたり。朝から夜へと移り変わる3Dの村で、パンダのパン太郎が気ままに過ごす様子を眺められます。スマホやPCのブラウザで無料で楽しめます。">
 <meta property="og:url" content="https://papan2222.github.io/pandavillage/">
 <meta property="og:image" content="https://papan2222.github.io/pandavillage/ogp.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -14,12 +14,26 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="緑豊かな3Dのパンダ村と住人のパン太郎">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="パンダ村｜パン太郎が暮らすレトロ3Dの村">
-<meta name="twitter:description" content="パンダのパン太郎が散歩、食事、昼寝などを自由に楽しむ、レトロ風の3D動物村。朝昼夕夜の変化や8種類の動作を、PC・スマートフォンのブラウザで無料で楽しめます。">
+<meta name="twitter:title" content="パンダ村｜パン太郎の暮らしを3Dで眺める Panda Village">
+<meta name="twitter:description" content="竹を食べたり、木陰で昼寝をしたり。朝から夜へと移り変わる3Dの村で、パンダのパン太郎が気ままに過ごす様子を眺められます。スマホやPCのブラウザで無料で楽しめます。">
 <meta name="twitter:image" content="https://papan2222.github.io/pandavillage/ogp.jpg">
 <meta name="twitter:image:alt" content="緑豊かな3Dのパンダ村と住人のパン太郎">
 <meta name="theme-color" content="#eaf0e8">
-<link rel="icon" type="image/png" href="./favicon.png"><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script><link rel="stylesheet" href="./style.css?v=2"></head>
+<link rel="icon" type="image/png" href="./favicon.png"><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script><link rel="stylesheet" href="./style.css?v=2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "パンダ村",
+  "alternateName": "Panda Village",
+  "url": "https://papan2222.github.io/pandavillage/",
+  "image": "https://papan2222.github.io/pandavillage/ogp.jpg",
+  "description": "竹を食べたり、木陰で昼寝をしたり。朝から夜へと移り変わる3Dの村で、パンダのパン太郎が気ままに過ごす様子を眺められます。スマホやPCのブラウザで無料で楽しめます。",
+  "inLanguage": "ja",
+  "isAccessibleForFree": true
+}
+</script>
+</head>
 <body><main class="app"><header><div class="brand"><div class="mark" aria-hidden="true">🐼</div><div><h1>パンダ村 <span>Ver.1</span></h1><p>パン太郎が暮らす、小さな村。</p></div></div><div class="header-clock"><span id="phase">朝</span><strong id="clock">07:40</strong></div></header>
 <div class="layout"><section class="scene" aria-label="パンダ村の3Dビュー"><div id="view"></div><div class="location"><span class="status-dot"></span><span id="location">村の広場</span></div><button class="menu" popovertarget="panel">☰　操作</button><div id="loading" class="loading"><div class="loader"></div><strong>村を準備しています</strong><small>3Dモデルを読み込み中…</small></div><div id="error" class="loading" hidden><strong>3D表示を開始できません</strong><p id="errorText"></p><button onclick="location.reload()">再読み込み</button></div></section>
 <aside class="panel" id="panel" popover aria-label="村の操作"><button class="close" popovertarget="panel">閉じる ×</button><div class="hint">ドラッグで回転 ・ ホイール／ピンチで拡大縮小</div><div class="scene-controls"><button id="minus" aria-label="縮小">−</button><button id="plus" aria-label="拡大">＋</button><button id="overview">村全体</button><button id="follow" aria-pressed="false">パン太郎を追う</button></div><section class="resident"><div class="resident-avatar">🐼</div><div class="resident-name"><h2>パン太郎</h2><span>村の住人</span></div><span class="live" id="modeLabel">自律中</span><div class="current"><small>現在の行動</small><strong id="action">準備中</strong><p id="destination">村の生活を始めます。</p><div class="meter"><span id="progress"></span></div></div></section>
@@ -28,4 +42,5 @@
 <section class="diary"><h2>村の日記</h2><ol id="log" aria-live="polite"></ol></section></aside></div>
 <noscript><p class="about">パンダ村の3D表示にはJavaScriptが必要です。ブラウザでJavaScriptを有効にしてください。</p></noscript>
 <footer><span>レトロ3D・ブラウザ内で自律行動</span><span>オリジナル3Dモデル</span></footer>
-<section class="about" aria-labelledby="about-title"><h2 id="about-title">パンダ村について</h2><p>パン太郎が草原や散歩道、竹林、小さな家のある村で、自由に散歩したり昼寝したりします。村の時間やカメラを切り替えながら、のんびり過ごすパンダの日常を眺められます。</p><p>操作は無料。アプリのインストールは不要です。WebGLが利用できない場合は軽量描画モードに切り替わります。</p></section></main><script type="module" src="./app.js?v=2"></script></body></html>
+<section class="about" aria-labelledby="about-title"><h2 id="about-title">パンダ村について</h2><p>パン太郎が草原や散歩道、竹林、小さな家のある村で、自由に散歩したり昼寝したりします。村の時間やカメラを切り替えながら、のんびり過ごすパンダの日常を眺められます。</p><p>操作は無料。アプリのインストールは不要です。WebGLが利用できない場合は軽量描画モードに切り替わります。</p>
+<p lang="en"><strong>Panda Village</strong> is a quiet 3D village where you can watch Pantaro the panda wander along the paths, munch on bamboo and nap as day turns to night. Follow Pantaro or zoom out to see the whole village. It’s free to explore in your browser on a phone or computer.</p></section></main><script type="module" src="./app.js?v=2"></script></body></html>
